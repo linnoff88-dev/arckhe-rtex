@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rtex — INEMA’s “N steps” reel, with Nei’s real avatar</title>
+<meta name="description" content="rtex: INEMA’s 9:16 reel engine. One topic per video: a strong hook in frame 0, sourced evidence, N indexed steps, an honest caveat, a maxim, and an opinion question at the end, with Nei’s real HeyGen avatar and karaoke captions.">
+<meta name="theme-color" content="#0c0c10">
+<meta property="og:title" content="rtex — INEMA’s “N steps” reel">
+<meta property="og:description" content="From roteiro.json to a vertical reel with Nei’s real avatar, checked by a validator, critic, and QA.">
+<meta property="og:image" content="https://inematds.github.io/rtex/capa/capa.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎬%3C/text%3E%3C/svg%3E">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/rtex/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/rtex/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/rtex/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  /* INEMA palette (inema-design DESIGN.md, section 2): black #0c0c10 + yellow #FACC15 as the sole accent. */
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --amb-ink:#1a1206; --amb-rgb:250,204,21;
+    --sky:#38bdf8; --pro:#cbd5e1; --navbg:rgba(12,12,16,.82);
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --amb-ink:#ffffff; --amb-rgb:161,98,7;
+    --sky:#0369a1; --pro:#b45309; --navbg:rgba(246,247,249,.86);
+    color-scheme:light;
+  }
+  body.light .hero .glow{opacity:.45}
+  body.light pre{background:#101016;color:#d6d6e0}
+  body.light pre .c{color:#8a8a98}
+  body.light pre .k{color:#FACC15}
+  body.light .step .b{background:#FACC15;color:#1a1206}
+  body.light .btn{background:#FACC15;color:#1a1206}
+  body.light .btn.ghost{background:transparent;color:var(--txt)}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+  a{color:var(--amb);text-decoration:none}
+  code,pre{font-family:"JetBrains Mono",monospace}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  .mut{color:var(--mut)} .amb{color:var(--amb)}
+  .chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:var(--navbg);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
+  nav .brand .emoji{font-size:1.25rem}
+  nav .sep{color:var(--mut);opacity:.45}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
+  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .pro:hover{filter:brightness(1.15)}
+  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+  nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
+  nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(var(--amb-rgb),.14)}
+  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+  .tgl:hover{border-color:var(--amb)}
+  .btn{display:inline-block;background:var(--amb);color:var(--amb-ink);font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+  @media(max-width:760px){nav .links a.sec{display:none}}
+  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(var(--amb-rgb),.16),transparent 70%);pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;padding:74px 22px}
+  .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
+  .hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:42ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero figure{margin:0 auto;max-width:300px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+  .hero figure img{width:100%;height:auto;display:block}
+  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+  .resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
+  section{padding:62px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:1.05rem;margin-bottom:.4em}
+  .card p{color:var(--mut);font-size:.92rem;margin:0}
+  .num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(var(--amb-rgb),.16);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+  .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
+  .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
+  pre{background:#101016;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
+  pre .c{color:#77778a} pre .k{color:#FACC15} pre .s{color:#9ece6a}
+  .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
+  .step>div,.card{min-width:0}
+  p code,li code,td code{overflow-wrap:anywhere}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:var(--amb-ink);font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step h3{font-size:1.12rem;margin-bottom:.3em}
+  .step p{color:var(--mut);margin:.2em 0 .7em}
+  .who{display:inline-block;font-size:.75rem;font-family:Sora;font-weight:600;letter-spacing:.06em;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:.1em .6em;margin-left:.5em;vertical-align:middle}
+  .ex{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media(max-width:880px){.ex{grid-template-columns:repeat(2,1fr)}}
+  .ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .ex figure img{width:100%;height:auto;display:block}
+  .ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
+  .video{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:36px;align-items:start}
+  @media(max-width:780px){.video{grid-template-columns:1fr}}
+  .yt{position:relative;width:100%;max-width:360px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;margin:0 auto}
+  .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .qa{width:100%;border-collapse:collapse;font-size:.92rem}
+  .qa td{padding:.45em .3em;border-bottom:1px solid var(--line)} .qa td:last-child{text-align:right;font-family:"JetBrains Mono",monospace;color:var(--amb)}
+  .cmp{width:100%;border-collapse:collapse;font-size:.92rem}
+  .cmp th,.cmp td{padding:.6em .5em;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  .cmp th{font-family:Sora;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+  .cmp td:first-child{color:var(--txt);font-weight:600;white-space:nowrap}
+  .cmp td{color:var(--mut)} .cmp td.new{color:var(--txt)}
+  @media(max-width:600px){.cmp tr:first-child{display:none} .cmp tr{display:block;padding:.6em 0;border-bottom:1px solid var(--line)} .cmp td{display:block;border:none;padding:.15em 0;white-space:normal} .cmp td:first-child{white-space:normal;margin-bottom:.2em} .cmp td:nth-child(2)::before{content:"r7ex: ";font-weight:600} .cmp td:nth-child(3)::before{content:"rtex: ";font-weight:600;color:var(--amb)}}
+  .tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 14px}
+  .wide{margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+  .wide img{width:100%;height:auto;display:block}
+  .wide figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
+  ol.esq{margin:0;padding-left:1.3em} ol.esq li{margin:.35em 0;color:var(--mut)} ol.esq li b{color:var(--txt)}
+  .note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--amb);border-radius:12px;padding:14px 16px;font-size:.95rem;color:var(--mut)}
+  .note b{color:var(--txt)}
+  .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .phase:last-child{border:none}
+  .phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
+  .phase .d strong{display:block;margin-bottom:.2em}
+  .phase .d span{color:var(--mut);font-size:.92rem}
+  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><span class="emoji">🎬</span> rtex</a>
+  <span class="sep">|</span>
+  <span class="clubpro">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <div class="links">
+    <a class="sec" href="#oque">What it is</a>
+    <a class="sec" href="#r7ex">rtex × r7ex</a>
+    <a class="sec" href="#guia">User guide</a>
+    <a class="sec" href="#exemplo-v11">Example</a>
+    <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
+    <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+    <a class="btn" href="https://github.com/inematds/rtex" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></nav>
+
+<main>
+<header class="hero" id="top">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <span class="chip">Reel engine · v1.1.0 · real avatar</span>
+      <h1>The “N steps” reel, with Nei’s <span class="amb">real face</span></h1>
+      <p class="lead">You write a <code>roteiro.json</code>; rtex returns a 1080×1920 vertical reel about a single topic: a strong hook in frame 0, numbered steps with an index, sourced evidence, an honest caveat, and, at the end, an <span class="amb">opinion question</span> for the audience to answer. Nei’s HeyGen avatar does the talking.</p>
+      <div class="cta">
+        <a class="btn" href="#guia">Start the guide</a>
+        <a class="btn ghost" href="#exemplo-v11">Watch the example video (v1.1.0)</a>
+      </div>
+    </div>
+    <figure><img src="../assets/v11-hero.jpg" width="540" height="640" alt="Frame from the sample script hook: the headline STOP CREATING AGENTS, with AGENTS in yellow, and three agents (email, Instagram, proposals) with their connecting thread snapped, marked with red Xs"><figcaption style="padding:10px 12px;font-size:.82rem;color:var(--mut);background:var(--card)">Sample script hook (v1.1.0), at 2.4 s. Preview without avatar.</figcaption></figure>
+  </div>
+</header>
+
+<section id="resumo" class="resumo"><div class="wrap">
+  <span class="chip">In short</span>
+  <p>rtex is the engine Nei uses to make INEMA reels (short vertical videos) with his own face: his HeyGen avatar speaks the script, and the engine draws the screens, word-by-word captions, and end card over it. Each video covers a single topic in a fixed format: a strong hook in the opening frame, the method’s steps in “N steps,” and, at the end, an opinion question for the audience to answer in the comments. A validator, an automatic critic, and QA check the format before publication. The code is open for study and adaptation; to generate your own video, you need your own HeyGen avatar, as well as Python, Node, ffmpeg, and Whisper.</p>
+</div></section>
+
+<section id="oque"><div class="wrap">
+  <span class="chip">What it is</span>
+  <h2>A fixed format with the real presenter</h2>
+  <p class="sub">The top two-thirds show the content; the bottom third shows Nei speaking throughout the entire reel. Every number has a source on screen, and yellow appears as a surface (a yellow background) only once: on the pill with the final question’s options. Highlighted words in yellow type, such as AGENT in the headline, do not count.</p>
+  <figure class="wide" style="max-width:760px"><img src="../assets/v11-triptico.jpg" width="900" height="356" loading="lazy" alt="Three sample-script frames side by side: the STOP CREATING AGENTS hook with the snapped thread, step 01 THE PROCESS IN A FOLDER, and the end card with the question One agent for everything or one for each task? and the yellow ONE | MANY pill"><figcaption>Sample script from v1.1.0: hook, step 01, and end card. Preview without avatar, showing only the top 2/3; in the finished video, Nei speaks in the bottom third.</figcaption></figure>
+  <div class="grid g3">
+    <div class="card"><h3>🎙️ Nei’s real avatar</h3><p>The voiceover goes to the HeyGen studio through the subscription; the avatar video comes back, Whisper timestamps each word, and the engine fits the screens and captions to that timing.</p></div>
+    <div class="card"><h3>🧩 Step-based format</h3><p>One topic: hook in frame 0, evidence by 20 s, the viewer’s problem, “N steps” with a visible index, evidence, caveat, maxim after a silence, and an opinion question.</p></div>
+    <div class="card"><h3>✅ Three checks</h3><p>The validator enforces the rules; a critic (<code>claude -p</code>) scores the script; QA measures duration, pacing, volume, screen changes per minute, silence, end card, and yellow.</p></div>
+  </div>
+</div></section>
+
+<section id="formato"><div class="wrap">
+  <span class="chip">The format</span>
+  <h2>The nine blocks of the rtex format</h2>
+  <p class="sub">One topic per video, in this order. The <code>checar</code> command rejects the script if a required block is missing or out of place. A video with five different topics (a list) will not pass: “N steps” means the steps in the method for a single topic.</p>
+  <div class="grid g2">
+    <div class="card"><ol class="esq">
+      <li><b>thesis</b>: the hook (frame 0 and the first 3 seconds), described below.</li>
+      <li><b>authority</b>: evidence on screen by 20 s: a number with a source (the counter lands on the source’s value) or an authority, also with a source.</li>
+      <li><b>problem</b>: the viewer’s pain point, right after the evidence, with reassurance in the spoken line (“it’s not your fault”) and an object (in the sample, a chat being crossed out).</li>
+      <li><b>turn</b>: announce “N steps”; the 01–N index appears before the first step and becomes pills at the top.</li>
+      <li><b>method</b>: numbered steps, one object per step, label “0N / NAME.”</li>
+    </ol></div>
+    <div class="card"><ol class="esq" start="6">
+      <li><b>evidence</b>: a sourced fact that confirms what came before.</li>
+      <li><b>caveat</b>: limitations, spoken and readable, turned into an instruction.</li>
+      <li><b>maxim</b>: a short antithesis after 0.5–0.9 s of silence (voice and music disappear).</li>
+      <li><b>cta</b>: the opinion question (below); the card stays up for 9 s after the last word.</li>
+    </ol></div>
+  </div>
+  <h3 style="margin:34px 0 12px">The hook: frame 0 and the first 3 seconds</h3>
+  <div class="grid g2">
+    <div class="card"><h3>Four types, and only these</h3><p><code>gancho.tipo</code> field: <b>contrario</b> (tell people to stop doing something everyone does: “STOP CREATING AGENTS”), <b>perda</b> (what if something disappeared?), <b>estatistica_medo</b> (a scary number, with a source on screen), or <b>historia_terceiro</b> (someone else’s story, with a number and a source). Forbidden: lists (“5 steps this month,” “N things…”), “did you know…” and “I did…”.</p></div>
+    <div class="card"><h3>A headline stronger than the voice</h3><p>The frame 0 headline (<code>tela.linhas</code>) has up to 6 words, in uppercase, with <b>one</b> yellow word (<code>tela.destaque</code>). It is more aggressive than the spoken line: the text stops people scrolling with the sound off; the voice softens and explains. It is already complete in frame 0, which serves as the cover. Below it, a metaphor object with damage (<code>objeto.params.metafora</code>; today, the only accepted value is <code>"fio"</code>) changes about every 1 s during the first 3 seconds.</p></div>
+  </div>
+  <figure class="wide"><img src="../assets/v11-gancho.jpg" width="1200" height="356" loading="lazy" alt="Four sample-script hook frames at 0.1 s, 1.2 s, 2.4 s, and 3.4 s: the STOP CREATING AGENTS headline with AGENTS in yellow; three agents (email, Instagram, proposals) connected by a thread that turns red, snaps with X marks, and falls"><figcaption>The sample script hook at 0.1 s · 1.2 s · 2.4 s · 3.4 s: the agents appear, the thread stretches and turns red, snaps, and everything falls. Preview without avatar, showing only the top 2/3.</figcaption></figure>
+  <h3 style="margin:34px 0 12px">The hook at the end: an opinion question</h3>
+  <div class="grid g2">
+    <div class="card"><h3>What it is</h3><p>The video ends with a strong, emotional, opinionated question tied to the thesis, which people answer with their own view: by choosing one of two or three words (“ONE or MANY?”) or sharing their own experience. Nei states his side first to provoke a response. The question’s tension appears in frame 0 and returns at the end.</p></div>
+    <div class="card"><h3>What is not allowed</h3><p>Promising anything to people who comment. No “I’ll send it,” “I’ll share it,” “send me the link,” “link in bio,” “comment X and…” or “it’s in the pinned comment.” No one is expecting a reply, so Nei does not need to respond to anyone. Asking people to “comment ONE or MANY” is allowed; what is not allowed is tying the comment to a reward. Links and sources can sit in the post’s pinned comment.</p></div>
+  </div>
+  <figure class="wide"><img src="../assets/v11-cartao.jpg" width="1200" height="474" loading="lazy" alt="Three sample-script end-card frames: the question One agent for everything or one for each task?, the yellow ONE | MANY pill, and a comment box with ONE being typed and then posted"><figcaption>The sample script end card: the question, the options in a single yellow pill, and a hand typing ONE and pressing Post; it stays on screen for about 9 s. The inema.club label is just the channel signature, not a promise. Preview without avatar, showing only the top 2/3.</figcaption></figure>
+  <h3 style="margin:34px 0 12px">Quick glossary</h3>
+  <div class="grid g3">
+    <div class="card"><h3>Frame 0</h3><p>The video’s first frame. It already shows the complete headline and serves as the cover.</p></div>
+    <div class="card"><h3>Hook</h3><p>The request for a comment at the end. In rtex, it is an opinion question (the script’s <code>isca</code> field); the options appear in the video’s only yellow pill.</p></div>
+    <div class="card"><h3>Maxim</h3><p>The closing summary line, phrased as an antithesis (“She isn’t stupid. She just doesn’t know your work.”), after a short silence.</p></div>
+    <div class="card"><h3>Stage</h3><p>The <code>motor/palco.html</code> page that draws the screens. The render records this page at 30 frames per second.</p></div>
+    <div class="card"><h3>HeyGen and studio</h3><p>HeyGen is the service that generates the avatar video. rtex uses the studio (the website, through a subscription) in a browser open on the virtual display <code>:99</code>.</p></div>
+    <div class="card"><h3>Karaoke captions</h3><p>Captions light up word by word in sync with speech, with keywords in color.</p></div>
+    <div class="card"><h3>LUFS</h3><p>A measure of perceived loudness. −14 LUFS is the volume level social networks use as a standard.</p></div>
+    <div class="card"><h3>CTA</h3><p>“Call to action”: the video’s final prompt. Here there is just one: the opinion question.</p></div>
+    <div class="card"><h3>Whisper and Playwright</h3><p>Whisper transcribes the voice and timestamps each word. Playwright opens the stage in a browser and captures every frame.</p></div>
+    <div class="card"><h3>Critic and reviewer</h3><p>The critic is a <code>claude -p</code> that scores each script block. The independent reviewer is another session that only looks at the result.</p></div>
+    <div class="card"><h3>QA and contact sheet</h3><p>QA (“quality assurance”) is the command that measures the finished video. The contact sheet is the image it builds with 16 video frames, so everything can be checked at once.</p></div>
+    <div class="card"><h3>Pill</h3><p>A rounded label. The numbered pills at the top (01–03 in the sample script) show which step the video is on; the yellow pill holds the final question’s options.</p></div>
+    <div class="card"><h3>Bot and queue</h3><p>Only on Nei’s machine: the bot is the Telegram robot that receives the video for him to watch; the queue publishes one video every 2 hours to the YouTube channel named in the script.</p></div>
+  </div>
+</div></section>
+
+<section id="r7ex"><div class="wrap">
+  <span class="chip">rtex × r7ex</span>
+  <h2>What changed from r7ex</h2>
+  <p class="sub">rtex starts from the r7ex v1.1.0 engine (copied, not imported: changes to one do not affect the other). The machinery stays; the script and screen change.</p>
+  <div class="tbl"><table class="cmp">
+    <tr><th></th><th>r7ex</th><th>rtex</th></tr>
+    <tr><td>Script</td><td>7 trigger stages: hook with a number → fear → desire → ease → discovery → benefit → comment</td><td class="new">9 step blocks: thesis → authority → problem → turn → method → evidence → caveat → maxim → cta</td></tr>
+    <tr><td>Opening</td><td>title drawn in the opening image</td><td class="new">headline of up to 6 words in frame 0 (contrarian hook, loss, fear statistic, or someone else’s story) and an object that breaks during the first 3 seconds</td></tr>
+    <tr><td>Avatar</td><td>half screen at the bottom for the hook, then in the corner</td><td class="new">in the bottom third for the entire reel; the top 2/3 are for content</td></tr>
+    <tr><td>On-screen structure</td><td>panels timed to the speech, counter</td><td class="new">01–N index that becomes pills at the top, “0N / NAME” label on each step</td></tr>
+    <tr><td>Honesty</td><td>—</td><td class="new">mandatory caveat before the maxim; every number has a source checked within the last 7 days</td></tr>
+    <tr><td>Ending</td><td>comment “it’s all at inema.club”</td><td class="new">silence, antithetical maxim, opinion question with a clear side (nothing to deliver), 9 s card</td></tr>
+    <tr><td>Color</td><td>black + yellow like a TV news show</td><td class="new">INEMA black with restrained yellow: one yellow surface, the question’s options pill (QA counts it)</td></tr>
+    <tr><td>Kept</td><td colspan="2">avatar through the HeyGen studio, karaoke captions, speech pacing, Whisper, critic + independent reviewer, publishing queue with timer and sending to the Telegram bot (the latter two only on Nei’s machine)</td></tr>
+  </table></div>
+</div></section>
+
+<section id="fluxo"><div class="wrap">
+  <span class="chip">How it works</span>
+  <h2>From script to video.mp4</h2>
+  <p class="sub"><code>rtex.py</code> runs each step. The avatar is the slow part: the studio can take minutes or hours to deliver the video.</p>
+  <div class="flow">
+    <span>roteiro.json</span><span class="arr">→</span>
+    <span>checar</span><span class="arr">→</span>
+    <span>critico</span><span class="arr">→</span>
+    <span>avatar-enviar (HeyGen)</span><span class="arr">→</span>
+    <span>prints</span><span class="arr">→</span>
+    <span>avatar + Whisper</span><span class="arr">→</span>
+    <span>cena</span><span class="arr">→</span>
+    <span>render (30 fps, −14 LUFS)</span><span class="arr">→</span>
+    <span>qa</span><span class="arr">→</span>
+    <span>video.mp4</span>
+  </div>
+  <div class="grid g3" style="margin-top:26px">
+    <div class="card"><span class="num">1</span><h3>Validated script</h3><p><code>checar</code> checks the hook, evidence by 20 s, a single topic, block order, index = method, spoken lines without numerals or “!”, a source for every number, an opinion question with no promise, and an estimated duration of 60–90 s. <code>critico</code> gives it a score.</p></div>
+    <div class="card"><span class="num">2</span><h3>Avatar and timing</h3><p>The speech goes to the studio; the video comes back, Whisper timestamps the words, the speech (HeyGen speaks quickly) is stretched to about 182 words/min (by no more than 12%), and silence is added before the maxim.</p></div>
+    <div class="card"><span class="num">3</span><h3>Scene, render, and QA</h3><p><code>cena</code> links each screen to a word in the speech; <code>render</code> records the stage, places the avatar below, and adds the music; <code>qa</code> measures everything and builds the contact sheet.</p></div>
+  </div>
+</div></section>
+
+<section id="pre"><div class="wrap">
+  <span class="chip">Requirements</span>
+  <h2>What needs to be on the machine</h2>
+  <p class="sub">The engine was built for Nei’s Linux machine. The paths below are in the code; on a different machine, use the listed variables or adjust the file.</p>
+  <div class="grid g3">
+    <div class="card"><h3>Avatar: HeyGen studio</h3><p>A HeyGen account with your avatar and voice. The studio opens in a browser window, so it needs a display: the virtual display <code>:99</code> (Xvfb). One-time setup: (1) log in to a Playwright browser profile; (2) in the studio, create a video project named exactly <code>TEMPLATE-AVATAR16</code> (or another name in <code>RTEX_HEYGEN_TEMPLATE</code>), with your avatar and voice: the engine opens that project, chooses “edit as new,” and replaces the speech; (3) put your HeyGen API key in the file the downloader reads (fixed path in <code>heygen/heygen-estudio-baixar.mjs</code>; it only checks the status and downloads the video).</p><pre><span class="k">npx playwright open</span> --user-data-dir ~/.cache/inemaccbot/perfil-heygen <span class="s">https://app.heygen.com</span>   <span class="c"># login; or another dir in RTEX_HEYGEN_PERFIL</span>
+<span class="k">mkdir -p</span> ~/projetos/openpcbotv2
+<span class="k">echo</span> <span class="s">"HEYGEN_API_KEY=sua-chave"</span> &gt;&gt; ~/projetos/openpcbotv2/.env</pre></div>
+    <div class="card"><h3>Whisper (inemavox)</h3><p><a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inematds/inemavox</a> in <code>~/projetos/inemavox</code> (or another path in <code>CS_INEMAVOX</code>). rtex tries the Whisper service on port 7871 and, if it is unavailable, runs inemavox’s <code>transcrever_v1.py</code> with large-v3 (about 10 GB of NVIDIA GPU memory). The resident Whisper Python comes from <code>CS_WHISPER_PY</code>; the default points to a <code>chatterbox</code> conda environment on Nei’s machine, so point it to yours.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/inemavox</span> ~/projetos/inemavox
+<span class="c"># dependencies: see the inemavox README</span>
+<span class="k">export</span> CS_WHISPER_PY=<span class="s">/path/to/your/python3</span></pre></div>
+    <div class="card"><h3>Node, ffmpeg, Python</h3><p>Node 18+, ffmpeg with ffprobe, Python 3 with Pillow, numpy, and cairosvg, the DejaVu font (the <code>fonts-dejavu-core</code> package, used for the name label), and the <code>claude</code> CLI logged in for the critic. Product logos (e.g., Claude’s in the sample script) come from an open package that <code>ferramentas/logos.sh</code> downloads once to <code>~/.cache/r7ex/lobe-icons</code>; without it, the <code>prints</code> step stops.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/rtex</span>
+<span class="k">cd</span> rtex
+<span class="k">npm i</span>
+<span class="k">npx playwright install</span> chromium
+<span class="k">pip install --user</span> pillow numpy cairosvg   <span class="c"># or inside a venv</span>
+<span class="k">bash ferramentas/logos.sh</span>                  <span class="c"># logos -> ~/.cache/r7ex/lobe-icons</span>
+<span class="k">Xvfb</span> :99 -screen 0 1920x1080x24 &amp;   <span class="c"># only for the HeyGen studio</span></pre></div>
+  </div>
+  <div class="note" style="margin-top:18px"><b>Shortest path, without the studio:</b> if you already have a 16:9 (1920×1080) video of yourself or your avatar speaking the script, skip HeyGen entirely: <code>python3 rtex.py fazer &lt;pasta&gt; --de seu-video.mp4</code>. The video’s speech must match the script at least 85% (the engine checks with Whisper). This path does not need HeyGen, a key, or Xvfb. Whisper listens in Portuguese; for a reel in another language, use <code>CS_LANG=en</code> or <code>CS_LANG=es</code>.</div>
+  <div class="note" style="margin-top:12px"><b>Optional:</b> <code>enviar</code> sends the video to Nei’s Telegram bot (<code>bin/enviar_bot_v3.mjs</code>) and <code>fila</code> adds the video to r7ex’s publishing queue (<code>~/projetos/r7ex/fila/fila.py</code>, or <code>RTEX_FILA</code>). Away from Nei’s machine, stop at <code>qa</code> and publish however you prefer.</div>
+</div></section>
+
+<section id="guia"><div class="wrap">
+  <span class="chip">User guide · step by step</span>
+  <h2>From topic to checked video</h2>
+  <p class="sub">Each edition lives in <code>edicoes/&lt;data&gt;-&lt;slug&gt;/</code>. The <code>fazer</code> shortcut (step 9) runs checar, prints, avatar, cena, render, and qa in one go.</p>
+
+  <div class="step"><div class="b">1</div><div>
+    <h3>Create the edition <span class="who">you</span></h3>
+    <p>Copy the sample script (one topic: “one agent and one folder per task”) to a new folder dated today. The sample’s sources were checked on 28/10/2026, and <code>checar</code> rejects sources older than 7 days: after 04/11/2026, the untouched sample will intentionally fail (this is not a bug). Replace the sources with your own in step 2.</p>
+<pre><span class="k">python3 rtex.py novo</span> minha-edicao   <span class="c"># -> edicoes/YYYY-MM-DD-minha-edicao/roteiro.json</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">2</div><div>
+    <h3>Write the script with sources <span class="who">you</span></h3>
+    <p>Check every number against its source that day and record it in <code>fontes[]</code> with <code>valor</code> and <code>verificado_em</code>. Then write the hook, the blocks (format in <a href="#roteiro">“The roteiro.json file”</a>), the full spoken lines, and the hook question.</p>
+  </div></div>
+
+  <div class="step"><div class="b">3</div><div>
+    <h3>Validate and run the critic</h3>
+    <p><code>checar</code> applies fixed rules. <code>critico</code> asks a <code>claude -p</code> running under the subscription to score it: it passes with no blockers, a thesis (the hook) score ≥ 8, an average ≥ 7.5, and no block below 6. It writes <code>critica.json</code>.</p>
+<pre><span class="k">python3 rtex.py checar</span>  edicoes/YYYY-MM-DD-minha-edicao
+<span class="k">python3 rtex.py critico</span> edicoes/YYYY-MM-DD-minha-edicao</pre>
+  </div></div>
+
+  <div class="step"><div class="b">4</div><div>
+    <h3>Approve and send the avatar <span class="who">you</span></h3>
+    <p>The upload only proceeds with written approval for this production in <code>avatar/APROVADO_HEYGEN</code> (one avatar per reel). After submission, the speech is frozen: text errors are fixed in the captions (the script’s <code>trocas</code> field), not by generating a second avatar.</p>
+<pre><span class="k">mkdir -p</span> edicoes/YYYY-MM-DD-minha-edicao/avatar
+<span class="k">echo</span> <span class="s">"ok para este reel"</span> &gt; edicoes/YYYY-MM-DD-minha-edicao/avatar/APROVADO_HEYGEN
+<span class="k">python3 rtex.py avatar-enviar</span> edicoes/YYYY-MM-DD-minha-edicao   <span class="c"># writes avatar/video_id.txt</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">5</div><div>
+    <h3>Capture page screenshots</h3>
+    <p>Real screenshots of the cited GitHub pages and the logos. Open and read the screenshots before continuing.</p>
+<pre><span class="k">python3 rtex.py prints</span> edicoes/YYYY-MM-DD-minha-edicao</pre>
+  </div></div>
+
+  <div class="step"><div class="b">6</div><div>
+    <h3>Preview without the avatar <span class="who">optional</span></h3>
+    <p>While the studio is working, use a copy of the folder: synthetic timings, a scene, and a few individual frames (in seconds). Catch layout errors before the avatar arrives. The preview does not call the studio or use another avatar.</p>
+<pre><span class="k">rm -rf</span> /tmp/previa &amp;&amp; <span class="k">cp -r</span> edicoes/YYYY-MM-DD-minha-edicao /tmp/previa
+<span class="k">python3 ferramentas/tempos_sinteticos.py</span> /tmp/previa
+<span class="k">python3 rtex.py cena</span> /tmp/previa
+<span class="k">node motor/render.mjs</span> /tmp/previa --quadros 1,10,20   <span class="c"># -> /tmp/previa/q_1.jpg, q_10.jpg, q_20.jpg</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">7</div><div>
+    <h3>Download the avatar and adjust the pacing</h3>
+    <p><code>avatar-conferir</code> checks once (ready or processing). <code>avatar</code> waits, downloads, timestamps the words with Whisper, stretches the speech to about 182 words/min (HeyGen speaks quickly), adds silence before the maxim, and holds the card for 9 s.</p>
+<pre><span class="k">python3 rtex.py avatar-conferir</span> edicoes/YYYY-MM-DD-minha-edicao
+<span class="k">python3 rtex.py avatar</span> edicoes/YYYY-MM-DD-minha-edicao
+<span class="k">python3 rtex.py avatar</span> edicoes/YYYY-MM-DD-minha-edicao --de avatar.mp4   <span class="c"># reuse an mp4</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">8</div><div>
+    <h3>Scene, render, and QA</h3>
+    <p>The stage at 30 fps, avatar in the bottom third, music, and −14 LUFS in two passes; QA writes <code>build/qa.json</code> and the contact sheet <code>build/folha.jpg</code> with 16 frames.</p>
+<pre><span class="k">python3 rtex.py cena</span>   edicoes/YYYY-MM-DD-minha-edicao
+<span class="k">python3 rtex.py render</span> edicoes/YYYY-MM-DD-minha-edicao   <span class="c"># -> video.mp4</span>
+<span class="k">python3 rtex.py qa</span>     edicoes/YYYY-MM-DD-minha-edicao</pre>
+  </div></div>
+
+  <div class="step"><div class="b">9</div><div>
+    <h3>Or do it all at once</h3>
+    <p>checar → prints → avatar → cena → render → qa. It does not run <code>critico</code> (step 3). Without <code>--de</code> and without a ready avatar, it sends the video to the studio itself and waits up to about 290 min for HeyGen; for this, the step 4 <code>avatar/APROVADO_HEYGEN</code> file must exist, or it stops with that notice. With <code>--de</code>, HeyGen is not needed, but Whisper, the logos, and internet access for GitHub screenshots are still required.</p>
+<pre><span class="k">python3 rtex.py fazer</span> edicoes/YYYY-MM-DD-minha-edicao
+<span class="k">python3 rtex.py fazer</span> edicoes/YYYY-MM-DD-minha-edicao --de seu-video.mp4   <span class="c"># without the studio</span></pre>
+  </div></div>
+
+  <div class="step"><div class="b">10</div><div>
+    <h3>Review, revise, and deliver <span class="who">you</span></h3>
+    <p>Read the contact sheet and <code>qa.json</code>; ask someone who did not write the script to review it. The hook promises nothing, so there is nothing to prepare for commenters. On Nei’s machine, <code>enviar</code> sends it to the bot and <code>fila</code> adds it to the channel queue (never direct upload).</p>
+<pre><span class="k">python3 rtex.py enviar</span> edicoes/YYYY-MM-DD-minha-edicao
+<span class="k">python3 rtex.py fila</span>   edicoes/YYYY-MM-DD-minha-edicao</pre>
+  </div></div>
+</div></section>
+
+<section id="roteiro"><div class="wrap">
+  <span class="chip">The roteiro.json file</span>
+  <h2>The script format, at a glance</h2>
+  <p class="sub">Excerpt from the sample script, shortened (the <code>//</code> lines are not valid JSON; the full file is in <code>modelo/roteiro.json</code>).</p>
+<pre>{
+  <span class="s">"versao"</span>: <span class="s">"rtex/1"</span>, <span class="s">"tema"</span>: <span class="s">"Para de criar agente: um agente só e uma pasta por tarefa"</span>,
+  <span class="s">"gancho"</span>: { <span class="s">"tipo"</span>: <span class="s">"contrario"</span> },
+  <span class="s">"isca"</span>: { <span class="s">"tipo"</span>: <span class="s">"opiniao"</span>, <span class="s">"pergunta"</span>: <span class="s">"Um agente só ou um para cada tarefa?"</span>,
+            <span class="s">"opcoes"</span>: [<span class="s">"UM"</span>, <span class="s">"VÁRIOS"</span>], <span class="s">"lado"</span>: <span class="s">"um agente só"</span>, <span class="s">"tensao"</span>: <span class="s">"agente"</span> },
+  <span class="s">"fontes"</span>: [ { <span class="s">"id"</span>: <span class="s">"skills"</span>, <span class="s">"url"</span>: <span class="s">"https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills"</span>, <span class="s">"valor"</span>: <span class="s">"uma pasta por tarefa"</span>, <span class="s">"verificado_em"</span>: <span class="s">"2026-10-28"</span> } ],
+  <span class="s">"trocas"</span>: { <span class="s">"é cê cê"</span>: <span class="s">"ECC"</span>, <span class="s">"três peças"</span>: <span class="s">"3 peças"</span> },
+  <span class="s">"blocos"</span>: [
+    { <span class="s">"tipo"</span>: <span class="s">"tese"</span>, <span class="s">"fala"</span>: <span class="s">"Se você cria um agente para cada tarefa, eu tenho uma má notícia: o fio que liga todos eles vai arrebentar."</span>,
+      <span class="s">"tela"</span>: { <span class="s">"linhas"</span>: [<span class="s">"PARA DE"</span>, <span class="s">"CRIAR AGENTE."</span>], <span class="s">"destaque"</span>: <span class="s">"AGENTE"</span> },
+      <span class="s">"objeto"</span>: { <span class="s">"comp"</span>: <span class="s">"tese"</span>, <span class="s">"params"</span>: { <span class="s">"metafora"</span>: <span class="s">"fio"</span>, <span class="s">"nos"</span>: [<span class="s">"✉️ e-mail"</span>, <span class="s">"📷 Instagram"</span>, <span class="s">"📄 propostas"</span>] } } },
+    <span class="c">// ... authority (source: skills), problem ("not your fault"), turning point ...</span>
+    { <span class="s">"tipo"</span>: <span class="s">"metodo"</span>, <span class="s">"n"</span>: 1, <span class="s">"nome"</span>: <span class="s">"PROCESSO"</span>, <span class="s">"fonte"</span>: <span class="s">"skills"</span>,
+      <span class="s">"fala"</span>: <span class="s">"Um: o processo. Peça para a IA te entrevistar, uma pergunta por vez, até ela fazer sem você."</span>,
+      <span class="s">"objeto"</span>: { <span class="s">"comp"</span>: <span class="s">"pasta"</span>, <span class="s">"params"</span>: { <span class="s">"titulo"</span>: <span class="s">"O processo"</span> } } },
+    <span class="c">// ... method 2–3, evidence, caveat, takeaway ...</span>
+    { <span class="s">"tipo"</span>: <span class="s">"cta"</span>, <span class="s">"fala"</span>: <span class="s">"Eu já escolhi o meu lado: um agente só. E você? Um agente só ou um para cada tarefa? Comenta um ou vários."</span>,
+      <span class="s">"objeto"</span>: { <span class="s">"comp"</span>: <span class="s">"isca"</span>, <span class="s">"params"</span>: { <span class="s">"em"</span>: <span class="s">"Comenta"</span> } } }
+  ],
+  <span class="s">"publicar"</span>: { <span class="s">"descricao"</span>: <span class="s">"... Um agente só ou um para cada tarefa?"</span> }
+}</pre>
+  <div class="grid g2" style="margin-top:18px">
+    <div class="card"><h3>Main fields</h3><p><code>tipo</code> (the order of the nine blocks) · <code>fala</code> (spelled out, no numerals or “!”) · <code>tela</code> (large text and highlight) · <code>objeto.comp</code> + <code>objeto.params</code> (what the stage draws) · <code>n</code> and <code>nome</code> in method items (matching the turn index) · <code>fonte</code> (an id in <code>fontes</code>). At the top level: <code>trocas</code> (how speech appears in captions), <code>cores</code> (colored words), <code>ritmo</code>, and <code>publicar</code> (title, description, queue channel). <code>checar</code> also requires: a valid <code>gancho.tipo</code> and a frame 0 headline of up to 6 uppercase words; <code>objeto.params.metafora</code> in the thesis; for the maxim, <code>linha1</code> and <code>linha2</code> with up to 7 words each; sources checked no more than 7 days ago; and in <code>isca</code>: a <code>pergunta</code> ending in “?” (up to 70 characters) and spoken in the CTA, 2 or 3 one-word uppercase <code>opcoes</code> spoken in the CTA (for an open-ended question: <code>exemplo</code>, the answer the hand types), <code>lado</code>, <code>tensao</code> (a word from the question that appears in frame 0 and returns at the end), and <code>publicar.descricao</code> ending with the question. The old fields <code>isca.palavra</code> and <code>isca.entregavel</code> cause an error.</p></div>
+    <div class="card"><h3>Stage components (<code>objeto.comp</code>)</h3><p><code>tese</code>, <code>contador</code>, <code>chat_riscado</code>, <code>indice</code> (with progress pills), <code>pasta</code>, <code>repo</code> (real screenshot + stars), <code>manchete</code>, <code>selo_prova</code>, <code>ressalva</code>, <code>maxima</code> (typographic flash), and <code>isca</code> (the question, yellow pill with options, and comment box). The <code>tese</code> with <code>metafora: "fio"</code> draws the object that breaks in frame 0.</p></div>
+  </div>
+</div></section>
+
+<section id="exemplo-v11"><div class="wrap">
+  <span class="chip">Example v1.1.0</span>
+  <h2>“Stop using skills”</h2>
+  <p class="sub">The first edition in the current format: contrarian hook, one topic (delete <code>CLAUDE.md</code>, skills and hooks, and bring back only what the model gets wrong again), three steps and the opinion question at the end. The video is in Portuguese. Script in <code>edicoes/2026-10-28-pare-de-usar-skills/roteiro.json</code>.</p>
+  <div class="video">
+    <div class="yt"><video src="../assets/v11-pare-de-usar-skills.mp4" poster="../assets/v11-pare-de-usar-skills.jpg" controls playsinline preload="none" aria-label="“Stop using skills” reel made with rtex" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video></div>
+    <div>
+      <h3 style="margin-bottom:.6em">What QA measured</h3>
+      <table class="qa"><tr><td>Length</td><td>76.1 s</td></tr><tr><td>Speech pace</td><td>188 words/min</td></tr><tr><td>Loudness</td><td>−14.3 LUFS</td></tr><tr><td>Screen changes</td><td>38 per minute</td></tr><tr><td>Longest static stretch</td><td>3.5 s</td></tr><tr><td>Silence before the maxim</td><td>0.52 s</td></tr><tr><td>End card</td><td>9.0 s</td></tr><tr><td>Independent reviewer</td><td>approved, 8/10</td></tr></table>
+      <p class="mut" style="margin-top:1em">It goes live on the INEMA channel (lives3) through the publishing queue. Audit kit for the topic: <a href="https://inematds.github.io/audit-ablacaocc/guia/en/" target="_blank" rel="noopener">audit-ablacaocc</a>.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="exemplos"><div class="wrap">
+  <span class="chip">Real example</span>
+  <h2>“5 AI releases this month: the most useful one is a folder”</h2>
+  <p class="sub">The first edition, made entirely with the engine and published on YouTube. It uses the <b>v1.0.0 format</b>: a list hook, five topics, and “comment FOLDER” with links promised to commenters. v1.1.0 replaced that with a strong hook, one topic per video, and an opinion question; the current <code>checar</code> intentionally rejects this script. Script in <code>edicoes/2026-10-28-cinco-pecas-ia/roteiro.json</code> and proposed question and headline ideas for the next one in <code>PROPOSTA-ISCA.md</code>, in the same folder.</p>
+  <div class="video">
+    <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/vLOgLCVs7gg" title="rtex example reel on YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <div>
+      <h3 style="margin-bottom:.6em">What QA measured</h3>
+      <table class="qa">
+        <tr><td>Duration</td><td>81.1 s</td></tr>
+        <tr><td>Resolution</td><td>1080×1920 · 30 fps</td></tr>
+        <tr><td>Speech pace</td><td>180 words/min</td></tr>
+        <tr><td>Volume</td><td>−14.0 LUFS</td></tr>
+        <tr><td>Screen changes</td><td>36 per minute</td></tr>
+        <tr><td>Longest still segment</td><td>3.5 s</td></tr>
+        <tr><td>Silence before maxim</td><td>0.58 s</td></tr>
+        <tr><td>End card</td><td>9.0 s</td></tr>
+        <tr><td>Yellow surfaces</td><td>1 (the hook)</td></tr>
+      </table>
+      <p class="mut" style="margin-top:1em"><a href="https://www.youtube.com/watch?v=vLOgLCVs7gg" target="_blank" rel="noopener">Open on YouTube</a></p>
+    </div>
+  </div>
+
+  <h3 style="margin:46px 0 16px">Frame by frame (published edition, v1.0.0 format)</h3>
+  <div class="ex">
+    <figure><img src="../assets/q-10_8.jpg" width="540" height="960" loading="lazy" alt="GitHub stars counter landing on 558.7k, with ponytail at 179k and Understand Anything at 88.7k, and the source line below"><figcaption>v1.0.0 · Authority: the counter lands on the source’s number.</figcaption></figure>
+    <figure><img src="../assets/q-15_5.jpg" width="540" height="960" loading="lazy" alt="Chat with the AI where the reply “no, not like that” is crossed out in red"><figcaption>v1.0.0 · Problem: the pain shown through an object.</figcaption></figure>
+    <figure><img src="../assets/q-20_2.jpg" width="540" height="960" loading="lazy" alt="Index of the 5 steps: 01 FOLDER, 02 PONYTAIL, 03 MAP, 04 ROADSTER, 05 TIME"><figcaption>v1.0.0 · Turn: the index appears before the first step.</figcaption></figure>
+    <figure><img src="../assets/q-23_0.jpg" width="540" height="960" loading="lazy" alt="Step 01, Claude Skills: a folder with a process, templates, and checklist, and pills 01–05 at the top"><figcaption>v1.0.0 · Step 01, with progress pills at the top.</figcaption></figure>
+    <figure><img src="../assets/q-28_0.jpg" width="540" height="960" loading="lazy" alt="Step 02: real screenshot of the ponytail GitHub page and 179k stars"><figcaption>v1.0.0 · Step 02: real page screenshot and the stars.</figcaption></figure>
+    <figure><img src="../assets/q-39_0.jpg" width="540" height="960" loading="lazy" alt="Step 04: headline “Tesla Roadster with thrusters,” labeled as a curiosity, with the source below"><figcaption>v1.0.0 · Step 04: headline with source and date.</figcaption></figure>
+    <figure><img src="../assets/q-51_8.jpg" width="540" height="960" loading="lazy" alt="Trophy badge: “Won the hackathon, Anthropic × Forum Ventures,” with the source"><figcaption>v1.0.0 · Evidence: the sourced fact.</figcaption></figure>
+    <figure><img src="../assets/q-62_5.jpg" width="540" height="960" loading="lazy" alt="“Caution” card with two limitations and the instruction “start with step 1: just one folder”"><figcaption>v1.0.0 · Caveat: a limitation turned into an instruction.</figcaption></figure>
+    <figure><img src="../assets/q-67_5.jpg" width="540" height="960" loading="lazy" alt="Maxim: “It’s not the AI that’s stupid. The folder is empty.”"><figcaption>v1.0.0 · The maxim, after the silence.</figcaption></figure>
+    <figure><img src="../assets/q-80_9.jpg" width="540" height="960" loading="lazy" alt="End card: “Comment FOLDER” in a yellow pill and a comment box with FOLDER posted"><figcaption>v1.0.0 · CTA “comment FOLDER” with a promised deliverable: forbidden in v1.1.0, which uses an opinion question.</figcaption></figure>
+    <figure><img src="../assets/q-46_6.jpg" width="540" height="960" loading="lazy" alt="Step 05: real screenshot of the ECC GitHub page and 291k stars"><figcaption>v1.0.0 · Step 05: ECC, 291k stars.</figcaption></figure>
+    <figure><img src="../assets/q-01_5.jpg" width="540" height="960" loading="lazy" alt="Opening frame: the thesis with FOLDER in yellow"><figcaption>v1.0.0 · List hook (“5 steps this month”): forbidden in v1.1.0.</figcaption></figure>
+  </div>
+
+  <h3 style="margin:46px 0 16px">The contact sheet generated by QA</h3>
+  <figure class="wide"><img src="../assets/folha.jpg" width="1000" height="444" loading="lazy" alt="QA contact sheet for the sample reel: 16 frames from the opening to the end card, with each frame’s timestamp"></figure>
+</div></section>
+
+<section id="estado"><div class="wrap">
+  <span class="chip">Status</span>
+  <h2>Where the project stands</h2>
+  <p class="sub">What is in the repository today and what comes later.</p>
+  <div class="phase"><div class="tag">v1.0.0</div><div class="d"><strong>Complete engine</strong><span>Validator, critic, HeyGen studio, screenshots, scene, render, QA, sending, and queue.</span></div></div>
+  <div class="phase"><div class="tag">v1.1.0</div><div class="d"><strong>Hook, one topic, and opinion question</strong><span>Four hook types with a short headline and an object that breaks in frame 0, evidence by 20 s, problem with “it’s not your fault,” one topic per video, and an opinion question at the end, with nothing to deliver.</span></div></div>
+  <div class="phase"><div class="tag">1st edition</div><div class="d"><strong>“5 AI steps this month” published</strong><span>81.1 s, every QA item green, independent reviewer score 8/10.</span></div></div>
+  <div class="phase"><div class="tag">later</div><div class="d"><strong>Next steps</strong><span>Production without a session (timer), <code>/rtex</code> skill, long mode (110–135 s), and a light version.</span></div></div>
+  <div class="note" style="margin-top:18px"><b>Rule before publishing:</b> the final question must not promise anything to commenters. If you want to share links and sources, put them in the pinned comment without saying in the video that they are a reward for commenting.</div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="pill">Python</div><div class="pill">Playwright</div><div class="pill">ffmpeg</div><div class="pill">HeyGen (studio)</div><div class="pill">Whisper large-v3</div><div class="pill">claude -p</div>
+    <p style="margin-top:18px">rtex · INEMA’s “N steps” reel ·
+      <a href="https://github.com/inematds/rtex">inematds/rtex</a> ·
+      <a href="https://inema.club">INEMA.CLUB</a></p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var KEY='rtex-theme';
+    var b=document.body, t=document.getElementById('themeToggle');
+    try{ if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; } }catch(e){}
+    t.addEventListener('click',function(){
+      var light=b.classList.toggle('light');
+      t.textContent=light?'☀️':'🌙';
+      try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
+    });
+  })();
+</script>
+</body>
+</html>

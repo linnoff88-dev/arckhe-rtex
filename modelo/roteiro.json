@@ -1,0 +1,327 @@
+{
+ "id": "modelo-um-agente-uma-pasta",
+ "versao": "rtex/1",
+ "tema": "Para de criar agente: um agente só e uma pasta por tarefa",
+ "pedido": "Modelo do rtex v1.1.0 (28/10/2026): um tema por vídeo (pauta 1, 'um agente só + uma pasta por tarefa'), gancho contrário, isca de opinião. As N peças são os passos do método desse tema. Troque tudo pelo seu tema; as fontes têm de ser conferidas de novo (máx. 7 dias).",
+ "canal": "lives11",
+ "marca": "INEMA · UM AGENTE SÓ",
+ "gancho": {
+  "tipo": "contrario",
+  "nota": "a manchete manda parar (mais agressiva); a fala suaviza e explica o porquê",
+  "loop": "a autoridade promete 'no fim eu te conto por que a IA erra'; a máxima fecha ('ela não é burra, só não sabe o teu trabalho')",
+  "capa": "três agentes de IA ligados por um único cabo esticado que arrebenta numa faísca vermelha, com papéis de e-mail, Instagram e propostas caindo no escuro (cena do quadro 0 que o Codex desenha com a manchete: o momento da quebra, nunca a solução)",
+  "referencias": [
+   {
+    "canal": "<canal 1 (views)>",
+    "titulo": "<título do vídeo>",
+    "abertura": "<1ª fala, 0–35 s, pela legenda automática>",
+    "gatilho": "número antes/depois"
+   },
+   {
+    "canal": "<canal 2>",
+    "titulo": "<título>",
+    "abertura": "<1ª fala>",
+    "gatilho": "perda concreta"
+   },
+   {
+    "canal": "<canal 3>",
+    "titulo": "<título>",
+    "abertura": "abre pedindo like (fraco)",
+    "gatilho": "nenhum"
+   }
+  ],
+  "referencias_nota": "1.4.0 (Retenção): 3–5 vídeos de quem fala do tema no YouTube (yt-dlp --flat-playlist \"ytsearch15:<termo>\" + legenda automática). Régua do crítico; número de terceiro não entra no roteiro."
+ },
+ "isca": {
+  "tipo": "opiniao",
+  "pergunta": "Um agente só ou um para cada tarefa?",
+  "opcoes": [
+   "UM",
+   "VÁRIOS"
+  ],
+  "lado": "um agente só, com uma pasta por tarefa (o Nei diz antes de perguntar)",
+  "tensao": "agente"
+ },
+ "fontes": [
+  {
+   "id": "skills",
+   "url": "https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills",
+   "titulo": "Agent Skills (documentação da Anthropic)",
+   "valor": "uma pasta por tarefa: SKILL.md + modelos + checklist",
+   "verificado_em": "2026-10-28"
+  },
+  {
+   "id": "hackathon",
+   "url": "https://github.com/affaan-m/ECC",
+   "titulo": "ECC venceu hackathon Anthropic × Forum Ventures",
+   "valor": "Anthropic × Forum Ventures",
+   "verificado_em": "2026-10-28"
+  }
+ ],
+ "ritmo": {
+  "pausa_antes": {
+   "parte": 10,
+   "de": "Ela"
+  }
+ },
+ "trocas": {
+  "três peças": "3 peças",
+  "Um:": "1:",
+  "Dois:": "2:",
+  "Três:": "3:",
+  "é cê cê": "ECC",
+  "inema ponto club": "inema.club"
+ },
+ "cores": {
+  "agente": "#FACC15",
+  "pasta": "#FACC15",
+  "anthropic": "#FACC15",
+  "arrebentar": "#ff2a1f",
+  "corrigindo": "#ff2a1f",
+  "chat": "#ff2a1f",
+  "processo": "#FACC15",
+  "caixa": "#FACC15",
+  "prova": "#FACC15",
+  "falhar": "#ff2a1f",
+  "hackathon": "#FACC15",
+  "atenção": "#F2B45C",
+  "pensa": "#F2B45C",
+  "trabalho": "#FACC15",
+  "burra": "#ff2a1f",
+  "UM": "#FACC15",
+  "VÁRIOS": "#FACC15"
+ },
+ "blocos": [
+  {
+   "tipo": "tese",
+   "fala": "Se você cria um agente para cada tarefa, eu tenho uma má notícia: o fio que liga todos eles vai arrebentar.",
+   "tela": {
+    "linhas": [
+     "PARA DE",
+     "CRIAR AGENTE."
+    ],
+    "destaque": "AGENTE",
+    "sub": "UM PARA CADA TAREFA? O FIO ARREBENTA."
+   },
+   "objeto": {
+    "comp": "tese",
+    "params": {
+     "metafora": "fio",
+     "nos": [
+      "✉️ e-mail",
+      "📷 Instagram",
+      "📄 propostas"
+     ],
+     "quebra_em": "fio"
+    }
+   }
+  },
+  {
+   "tipo": "autoridade",
+   "fala": "A própria Anthropic, que faz o Claude, organiza de outro jeito: um agente só e uma pasta por tarefa. No fim eu te conto por que a IA erra.",
+   "objeto": {
+    "comp": "selo_prova",
+    "params": {
+     "icone": "📁",
+     "titulo": "A ANTHROPIC FAZ ASSIM",
+     "destaque": "ASSIM",
+     "sub": "um agente · uma pasta por tarefa",
+     "em": "jeito",
+     "icone_em": "Claude",
+     "sub_em": "pasta"
+    }
+   },
+   "fonte": "skills"
+  },
+  {
+   "tipo": "problema",
+   "fala": "E se a IA erra toda hora e você vive corrigindo no chat, não é culpa sua: ninguém te deu a pasta.",
+   "objeto": {
+    "comp": "chat_riscado",
+    "params": {
+     "msgs": [
+      [
+       "corrigindo",
+       "não, assim não…"
+      ],
+      [
+       "chat",
+       "de novo? eu já falei"
+      ],
+      [
+       "culpa",
+       "corrige isso, por favor"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "virada",
+   "fala": "Então anota, porque a pasta tem três peças, e a primeira é a que todo mundo pula.",
+   "objeto": {
+    "comp": "indice",
+    "params": {
+     "itens": [
+      "PROCESSO",
+      "CAIXA",
+      "PROVA"
+     ],
+     "em": "três",
+     "ativa_em": "primeira"
+    }
+   }
+  },
+  {
+   "tipo": "metodo",
+   "n": 1,
+   "nome": "PROCESSO",
+   "fala": "Um: o processo. Peça para a IA te entrevistar, uma pergunta por vez, até ela fazer sem você.",
+   "objeto": {
+    "comp": "pasta",
+    "params": {
+     "logo": "claude",
+     "titulo": "O processo",
+     "itens": [
+      [
+       "entrevistar",
+       "a IA te entrevista"
+      ],
+      [
+       "pergunta",
+       "uma pergunta por vez"
+      ],
+      [
+       "sem",
+       "até fazer sem você"
+      ]
+     ]
+    }
+   },
+   "fonte": "skills"
+  },
+  {
+   "tipo": "metodo",
+   "n": 2,
+   "nome": "CAIXA",
+   "fala": "Dois: a caixa. O que saiu certo uma vez fica guardado: o modelo, a planilha, o e-mail elogiado.",
+   "objeto": {
+    "comp": "manchete",
+    "params": {
+     "chapeu": "A CAIXA",
+     "icone": "📦",
+     "titulo": "O que deu certo fica guardado",
+     "linhas": [
+      [
+       "modelo",
+       "o modelo que funcionou"
+      ],
+      [
+       "planilha",
+       "a planilha certa"
+      ],
+      [
+       "elogiado",
+       "o e-mail que foi elogiado"
+      ]
+     ],
+     "titulo_em": "guardado"
+    }
+   }
+  },
+  {
+   "tipo": "metodo",
+   "n": 3,
+   "nome": "PROVA",
+   "fala": "Três: a prova. Uma checklist do que é pronto, e cada item tem que poder falhar.",
+   "objeto": {
+    "comp": "pasta",
+    "params": {
+     "titulo": "A prova",
+     "itens": [
+      [
+       "checklist",
+       "a checklist do que é pronto"
+      ],
+      [
+       "falhar",
+       "cada item pode falhar"
+      ]
+     ]
+    }
+   },
+   "fonte": "skills"
+  },
+  {
+   "tipo": "prova",
+   "fala": "E não é teoria: o é cê cê, um setup montado com essas pastas, venceu um hackathon da Anthropic com a Forum Ventures.",
+   "objeto": {
+    "comp": "selo_prova",
+    "params": {
+     "titulo": "VENCEU O HACKATHON",
+     "sub": "Anthropic × Forum Ventures",
+     "em": "venceu",
+     "icone_em": "setup",
+     "sub_em": "Forum"
+    }
+   },
+   "fonte": "hackathon"
+  },
+  {
+   "tipo": "ressalva",
+   "fala": "Mas atenção: a pasta não pensa por você, e montar a primeira dá trabalho. Comece por uma tarefa só, a que mais te irrita.",
+   "objeto": {
+    "comp": "ressalva",
+    "params": {
+     "itens": [
+      [
+       "pensa",
+       "a pasta não pensa por você"
+      ],
+      [
+       "trabalho",
+       "montar a 1ª pasta dá trabalho"
+      ]
+     ],
+     "dica": [
+      "comece",
+      "comece por uma tarefa só"
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "maxima",
+   "fala": "Ela não é burra. Ela só não sabe o teu trabalho.",
+   "objeto": {
+    "comp": "maxima",
+    "params": {
+     "linha1": "ELA NÃO É BURRA.",
+     "linha2": "ELA SÓ NÃO SABE O TEU TRABALHO.",
+     "linha2_em": "sabe",
+     "destaque": "TRABALHO"
+    }
+   }
+  },
+  {
+   "tipo": "cta",
+   "fala": "Toda semana tem kit novo, grátis, no inema ponto club. Eu já escolhi o meu lado: um agente só. E você? Um agente só ou um para cada tarefa? Comenta um ou vários.",
+   "objeto": {
+    "comp": "isca",
+    "params": {
+     "lado_tela": "EU: UM AGENTE SÓ",
+     "lado_em": "lado",
+     "q_em": "você",
+     "em": "Comenta"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "fila": "lives11",
+  "titulo": "Para de criar um agente para cada tarefa #shorts",
+  "descricao": "Um agente para o e-mail, outro para o Instagram, outro para as propostas: o fio que liga todos eles arrebenta. A própria Anthropic organiza de outro jeito, com Agent Skills: um agente só e uma pasta por tarefa. Dentro da pasta, três peças: o processo (a IA te entrevista, uma pergunta por vez), a caixa (o que deu certo fica guardado) e a prova (a checklist do que é pronto, e cada item pode falhar). Ressalva: a pasta não pensa por você e a primeira dá trabalho; comece por uma tarefa só. Curso aberto e gratuito no inema.club. Um agente só ou um para cada tarefa?",
+  "comentario_fixado": "Fontes: Agent Skills (Anthropic): https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills · ECC: https://github.com/affaan-m/ECC · Curso aberto e gratuito Claude como gestor de agentes: https://inematds.github.io/claude-gestor-de-agentes-v72/",
+  "contexto": "Short vertical do INEMA.CLUB (Nei Maldaner), canal lives11: um tema só, 'um agente só + uma pasta por tarefa' (Agent Skills). Gancho contrário: para de criar um agente para cada tarefa. Não citar nenhum criador nem perfil de onde as ideias vieram. Isca de opinião: a descrição termina com a pergunta 'Um agente só ou um para cada tarefa?'; ninguém recebe nada por comentar."
+ }
+}
