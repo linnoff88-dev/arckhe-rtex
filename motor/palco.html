@@ -2,11 +2,11 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@500;700;900&family=JetBrains+Mono:wght@500;800&family=Montserrat:wght@900&display=swap" rel="stylesheet">
 <script src="cena.js"></script>
-<!-- palco do rtex (28/10/2026): composição única 1080x1920, zero cortes; só o objeto troca, no tempo da palavra.
+<!-- palco do rtex (28/10/2026): composiçêo única 1080x1920, zero cortes; só o objeto troca, no tempo da palavra.
      Contrato com motor/render.mjs: window.pronto (Promise) + window.render(t) → Promise. Avatar no terço de baixo
      (y 1280–1920) entra no ffmpeg (motor/mix.sh); aqui essa faixa fica livre. Paleta INEMA: amarelo #FACC15 só como LETRA,
-     exceto a pílula das opções da isca de opinião (UM elemento: a única superfície amarela sólida do vídeo).
-     v1.1.0: quadro 0 com objeto-metáfora com dano (metafora "fio"); cartão final com a pergunta e as opções; nada útil na
+     exceto a pílula das opções da isca de opiniêo (UM elemento: a única superfície amarela sólida do vídeo).
+     v1.1.0: quadro 0 com objeto-metáfora com dano (metafora "fio"); cartêo final com a pergunta e as opções; nada útil na
      coluna direita dos ícones (x > 950). -->
 <style>
 :root{--bg:#0c0c10;--card:#16161e;--line:#272730;--tx:#e9e9ee;--tx2:#9a9aa6;--am:#FACC15;--ok:#2bff88;--bad:#ff2a1f;--warn:#F2B45C;--sky:#38bdf8}
@@ -104,7 +104,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:
 .fio .no{position:absolute;width:300px;height:92px;margin:-46px 0 0 -150px;display:grid;place-items:center;background:var(--card);
  border:3px solid var(--line);border-radius:24px;font:700 40px Inter;color:#fff;white-space:nowrap}
 .fio .x{position:absolute;margin:-36px 0 0 -26px;font:900 64px Inter;color:var(--bad)}
-/* isca de opinião + comentário (v1.1.0) */
+/* isca de opiniêo + comentário (v1.1.0) */
 .isca{text-align:center;padding:10px 80px 0 0}
 .isca .k{font:800 30px 'JetBrains Mono';letter-spacing:5px;color:var(--tx2)}
 .isca .lado{display:inline-block;margin-top:12px;font:800 32px 'JetBrains Mono';letter-spacing:2px;color:#fff;border:2px solid var(--line);border-radius:999px;padding:8px 26px;background:var(--card)}
@@ -211,7 +211,7 @@ const COMP={
   return `<div class="cx prova"><div class="tr" style="opacity:${.45+.55*k};transform:scale(${.85+.15*k})">${p.icone||'🏆'}</div>
    <div class="tt" style="${ent(t,b.ini+.3)}">${realce(p.titulo,t>=p.em-.15?(p.destaque||'VENCEU'):'')}</div><div class="sb" style="${ent(t,(p.sub_em||b.ini+.5)-.2,20)}">${p.sub}</div></div>`;},
  ressalva(b,t){const p=b.p;
-  return `<div class="cx"><div class="res" style="${ent(t,b.ini+.05)}"><div class="hd">⚠ ATENÇÃO</div>
+  return `<div class="cx"><div class="res" style="${ent(t,b.ini+.05)}"><div class="hd">⚠ ATENÇêO</div>
    ${p.itens.map(x=>`<div class="it" style="${dim(t,x.t-.2)}">${x.txt}</div>`).join('')}
    <div class="dc" style="${dim(t,p.dica.t-.15)}"><b>→</b> ${p.dica.txt}</div></div></div>`;},
  maxima(b,t){const p=b.p;
@@ -219,7 +219,7 @@ const COMP={
  isca(b,t){const p={...b.p,em:Math.max(b.p.em,b.ini+.2)},k=prog(t,p.em-.2,.4),op=p.opcoes||[];
   // a pergunta entra com o bloco; as opções (UMA pílula amarela, divisórias escuras) entram em "Comenta"
   // lado_tela entra em lado_em (o Nei diz o lado dele), a pergunta em q_em (ou com o bloco)
-  return `<div class="cx isca"><div class="k" style="${ent(t,b.ini+.05,20)}">💬 SUA OPINIÃO</div>
+  return `<div class="cx isca"><div class="k" style="${ent(t,b.ini+.05,20)}">💬 SUA OPINIêO</div>
    ${p.lado_tela?`<div class="lado" style="${ent(t,(p.lado_em||b.ini)-.15,16)}">${p.lado_tela}</div>`:''}
    <div class="q" style="${ent(t,(p.q_em||b.ini+.4)-.2)}">${p.pergunta}</div>
    ${op.length?`<div class="ops" style="font-size:${Math.min(100,Math.round(840/op.join('').length))}px;opacity:${k};transform:scale(${.85+.15*k})">${op.join('<i></i>')}</div>`:''}

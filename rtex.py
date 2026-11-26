@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""rtex — reel 9:16 do INEMA no padrão rtex, um tema por vídeo: gancho no quadro 0 (contrário, perda, estatística de medo ou
-história de terceiro; manchete curta + objeto com dano) → prova com fonte ou autoridade até 20 s → problema com absolvição →
+"""rtex — reel 9:16 do INEMA no padrêo rtex, um tema por vídeo: gancho no quadro 0 (contrário, perda, estatística de medo ou
+história de terceiro; manchete curta + objeto com dano) → prova com fonte ou autoridade até 20 s → problema com absolviçêo →
 "N peças" (os passos do método) com índice → método numerado → prova com fonte → ressalva honesta → máxima em antítese
-(silêncio antes) → CTA de OPINIÃO (pergunta com lado, sem entrega) com o cartão segurado. Avatar real do Nei (estúdio HeyGen) no terço de baixo, legenda karaokê, painéis no tempo da fala.
-Base copiada do r7ex v1.1.0 (ritmo, retempo, estúdio, render); composição própria (motor/palco.html). Ver README.md.
+(silêncio antes) → CTA de OPINIêO (pergunta com lado, sem entrega) com o cartêo segurado. Avatar real do Nei (estúdio HeyGen) no terço de baixo, legenda karaokê, painéis no tempo da fala.
+Base copiada do r7ex v1.1.0 (ritmo, retempo, estúdio, render); composiçêo própria (motor/palco.html). Ver README.md.
 
   python3 rtex.py novo <slug>             cria edicoes/<data>-<slug>/roteiro.json a partir de modelo/roteiro.json
-  python3 rtex.py checar <pasta>          validador do roteiro (gancho, estrutura, fala, isca de opinião, fontes, gatilhos;
+  python3 rtex.py checar <pasta>          validador do roteiro (gancho, estrutura, fala, isca de opiniêo, fontes, gatilhos;
                                           avisa sem gancho.referencias e sem frase de comunidade no CTA, 1.4.0)
   python3 rtex.py critico <pasta>         crítico de viralidade (producao/ia.yaml): gancho ≥ 8, média ≥ 7,2, nenhuma < 6; até 3 rodadas (D29)
   python3 rtex.py avatar-enviar <pasta>   manda a fala ao estúdio do HeyGen (precisa de avatar/APROVADO_HEYGEN)
@@ -16,7 +16,7 @@ Base copiada do r7ex v1.1.0 (ritmo, retempo, estúdio, render); composição pr�
   python3 rtex.py capa <pasta>            Codex desenha a capa chocante do quadro 0 (gancho.capa + manchete da tese), com prova
   python3 rtex.py cena <pasta>            roteiro + tempos → cena.js (motor/palco.html)
   python3 rtex.py render <pasta>          palco (tela :99) + avatar no terço de baixo + trilha → <pasta>/video.mp4
-  python3 rtex.py qa <pasta>              medições (duração, wpm, LUFS, silêncio, trocas/min, cartão, fonte) → build/qa.json + folha
+  python3 rtex.py qa <pasta>              medições (duraçêo, wpm, LUFS, silêncio, trocas/min, cartêo, fonte) → build/qa.json + folha
   python3 rtex.py enviar <pasta>          manda ao bot v3
   python3 rtex.py fila <pasta>            fim da fila do canal (a fila com timer do r7ex, canal de publicar.fila)
   python3 rtex.py fazer <pasta>           checar → prints + avatar → cena → render → qa
@@ -29,7 +29,7 @@ R = Path(__file__).resolve().parent
 sys.path.insert(0, str(R))
 from rtex import cena as CENA, pecas, retempo as RT, ritmo as RITMO  # noqa: E402
 
-VERSAO = "1.11.2"   # 1.11.2 = D29: corte próprio do crítico, aprovado fica aprovado, teto de 3 rodadas com saída marcada;1.9.2 = D26 fluência: ritmo sem esticar nem congelar, rosto sai após a última palavra (fecho da marca no terço de baixo), crítico com fala de gente + explicação concreta (17/11/2026); 1.8.2 = nunca calmo D25: abertura morna reprova, posicao do Nei, teste do leigo na capa e no crítico (17/11/2026); 1.7.2 = cena da capa em 36–58%, acima da legenda (17/11/2026); 1.7.1 = capa chocante do Codex no quadro 0, com prova e trava no render (17/11/2026); 1.6.1 = crítico pelo ia.yaml + trava de cota (17/11/2026); 1.4.0 = retenção: gancho.referencias + CTA de pertencimento (avisos) + loop do fim no crítico (13/11/2026); 1.3.0 = chamada D20: ganchos promessa/acusacao + crítico com teste dos 15 s (12/11/2026)
+VERSAO = "1.11.2"   # 1.11.2 = D29: corte próprio do crítico, aprovado fica aprovado, teto de 3 rodadas com saída marcada;1.9.2 = D26 fluência: ritmo sem esticar nem congelar, rosto sai após a última palavra (fecho da marca no terço de baixo), crítico com fala de gente + explicaçêo concreta (17/11/2026); 1.8.2 = nunca calmo D25: abertura morna reprova, posicao do Nei, teste do leigo na capa e no crítico (17/11/2026); 1.7.2 = cena da capa em 36–58%, acima da legenda (17/11/2026); 1.7.1 = capa chocante do Codex no quadro 0, com prova e trava no render (17/11/2026); 1.6.1 = crítico pelo ia.yaml + trava de cota (17/11/2026); 1.4.0 = retençêo: gancho.referencias + CTA de pertencimento (avisos) + loop do fim no crítico (13/11/2026); 1.3.0 = chamada D20: ganchos promessa/acusacao + crítico com teste dos 15 s (12/11/2026)
 PERFIL = Path(os.environ.get("RTEX_HEYGEN_PERFIL", Path.home() / ".cache/inemaccbot/perfil-heygen"))   # perfil compartilhado (tem trava própria)
 TEMPLATE_HEYGEN = os.environ.get("RTEX_HEYGEN_TEMPLATE", "TEMPLATE-AVATAR16")
 HEYGEN_DIR = R / "heygen"
@@ -38,7 +38,7 @@ ORDEM = ["tese", "autoridade", "problema", "virada", "metodo", "prova", "ressalv
 OBRIGATORIOS = {"tese", "problema", "virada", "metodo", "prova", "ressalva", "maxima", "cta"}
 COMPS = {"tese", "contador", "chat_riscado", "indice", "pasta", "repo", "manchete", "selo_prova", "ressalva", "maxima", "isca"}
 PROVA = {"contador", "repo", "selo_prova"}       # objeto que carrega número/print com fonte na tela
-DUR_MIN, DUR_MAX = 60, 90                        # alvo do rtex curto (s), cartão incluído
+DUR_MIN, DUR_MAX = 60, 90                        # alvo do rtex curto (s), cartêo incluído
 WPM_MIN, WPM_MAX = 160, 190
 CORTE_MEDIA = 7.2                                # D29: média mínima do crítico no rtex (r7ex: 7,5)
 
@@ -84,8 +84,8 @@ def gatilhos(b):
 # ------------------------------------------------------------------ gancho e isca (v1.1.0, 28/10/2026)
 GANCHOS = {"contrario": "manda parar algo que todo mundo faz", "perda": "perda hipotética (e se X sumisse?)",
            "estatistica_medo": "estatística de medo com fonte na tela", "historia_terceiro": "história de terceiro com número",
-           # 1.3.0 (D20, Nei 12/11/2026: "não adianta estar claro e correto se não chama atenção, não mexe na dor ou desejo")
-           "promessa": "o ganho com a garantia verdadeira, em 'você' (o seu agente nunca mais vai dizer pronto se não tiver provado; é isso que este método faz)",
+           # 1.3.0 (D20, Nei 12/11/2026: "nêo adianta estar claro e correto se nêo chama atençêo, nêo mexe na dor ou desejo")
+           "promessa": "o ganho com a garantia verdadeira, em 'você' (o seu agente nunca mais vai dizer pronto se nêo tiver provado; é isso que este método faz)",
            "acusacao": "revela o que está acontecendo com a pessoa, em 'você' (seu agente mente pra você)"}
 VOCE = re.compile(r"\b(voc[eê]s?|seus?|suas?|te|teu|tua)\b", re.I)
 METAFORAS = {"fio"}                              # objeto-metáfora com dano no quadro 0 (motor/palco.html, comp tese)
@@ -96,40 +96,40 @@ PROMESSA = re.compile(r"\b(te|lhe|vos)\s+(mando|envio|passo|mandarei|enviarei|en
                       r"\bmand[aoe]r?\s+o\s+link\b|\blink\s+na\s+bio\b|\bcomenta\s+\S+\s+que\b|\bcomente\s+\S+\s+que\b|"
                       r"\b(para|pra)\s+(receber|ganhar)\b|\bno\s+privado\b|\bna\s+dm\b|\bno\s+direct\b", re.I)
 FIXADO = re.compile(r"\bfixad[oa]\b", re.I)          # na fala: "está no fixado" vira recompensa por comentar
-ABSOLVE = re.compile(r"n[aã]o\s+[eé]\s+(culpa|falha|defeito)\s+(sua|tua|seu|teu)|a\s+culpa\s+n[aã]o\s+[eé]\s+(sua|tua)|"
-                     r"n[aã]o\s+[eé]\s+(voc[eê]|tu)\b", re.I)
-OPCAO = re.compile(r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9]{2,14}")
+ABSOLVE = re.compile(r"n[aê]o\s+[eé]\s+(culpa|falha|defeito)\s+(sua|tua|seu|teu)|a\s+culpa\s+n[aê]o\s+[eé]\s+(sua|tua)|"
+                     r"n[aê]o\s+[eé]\s+(voc[eê]|tu)\b", re.I)
+OPCAO = re.compile(r"[A-ZÁÉÍÓÚÂÊÔêÕÇ0-9]{2,14}")
 PROVA_ATE = 20                                   # s: número com fonte ou autoridade na tela até aqui
 
 
-# D25 (Nei 17/11/2026): "nenhum vídeo tem que sair calmo; r7ex ou rtex não são vídeos calmos, são provocativos, são virais e
-# têm que ter gancho, fonte de imagem e de narração". Mesma regra do r7ex 1.9.7 (inema-design/regras/chamada.md §2b).
+# D25 (Nei 17/11/2026): "nenhum vídeo tem que sair calmo; r7ex ou rtex nêo sêo vídeos calmos, sêo provocativos, sêo virais e
+# têm que ter gancho, fonte de imagem e de narraçêo". Mesma regra do r7ex 1.9.7 (inema-design/regras/chamada.md §2b).
 MORNA = re.compile(r"^\W*(e\s+)?(voc[eê]s?\s+(j[aá]\s+)?(pensou|pensaram|imaginou|ouviu\s+falar|conhece|quer\s+saber|gostaria)|"
                    r"j[aá]\s+(pensou|imaginou|ouviu)|imagin[ae]\b|pense\s+n|neste\s+v[ií]deo|hoje\s+(vamos|eu\s+vou)|vamos\s+falar)", re.I)
 TIPOS_POSICAO = ("contrario", "acusacao")
 
 
 def checar_tom(r, bl, erros, avisos):
-    """D25: a 1ª frase da tese afirma com pressão; com `posicao` (opinião do Nei) o gancho é contrario/acusacao, sem pergunta."""
+    """D25: a 1ª frase da tese afirma com pressêo; com `posicao` (opiniêo do Nei) o gancho é contrario/acusacao, sem pergunta."""
     if not bl:
         return
     frase1 = re.split(r"(?<=[.!?])\s", (bl[0].get("fala") or "").strip())[0]
     if MORNA.search(frase1):
-        erros.append(f"abertura morna ('{frase1[:60]}'): a 1ª frase afirma com pressão — manda, acusa ou contradiz (D25)")
+        erros.append(f"abertura morna ('{frase1[:60]}'): a 1ª frase afirma com pressêo — manda, acusa ou contradiz (D25)")
     pos = str(r.get("posicao") or "").strip()
     if not pos:
-        avisos.append("sem 'posicao': se a tese é opinião do Nei, escreva-a com as palavras dele em 1ª pessoa (D25)")
+        avisos.append("sem 'posicao': se a tese é opiniêo do Nei, escreva-a com as palavras dele em 1ª pessoa (D25)")
         return
     g = (r.get("gancho") or {}).get("tipo")
     if g not in TIPOS_POSICAO:
-        erros.append(f"'posicao' (opinião do Nei) com gancho '{g}': use {' ou '.join(TIPOS_POSICAO)}; o número vira prova logo depois (D25)")
+        erros.append(f"'posicao' (opiniêo do Nei) com gancho '{g}': use {' ou '.join(TIPOS_POSICAO)}; o número vira prova logo depois (D25)")
     if frase1.rstrip().endswith("?"):
-        erros.append(f"'posicao' com tese em pergunta ('{frase1[:60]}'): afirme a posição do Nei (D25)")
+        erros.append(f"'posicao' com tese em pergunta ('{frase1[:60]}'): afirme a posiçêo do Nei (D25)")
 
 
 def checar_gancho(r, bl, tipos, erros, avisos):
     """quadro 0 + 3 primeiros segundos: tipo de gancho, manchete curta e agressiva, objeto-metáfora com dano, prova ≤ 20 s,
-    problema com absolvição logo depois, um tema por vídeo"""
+    problema com absolviçêo logo depois, um tema por vídeo"""
     g = (r.get("gancho") or {}).get("tipo")
     if g not in GANCHOS:
         erros.append("gancho.tipo: um de " + ", ".join(f"'{k}' ({v})" for k, v in GANCHOS.items()))
@@ -138,7 +138,7 @@ def checar_gancho(r, bl, tipos, erros, avisos):
     t0 = bl[0]; tela = t0.get("tela") or {}; linhas = tela.get("linhas") or []
     manchete = " ".join(linhas)
     if not linhas or len(manchete.split()) > 9:   # 1.3.0 (Nei 12/11/2026): clara e completa; era ≤ 6
-        erros.append(f"manchete do quadro 0 com {len(manchete.split())} palavras (máx. 9: a informação inteira, clara, entendida sem som)")
+        erros.append(f"manchete do quadro 0 com {len(manchete.split())} palavras (máx. 9: a informaçêo inteira, clara, entendida sem som)")
     elif len(manchete.split()) > 6:
         avisos.append(f"manchete com {len(manchete.split())} palavras: confira na folha se cabe no quadro 0")
     if any(l != l.upper() for l in linhas):
@@ -163,7 +163,7 @@ def checar_gancho(r, bl, tipos, erros, avisos):
     if not (r.get("gancho") or {}).get("capa"):   # 1.7.1: capa chocante do Codex no quadro 0
         erros.append("gancho.capa: descreva a cena chocante do quadro 0 (momento da perda/quebra ligado à manchete); "
                      "`rtex.py capa` pede ao Codex")
-    # prova até 20 s, problema com absolvição logo depois
+    # prova até 20 s, problema com absolviçêo logo depois
     wps = (WPM_MIN + WPM_MAX) / 2 / 60
     k = next((i for i, b in enumerate(bl) if b.get("fonte") or b.get("tipo") == "autoridade"), None)
     if k is None:
@@ -176,19 +176,19 @@ def checar_gancho(r, bl, tipos, erros, avisos):
             erros.append("o problema do espectador vem logo depois da 1ª prova")
     pb = next((b for b in bl if b.get("tipo") == "problema"), None)
     if pb and not ABSOLVE.search(pb.get("fala") or ""):
-        erros.append("problema: absolva o espectador na fala ('não é culpa sua')")
+        erros.append("problema: absolva o espectador na fala ('nêo é culpa sua')")
     fm = {b.get("fonte") for b in bl if b.get("tipo") == "metodo" and b.get("fonte")}
     if len(fm) >= 3:
-        erros.append(f"método com {len(fm)} fontes diferentes = lista de temas; um tema por vídeo, as peças são os passos do método")
+        erros.append(f"método com {len(fm)} fontes diferentes = lista de temas; um tema por vídeo, as peças sêo os passos do método")
 
 
 def checar_isca(r, bl, erros, avisos):
-    """isca de OPINIÃO: pergunta forte, com lado, respondida com a própria opinião; nada é entregue a quem comenta"""
+    """isca de OPINIêO: pergunta forte, com lado, respondida com a própria opiniêo; nada é entregue a quem comenta"""
     i = r.get("isca") or {}
     if "palavra" in i:
-        erros.append("isca.palavra acabou (v1.1.0, 28/10/2026): a isca agora é de opinião — use isca.tipo 'opiniao' + pergunta + opcoes")
+        erros.append("isca.palavra acabou (v1.1.0, 28/10/2026): a isca agora é de opiniêo — use isca.tipo 'opiniao' + pergunta + opcoes")
     if "entregavel" in i:
-        erros.append("isca.entregavel acabou (v1.1.0): ninguém recebe nada por comentar (o Nei não responde comentário) — tire o campo")
+        erros.append("isca.entregavel acabou (v1.1.0): ninguém recebe nada por comentar (o Nei nêo responde comentário) — tire o campo")
     if i.get("tipo") != "opiniao":
         erros.append("isca.tipo: 'opiniao'")
     perg = (i.get("pergunta") or "").strip()
@@ -205,27 +205,27 @@ def checar_isca(r, bl, erros, avisos):
                 if not OPCAO.fullmatch(str(x)):
                     erros.append(f"isca.opcoes: '{x}' tem de ser UMA palavra em CAIXA ALTA")
                 elif CENA.n(x) not in ctan:
-                    erros.append(f"a opção '{x}' tem de ser dita na fala do CTA")
+                    erros.append(f"a opçêo '{x}' tem de ser dita na fala do CTA")
     else:
         ex = (i.get("exemplo") or "").strip()
         if not ex or len(ex) > 24:
-            erros.append("pergunta aberta (sem opcoes): isca.exemplo = a resposta curta que a mão digita no cartão (≤ 24 caracteres)")
+            erros.append("pergunta aberta (sem opcoes): isca.exemplo = a resposta curta que a mêo digita no cartêo (≤ 24 caracteres)")
     pw = [CENA.n(w) for w in perg.split() if len(CENA.n(w)) >= 3]
     if pw and sum(w in ctan for w in pw) / len(pw) < .8:
         erros.append("a pergunta da tela tem de ser dita na fala do CTA (≥ 80% das palavras)")
     if not (i.get("lado") or "").strip():
-        erros.append("isca.lado: a posição do Nei, dita antes da pergunta, para provocar")
+        erros.append("isca.lado: a posiçêo do Nei, dita antes da pergunta, para provocar")
     ten = (i.get("tensao") or "").strip()
     if not ten or " " in ten:
-        erros.append("isca.tensao: UMA palavra da pergunta plantada no quadro 0 (a tensão volta no fim)")
+        erros.append("isca.tensao: UMA palavra da pergunta plantada no quadro 0 (a tensêo volta no fim)")
     elif bl:
         t0 = bl[0]
         if CENA.n(ten) not in CENA.n(" ".join((t0.get("tela") or {}).get("linhas") or []) + " " + (t0.get("fala") or "")):
-            erros.append(f"a tensão '{ten}' tem de estar no quadro 0 (manchete ou fala da tese)")
+            erros.append(f"a tensêo '{ten}' tem de estar no quadro 0 (manchete ou fala da tese)")
         if CENA.n(ten) not in CENA.n(perg):
-            erros.append(f"a tensão '{ten}' tem de estar na pergunta")
+            erros.append(f"a tensêo '{ten}' tem de estar na pergunta")
         if not any(CENA.n(ten) in CENA.n(b.get("fala") or "") for b in bl if b.get("tipo") in ("maxima", "cta")):
-            erros.append(f"a tensão '{ten}' volta no fim (fala da máxima ou do CTA)")
+            erros.append(f"a tensêo '{ten}' volta no fim (fala da máxima ou do CTA)")
     pub = r.get("publicar") or {}
     if perg and not CENA.n(pub.get("descricao", "")).endswith(CENA.n(perg)):
         erros.append("publicar.descricao termina com a pergunta da isca")
@@ -236,20 +236,20 @@ def checar_isca(r, bl, erros, avisos):
     for onde, txt in textos:
         m = PROMESSA.search(txt)
         if m:
-            erros.append(f"{onde}: '{m.group(0)}' promete entrega — a isca é de opinião, o Nei não responde ninguém")
+            erros.append(f"{onde}: '{m.group(0)}' promete entrega — a isca é de opiniêo, o Nei nêo responde ninguém")
     for k, b in enumerate(bl, 1):
         if FIXADO.search(b.get("fala") or ""):
-            erros.append(f"bloco {k}: a fala não manda ao comentário fixado (vira recompensa por comentar)")
+            erros.append(f"bloco {k}: a fala nêo manda ao comentário fixado (vira recompensa por comentar)")
 
 
-# ------------------------------------------------------------------ retenção (1.4.0, Nei 13/11/2026: "aplica")
+# ------------------------------------------------------------------ retençêo (1.4.0, Nei 13/11/2026: "aplica")
 REF_CAMPOS = ("canal", "titulo", "abertura", "gatilho")
 PERTENCE = re.compile(r"\btoda\s+semana\b|\bcomunidade\b|\ba\s+gente\b|\bjunt[oa]s?\b|\bfaz\s+parte\b", re.I)
 
 
 def checar_retencao(r, bl, avisos):
     """só AVISA. gancho.referencias = 3–5 {canal, titulo, abertura, gatilho} de quem fala do tema no YouTube (régua do
-    crítico; número de terceiro não entra no roteiro). CTA: frase de comunidade com o inema ponto club ANTES da isca."""
+    crítico; número de terceiro nêo entra no roteiro). CTA: frase de comunidade com o inema ponto club ANTES da isca."""
     refs = (r.get("gancho") or {}).get("referencias")
     if not refs:
         avisos.append("gancho sem 'referencias' (3–5 {canal, titulo, abertura, gatilho} de quem fala do tema no YouTube: "
@@ -295,7 +295,7 @@ def cmd_checar(pasta):
         erros.append(f"falta o bloco '{t}'")
     for t in ("autoridade",):
         if t not in tipos:
-            avisos.append(f"sem bloco '{t}' (o padrão tem)")
+            avisos.append(f"sem bloco '{t}' (o padrêo tem)")
     if tipos and tipos[0] != "tese":
         erros.append("o 1º bloco é a tese (escrita no quadro 0)")
     if tipos and tipos[-1] != "cta":
@@ -307,7 +307,7 @@ def cmd_checar(pasta):
         if len(nomes) != len(met):
             erros.append(f"o índice anuncia {len(nomes)} peças e o método tem {len(met)} itens (fala ↔ tela)")
         if [b.get("nome") for b in met] != nomes:
-            erros.append("os nomes do índice não batem com os 'nome' dos itens do método, na mesma ordem")
+            erros.append("os nomes do índice nêo batem com os 'nome' dos itens do método, na mesma ordem")
         if [b.get("n") for b in met] != list(range(1, len(met) + 1)):
             erros.append("itens do método numerados 1..N em ordem")
     if not 2 <= len(met) <= 6:
@@ -327,13 +327,13 @@ def cmd_checar(pasta):
             avisos.append(f"bloco {i}: frase longa (> 22 palavras)")
         c = (b.get("objeto") or {}).get("comp")
         if c not in COMPS:
-            erros.append(f"bloco {i}: objeto.comp '{c}' não existe ({', '.join(sorted(COMPS))})")
+            erros.append(f"bloco {i}: objeto.comp '{c}' nêo existe ({', '.join(sorted(COMPS))})")
         leg = CENA.n(legenda_de(r, f)); falan = CENA.n(f)
         for w in gatilhos(b):
             if " " in str(w).strip():
                 erros.append(f"bloco {i}: gatilho '{w}' tem mais de uma palavra")
             elif CENA.n(w) not in falan and CENA.n(w) not in leg:
-                erros.append(f"bloco {i}: gatilho '{w}' não está na fala")
+                erros.append(f"bloco {i}: gatilho '{w}' nêo está na fala")
         if c in PROVA and not b.get("fonte"):
             erros.append(f"bloco {i}: {c} mostra número/print — precisa de 'fonte'")
     ids = {x["id"]: x for x in r.get("fontes") or []}
@@ -341,7 +341,7 @@ def cmd_checar(pasta):
         if b.get("fonte"):
             fo = ids.get(b["fonte"])
             if not fo:
-                erros.append(f"bloco {i}: fonte '{b['fonte']}' não existe em fontes[]")
+                erros.append(f"bloco {i}: fonte '{b['fonte']}' nêo existe em fontes[]")
             elif not fo.get("verificado_em") or not fo.get("valor"):
                 erros.append(f"fonte '{fo['id']}' sem valor/verificado_em")
             else:
@@ -357,7 +357,7 @@ def cmd_checar(pasta):
     seg = palavras / ((WPM_MIN + WPM_MAX) / 2) * 60
     estim = seg + 0.75 + RITMO.CAUDA
     if not DUR_MIN <= estim <= DUR_MAX:
-        erros.append(f"{palavras} palavras ≈ {estim:.0f} s com o cartão (alvo {DUR_MIN}–{DUR_MAX} s a ~175 palavras/min)")
+        erros.append(f"{palavras} palavras ≈ {estim:.0f} s com o cartêo (alvo {DUR_MIN}–{DUR_MAX} s a ~175 palavras/min)")
     if not 150 <= palavras <= 215:
         avisos.append(f"{palavras} palavras (curto: 160–210)")
     checar_gancho(r, bl, tipos, erros, avisos)
@@ -373,11 +373,11 @@ def cmd_checar(pasta):
         pa = (r.get("ritmo") or {}).get("pausa_antes") or {}
         k = tipos.index("maxima") + 1
         if not isinstance(pa, dict) or pa.get("parte") != k:
-            erros.append(f"ritmo.pausa_antes.parte tem de ser {k} (o bloco da máxima) — o padrão do ritmo.py cairia no lugar errado")
+            erros.append(f"ritmo.pausa_antes.parte tem de ser {k} (o bloco da máxima) — o padrêo do ritmo.py cairia no lugar errado")
         elif CENA.n(pa.get("de", "")) not in CENA.n(mx["fala"].split()[0]):
-            avisos.append("ritmo.pausa_antes.de não é a 1ª palavra da máxima")
-    # v1.1.0: conta o bloco que mostra FONTE na tela (qualquer objeto com 'fonte'), não o tipo do objeto — com um tema só,
-    # os passos do método também citam a fonte (ex.: a documentação das Agent Skills na pasta)
+            avisos.append("ritmo.pausa_antes.de nêo é a 1ª palavra da máxima")
+    # v1.1.0: conta o bloco que mostra FONTE na tela (qualquer objeto com 'fonte'), nêo o tipo do objeto — com um tema só,
+    # os passos do método também citam a fonte (ex.: a documentaçêo das Agent Skills na pasta)
     if sum(bool(b.get("fonte")) for b in bl) * 3 < len(bl):
         erros.append("menos de 1 em 3 blocos mostra fonte na tela ('fonte' em fontes[])")
     if not (r.get("publicar") or {}).get("fila"):
@@ -386,8 +386,8 @@ def cmd_checar(pasta):
         log("aviso:", a)
     if erros:
         falha("\n  - " + "\n  - ".join(erros))
-    log(f"roteiro OK: {len(bl)} blocos, {len(met)} peças, {palavras} palavras (≈ {estim:.0f} s com o cartão), "
-        f"gancho {(r.get('gancho') or {}).get('tipo')}, isca de opinião: {isca}")
+    log(f"roteiro OK: {len(bl)} blocos, {len(met)} peças, {palavras} palavras (≈ {estim:.0f} s com o cartêo), "
+        f"gancho {(r.get('gancho') or {}).get('tipo')}, isca de opiniêo: {isca}")
     return r
 
 
@@ -399,7 +399,7 @@ def critico_aprovado(c):
 
 
 def critico_serve(c):
-    """D29: depois de 3 rodadas segue, marcado como sugestão, o roteiro sem bloqueio com tese ≥ 7 e o resto no corte."""
+    """D29: depois de 3 rodadas segue, marcado como sugestêo, o roteiro sem bloqueio com tese ≥ 7 e o resto no corte."""
     n = c["notas"]
     return not c.get("bloqueios") and n[0] >= 7 and sum(n) / len(n) >= CORTE_MEDIA and min(n) >= 6
 
@@ -408,7 +408,7 @@ def orcamento_fala(r):
     tot = sum(len((b.get("fala") or "").split()) for b in r["blocos"])
     teto = int((DUR_MAX - 0.75 - RITMO.CAUDA) * (WPM_MIN + WPM_MAX) / 2 / 60); sobra = max(teto - tot, 0)
     return (f"\n\nORÇAMENTO DE TAMANHO DESTE ROTEIRO: a fala soma {tot} palavras e o teto é {teto} (vídeo de até {DUR_MAX} s). "
-            f"Somando todas as reescritas de fala que você puser em `melhorar`, o acréscimo não pode passar de {sobra} "
+            f"Somando todas as reescritas de fala que você puser em `melhorar`, o acréscimo nêo pode passar de {sobra} "
             "palavras. Sem folga, cada reescrita tem no máximo o tamanho da fala que troca.")
 
 
@@ -428,14 +428,14 @@ def cmd_critico(pasta):
         try:
             txt = executar("critico", pedido, p, arquivos=anexos)
         except CotaEsgotada as e:
-            falha(f"crítico sem cota: {e}. NÃO reescreva o roteiro: ele não foi julgado; rode de novo depois.")
+            falha(f"crítico sem cota: {e}. NêO reescreva o roteiro: ele nêo foi julgado; rode de novo depois.")
         except Exception as e:
-            falha(f"crítico não rodou: {str(e)[:200]}")
+            falha(f"crítico nêo rodou: {str(e)[:200]}")
         try:
             c = json.loads(txt[txt.index("{"): txt.rindex("}") + 1])
             c["notas"] = [int(x["nota"]) for x in sorted(c["blocos"], key=lambda x: x["n"])]
         except Exception as e:
-            falha(f"crítico não respondeu direito: {str(e)[:200]}")
+            falha(f"crítico nêo respondeu direito: {str(e)[:200]}")
         return c
 
     textos = [json.dumps((b.get("objeto") or {}).get("params") or {}, ensure_ascii=False) for b in r["blocos"]]
@@ -450,7 +450,7 @@ def cmd_critico(pasta):
     for nota in notas:
         log("crítico:", nota)
     if c.get("saida") == "sugestao":
-        log("crítico: SEGUE COM SUGESTÕES (D29): 3 rodadas sem aprovação, sem bloqueio e dentro da régua mínima")
+        log("crítico: SEGUE COM SUGESTÕES (D29): 3 rodadas sem aprovaçêo, sem bloqueio e dentro da régua mínima")
         return
     if not critico_aprovado(c):
         falha("crítico reprovou:\n  - " + "\n  - ".join([f"BLOQUEIO: {b}" for b in c.get("bloqueios") or []] +
@@ -463,7 +463,7 @@ def avatar_enviar(pasta):
     if (av / "avatar.mp4").exists() or (av / "video_id.txt").exists():
         log("avatar já enviado"); return
     if not (av / "APROVADO_HEYGEN").exists():
-        falha("falta avatar/APROVADO_HEYGEN (o HeyGen só roda com o OK do Nei para esta produção)")
+        falha("falta avatar/APROVADO_HEYGEN (o HeyGen só roda com o OK do Nei para esta produçêo)")
     cmd_checar(pasta)
     falas(p, r)
     (av / "fala.txt").write_text(" ".join(b["fala"].strip() for b in r["blocos"]) + "\n")
@@ -473,10 +473,10 @@ def avatar_enviar(pasta):
                        stdout=lg, stderr=subprocess.STDOUT, timeout=12000)
     s = (av / "studio.log").read_text()
     if "ERRO:" in s:
-        falha("estúdio: " + s[s.index("ERRO:"):][:200] + "  (sessão caiu? abra o login na tela do Nei)")
+        falha("estúdio: " + s[s.index("ERRO:"):][:200] + "  (sessêo caiu? abra o login na tela do Nei)")
     m = re.search(r"create-v4/([0-9a-f]{32})", s)
     if not m:
-        falha("estúdio não devolveu o id (avatar/studio.log)")
+        falha("estúdio nêo devolveu o id (avatar/studio.log)")
     (av / "video_id.txt").write_text(m.group(1))
     log("avatar enviado ao estúdio:", m.group(1))
 
@@ -510,15 +510,15 @@ def cmd_avatar(pasta, de=None):
         d, sem = RT.retempo(p)
         log(f"avatar {d:.1f} s · fala × roteiro {sem:.0%}")
         if sem < 0.85:
-            falha(f"o avatar não fala o roteiro ({sem:.0%} < 85%)")
+            falha(f"o avatar nêo fala o roteiro ({sem:.0%} < 85%)")
     rt = RITMO.aplicar(p, r)
     if rt:
         log(f"ritmo: {rt['wpm_heygen']:.0f} → {rt['wpm']:.0f} palavras/min (×{rt['k']}) · pausa {rt['pausa']['inserida']:.2f} s "
-            f"antes da máxima · cartão {rt['cauda']:.1f} s · {rt['duracao']:.1f} s")
+            f"antes da máxima · cartêo {rt['cauda']:.1f} s · {rt['duracao']:.1f} s")
 
 
 def cmd_prints(pasta):
-    """prints reais das páginas do GitHub (cartão com o domínio) e logos dos produtos citados"""
+    """prints reais das páginas do GitHub (cartêo com o domínio) e logos dos produtos citados"""
     p, r = roteiro(pasta); pr_dir = p / "prints"; pr_dir.mkdir(exist_ok=True)
     for i, b in enumerate(r["blocos"], 1):
         o = b.get("objeto") or {}
@@ -545,7 +545,7 @@ def cmd_cena(pasta):
 def cmd_render(pasta):
     p, r = roteiro(pasta)
     if not (p / "capa/abertura.codex.json").exists() and os.environ.get("RTEX_CAPA_ANTIGA") != "1":
-        falha("quadro 0 sem capa do Codex (capa/abertura.codex.json): rode `rtex.py capa` (1.7.1). Edição antiga: RTEX_CAPA_ANTIGA=1")
+        falha("quadro 0 sem capa do Codex (capa/abertura.codex.json): rode `rtex.py capa` (1.7.1). Ediçêo antiga: RTEX_CAPA_ANTIGA=1")
     env = dict(os.environ, DISPLAY=TELA, MUSICA=str(R / "assets/trilha.mp3"))
     with open(p / "build-render.log", "w") as lg:
         res = subprocess.run(["bash", R / "motor/mix.sh", p, p / "video.mp4"], cwd=R, env=env, stdout=lg, stderr=subprocess.STDOUT,
@@ -579,19 +579,19 @@ def cmd_fila(pasta):
                     "--contexto", pub["contexto"], "--canal", pub.get("fila", "lives11")], check=True)
 
 
-# Capa chocante (1.7.1, Nei 17/11/2026: "se não tem este padrão vamos criar este padrão para o r7ex e o rtex"). O quadro 0 era só
+# Capa chocante (1.7.1, Nei 17/11/2026: "se nêo tem este padrêo vamos criar este padrêo para o r7ex e o rtex"). O quadro 0 era só
 # HTML (manchete + metáfora "fio"); agora a capa é uma arte do Codex image_gen com a manchete desenhada dentro, mostrando o momento
 # da perda/quebra ou o "depois" chocante. O render recusa roteiro sem capa/abertura.codex.json (prova byte a byte do generated_images).
-CHOQUE = ("PADRÃO CAPA CHOCANTE: tem de parar o dedo num relance, como pôster de filme de suspense. Foto cinematográfica realista, "
+CHOQUE = ("PADRêO CAPA CHOCANTE: tem de parar o dedo num relance, como pôster de filme de suspense. Foto cinematográfica realista, "
           "UMA cena só, mostrando o MOMENTO da perda, da quebra ou o \"depois\" chocante (o que dá errado se nada mudar), nunca a "
-          "solução pronta, nunca anúncio calmo de produto (nada de mão apertando botão, documentos com check verde, escritório "
+          "soluçêo pronta, nunca anúncio calmo de produto (nada de mêo apertando botêo, documentos com check verde, escritório "
           "arrumado). Luz dramática de cima ou contraluz, sombras profundas, contraste alto; luz vermelha #ff2a1f no perigo; fundo "
           "escuro #0c0c10. Sem mascote, sem robô fofo (robô = humanoide industrial estilo Tesla Optimus de visor preto), sem "
           "hologramas, sem logotipos, sem marca d'água, sem pessoa reconhecível (rosto de lado, na sombra ou fora do quadro). "
           "Telas e papéis sem texto legível. "
-          # D25 (Nei 17/11/2026): metáfora que pede para pensar não para o gestor; a cena tem de ser entendida num relance.
-          "TESTE DO LEIGO: quem não sabe nada de IA (um gestor, um dono de empresa) entende a cena em 1 segundo: uma situação "
-          "concreta do mundo dele (taxímetro girando em R$, fatura enorme, sala de reunião, celular travado), não metáfora abstrata.")
+          # D25 (Nei 17/11/2026): metáfora que pede para pensar nêo para o gestor; a cena tem de ser entendida num relance.
+          "TESTE DO LEIGO: quem nêo sabe nada de IA (um gestor, um dono de empresa) entende a cena em 1 segundo: uma situaçêo "
+          "concreta do mundo dele (taxímetro girando em R$, fatura enorme, sala de reuniêo, celular travado), nêo metáfora abstrata.")
 GERADAS = [Path.home() / d / "generated_images" for d in (".codex", ".codex-2")]
 
 
@@ -619,15 +619,15 @@ def cmd_capa(pasta):
     if (capa / "abertura.codex.json").exists() and a.exists():
         log("capa/abertura.png já tem prova do Codex; para refazer, apague capa/abertura.png e capa/abertura.codex.json"); return
     manchete = " ".join(tese["tela"]["linhas"]); dest = tese["tela"].get("destaque") or ""
-    pedido = (f"Gere 1 imagem com a ferramenta de geração de imagem (image_gen) e salve nesta pasta como abertura.png, PNG, RETRATO 9:16 "
+    pedido = (f"Gere 1 imagem com a ferramenta de geraçêo de imagem (image_gen) e salve nesta pasta como abertura.png, PNG, RETRATO 9:16 "
               f"(o maior tamanho vertical disponível). {CHOQUE}\n\n"
               f"Manchete ESCRITA DENTRO da arte, em português, CAIXA ALTA, fonte sem serifa extra bold enorme, em 2 a 3 linhas: "
               f"\"{manchete}\" — tudo em branco, MENOS \"{dest}\", em amarelo #FACC15. A manchete fica entre 9% e 40% da altura, "
               f"margem de 7% à esquerda e de 13% à direita (nada encosta na borda). Contraste alto, legível em miniatura. Confira a "
               f"grafia exata, com acentos; nenhuma outra palavra na imagem.\n"
               f"Cena chocante inteira, compacta, entre 36% e 58% da altura, ligada à manchete: {cena}\n"
-              f"Os 40% de baixo da imagem: só continuação escura e lisa do cenário, sem texto e sem objeto importante (ali entram a "
-              f"legenda e o rosto do apresentador).\n\nNão mexa em nenhum outro arquivo da pasta. Ao final, diga o caminho original em "
+              f"Os 40% de baixo da imagem: só continuaçêo escura e lisa do cenário, sem texto e sem objeto importante (ali entram a "
+              f"legenda e o rosto do apresentador).\n\nNêo mexa em nenhum outro arquivo da pasta. Ao final, diga o caminho original em "
               f"generated_images de onde a abertura.png foi copiada.\n")
     (capa / "pedido.txt").write_text(pedido)
     a.unlink(missing_ok=True)
@@ -636,9 +636,9 @@ def cmd_capa(pasta):
         subprocess.run(["codex", "exec", "--skip-git-repo-check", "--dangerously-bypass-approvals-and-sandbox"], input=pedido, text=True,
                        cwd=capa, stdout=lg, stderr=subprocess.STDOUT, timeout=1800)
     if not a.exists():
-        falha("o Codex não gerou capa/abertura.png (capa/codex.log); não usar outro gerador sem o OK do Nei")
+        falha("o Codex nêo gerou capa/abertura.png (capa/codex.log); nêo usar outro gerador sem o OK do Nei")
     if not prova_codex(a, pedido):
-        falha("capa/abertura.png não é cópia de uma imagem do Codex image_gen (generated_images)")
+        falha("capa/abertura.png nêo é cópia de uma imagem do Codex image_gen (generated_images)")
     pecas.vertical(a)                                    # 1080x1920; a prova guarda o sha da imagem gerada, antes do ajuste
     log("capa/abertura.png ok (prova em capa/abertura.codex.json) — LEIA a imagem antes do render")
 

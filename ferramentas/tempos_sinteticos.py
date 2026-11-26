@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Prévia do palco ANTES do avatar: escreve avatar/tempos.json + avatar/ritmo.json sintéticos (palavras a ~182/min,
-0,75 s de silêncio antes da máxima, 9 s de cartão) numa CÓPIA da edição, para achar bug de layout sem esperar o HeyGen.
+0,75 s de silêncio antes da máxima, 9 s de cartêo) numa CÓPIA da ediçêo, para achar bug de layout sem esperar o HeyGen.
 uso: python3 ferramentas/tempos_sinteticos.py <pasta-copia>   (depois: rtex.py cena + node motor/render.mjs <pasta> --quadros …)"""
 import json, sys
 from pathlib import Path

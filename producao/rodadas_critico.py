@@ -1,10 +1,10 @@
-"""Portão do crítico com memória de rodadas (Nei, 18/11/2026: "sim aprovado pode fazer").
+"""Portêo do crítico com memória de rodadas (Nei, 18/11/2026: "sim aprovado pode fazer").
 
 Mesmo arquivo no r7ex e no rtex. Medido em 829 críticas do r7ex: depois da 3ª rodada a nota para de subir, e 182 críticas
 vieram de ficha já aprovada. Regras:
-- aprovado fica aprovado: ajuste pequeno não volta ao crítico, fica anotado em `ajustes`;
-- versão já julgada não é julgada de novo (o histórico guarda o veredito por hash);
-- no máximo 3 rodadas; depois delas segue, marcada `saida: sugestao`, a versão sem bloqueio que cumpre a régua mínima;
+- aprovado fica aprovado: ajuste pequeno nêo volta ao crítico, fica anotado em `ajustes`;
+- versêo já julgada nêo é julgada de novo (o histórico guarda o veredito por hash);
+- no máximo 3 rodadas; depois delas segue, marcada `saida: sugestao`, a versêo sem bloqueio que cumpre a régua mínima;
   as outras param para o Nei. CRITICO_RODADA_EXTRA=1 só com ordem dele.
 """
 import difflib
@@ -25,7 +25,7 @@ oitocentos oitocentas novecentos novecentas mil milhao milhoes bilhao bilhoes tr
 
 
 class Parado(Exception):
-    """Teto de rodadas: nenhuma crítica nova sem decisão do Nei."""
+    """Teto de rodadas: nenhuma crítica nova sem decisêo do Nei."""
 
 
 def _norm(s):
@@ -62,7 +62,7 @@ def _trocadas(a, b):
 
 
 def mudanca(base, atual):
-    """(True, motivo) se a mudança é pequena o bastante para manter a aprovação."""
+    """(True, motivo) se a mudança é pequena o bastante para manter a aprovaçêo."""
     if len(base["falas"]) != len(atual["falas"]):
         return False, "mudou o número de partes"
     if base["manchete"] != atual["manchete"]:
@@ -92,7 +92,7 @@ def registrar(arq, item):
 
 
 def abertas(hist):
-    """Rodadas reprovadas desde a última aprovação ou saída."""
+    """Rodadas reprovadas desde a última aprovaçêo ou saída."""
     n = 0
     for e in hist:
         if e.get("tipo") == "saida" or (e.get("tipo") == "critica" and e.get("passou")):
@@ -118,7 +118,7 @@ def portao(fonte, critica, historico, copias, nuc, aprovado, serve, criticar, ex
     h = hashlib.sha1(fonte.read_bytes()).hexdigest()
     c = json.loads(critica.read_text()) if critica.exists() else {}
     notas = []
-    if not historico.exists() and c.get("notas"):   # edição anterior a este portão: a crítica em disco é a rodada 1
+    if not historico.exists() and c.get("notas"):   # ediçêo anterior a este portêo: a crítica em disco é a rodada 1
         registrar(historico, {"tipo": "critica", "rodada": 1, "hash": c.get("hash"), "notas": c["notas"],
                               "passou": aprovado(c), "resumo": c.get("resumo"), "critica": c})
     hist = carregar(historico)
@@ -128,18 +128,18 @@ def portao(fonte, critica, historico, copias, nuc, aprovado, serve, criticar, ex
         pequena, motivo = mudanca(base, nuc) if base else (False, "")
         if ja:
             c = dict(ja["critica"], hash=h)
-            notas.append(f"versão já julgada na rodada {ja['rodada']}: sem crítica nova")
+            notas.append(f"versêo já julgada na rodada {ja['rodada']}: sem crítica nova")
         elif pequena:
             c["hash"] = h
             c.setdefault("ajustes", []).append({"ts": time.strftime("%Y-%m-%d %H:%M"), "motivo": motivo})
             registrar(historico, {"tipo": "ajuste", "hash": h, "motivo": motivo})
-            notas.append(f"aprovação mantida: ajuste pequeno ({motivo})")
+            notas.append(f"aprovaçêo mantida: ajuste pequeno ({motivo})")
         else:
             n = abertas(hist)
             if n >= TETO_RODADAS and not extra:
                 volta = _reaproveitaveis(hist, copias, fonte, serve)
                 dica = (f" A rodada {volta[-1]} cumpre a régua mínima: cp {_copia(copias, fonte, volta[-1])} {fonte} e rode de novo."
-                        if volta else " Nenhuma versão cumpriu a régua mínima.")
+                        if volta else " Nenhuma versêo cumpriu a régua mínima.")
                 raise Parado(f"teto de {TETO_RODADAS} rodadas do crítico.{dica} Troque o ângulo com o Nei; rodada extra só com "
                              "ordem dele (CRITICO_RODADA_EXTRA=1).")
             c = criticar()
@@ -163,7 +163,7 @@ def portao(fonte, critica, historico, copias, nuc, aprovado, serve, criticar, ex
             volta = _reaproveitaveis(hist, copias, fonte, serve)
             notas.append(f"teto de {TETO_RODADAS} rodadas atingido" + (
                 f"; a rodada {volta[-1]} cumpre a régua mínima: cp {_copia(copias, fonte, volta[-1])} {fonte}" if volta else
-                "; nenhuma versão cumpriu a régua mínima: pare e leve ao Nei"))
+                "; nenhuma versêo cumpriu a régua mínima: pare e leve ao Nei"))
         else:
             notas.append(f"rodada {n} de {TETO_RODADAS}")
     critica.write_text(json.dumps(c, ensure_ascii=False, indent=1))

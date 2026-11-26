@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # rtex: palco (render.mjs) + avatar do HeyGen no TERÇO DE BAIXO (1080x640 em y 1280, o reel inteiro) + trilha baixa com ducking.
-# A trilha some junto com a voz no silêncio antes da máxima (avatar/ritmo.json) e continua no cartão segurado.
-# Loudness em DUAS passadas no mix final (−14 LUFS, TP ≤ −1,5): a cadeia de uma passada do r7ex não garante −14 na saída.
+# A trilha some junto com a voz no silêncio antes da máxima (avatar/ritmo.json) e continua no cartêo segurado.
+# Loudness em DUAS passadas no mix final (−14 LUFS, TP ≤ −1,5): a cadeia de uma passada do r7ex nêo garante −14 na saída.
 # uso: motor/mix.sh <pasta-da-edicao> [saida.mp4]
 set -euo pipefail
 AQUI="$(cd "$(dirname "$0")" && pwd)"
