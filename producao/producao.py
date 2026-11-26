@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Produçêo do rtex sem sessêo aberta: leva cada ediçêo do avatar no HeyGen até a fila do canal.
 
-Cópia adaptada da produçêo do r7ex (o rtex nêo importa nada do r7ex). Nei, 05/11/2026: "no inemaccbot pode ter /rtex
+Cópia adaptada da produçêo do r7ex (o rtex nêo importa nada do r7ex). Nei, 05/11/2026: "no ARCKHÉccbot pode ter /rtex
 /rtexjp /r7ex" — o /rtex do bot passa a rodar este motor. Quem espera é este script (timer `rtex-producao`, a cada
 5 min); o agente (claude -p, assinatura) só entra para REVISAR a folha de 16 quadros.
 

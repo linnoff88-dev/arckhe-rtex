@@ -30,7 +30,7 @@ PY
 )
 EN=""; [ -n "$OCULTA" ] && EN=":enable='lte(t,$OCULTA)'"
 # no lugar do rosto, o terço de baixo vira o fecho da marca (sem ele ficava um bloco preto)
-FIM=""; [ -n "$OCULTA" ] && FIM=",drawbox=x=0:y=1280:w=1080:h=640:color=0x0c0c10@1:t=fill:enable='gt(t,$OCULTA)',drawbox=x=440:y=1470:w=200:h=8:color=0xFACC15@1:t=fill:enable='gt(t,$OCULTA)',drawtext=fontfile=$FONTE:text='inema.club':x=(w-text_w)/2:y=1520:fontsize=104:fontcolor=0xFACC15:enable='gt(t,$OCULTA)',drawtext=fontfile=$FONTE:text='toda semana tem kit novo':x=(w-text_w)/2:y=1660:fontsize=42:fontcolor=0xe9e9ee:enable='gt(t,$OCULTA)'"
+FIM=""; [ -n "$OCULTA" ] && FIM=",drawbox=x=0:y=1280:w=1080:h=640:color=0x0c0c10@1:t=fill:enable='gt(t,$OCULTA)',drawbox=x=440:y=1470:w=200:h=8:color=0xFACC15@1:t=fill:enable='gt(t,$OCULTA)',drawtext=fontfile=$FONTE:text='ARCKHÉ AI':x=(w-text_w)/2:y=1520:fontsize=104:fontcolor=0xFACC15:enable='gt(t,$OCULTA)',drawtext=fontfile=$FONTE:text='toda semana tem kit novo':x=(w-text_w)/2:y=1660:fontsize=42:fontcolor=0xe9e9ee:enable='gt(t,$OCULTA)'"
 # rosto: recorte 1620x960 (cabeça inteira; 1350x800 cortava a testa, 28/10/2026) do 1920x1080 (cabeça e ombros), escala 1080x640
 ffmpeg -v error -y -i "$E/build/palco.mp4" -i "$A" -stream_loop -1 -i "$MUSICA" -filter_complex \
   "[1:v]crop=1620:960:150:0,scale=1080:640,setsar=1,fps=30[av];[0:v][av]overlay=0:1280:shortest=1$EN,

@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>rtex — el reel de «N piezas» de INEMA, con el avatar real de Nei</title>
-<meta name="description" content="rtex: motor de reels 9:16 de INEMA. Un tema por video: gancho fuerte en el cuadro 0, prueba con fuente, N pasos con índice, salvedad honesta, máxima y una pregunta de opinión al final, con el avatar real de Nei en HeyGen y subtítulos karaoke.">
+<title>rtex — el reel de «N piezas» de ARCKHÉ, con el avatar real de Nei</title>
+<meta name="description" content="rtex: motor de reels 9:16 de ARCKHÉ. Un tema por video: gancho fuerte en el cuadro 0, prueba con fuente, N pasos con índice, salvedad honesta, máxima y una pregunta de opinión al final, con el avatar real de Nei en HeyGen y subtítulos karaoke.">
 <meta name="theme-color" content="#0c0c10">
-<meta property="og:title" content="rtex — el reel de «N piezas» de INEMA">
+<meta property="og:title" content="rtex — el reel de «N piezas» de ARCKHÉ">
 <meta property="og:description" content="Del roteiro.json al reel vertical con el avatar real de Nei, revisado por un validador, un crítico y QA.">
-<meta property="og:image" content="https://inematds.github.io/rtex/capa/capa.png">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/capa/capa.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎬%3C/text%3E%3C/svg%3E">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/rtex/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/rtex/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/rtex/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  /* Paleta INEMA (inema-design DESIGN.md, seçêo 2): preto #0c0c10 + amarelo #FACC15 como acento único. */
+  /* Paleta ARCKHÉ (ARCKHÉ-design DESIGN.md, seçêo 2): preto #0c0c10 + amarelo #FACC15 como acento único. */
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
     --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --amb-ink:#1a1206; --amb-rgb:250,204,21;
@@ -51,8 +51,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -139,9 +139,9 @@
   <a class="brand" href="#top"><span class="emoji">🎬</span> rtex</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">Qué es</a>
@@ -150,7 +150,7 @@
     <a class="sec" href="#exemplo-v11">Ejemplo</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/inematds/rtex" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/rtex" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -173,7 +173,7 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
-  <p>rtex es el motor que usa Nei para crear reels (videos verticales cortos) de INEMA con su propio rostro: su avatar de HeyGen dice el guion, y el motor dibuja encima las pantallas, los subtítulos palabra por palabra y la tarjeta final. Cada video trata un solo tema, en un formato fijo: un gancho fuerte en el cuadro de apertura, los pasos del método en «N piezas» y, al final, una pregunta de opinión para que el público responda en los comentarios. Un validador, un crítico automático y un control de calidad revisan el formato antes de publicarlo. El código es abierto para estudiar y adaptar; para generar tu video, necesitas tu propio avatar en HeyGen, además de Python, Node, ffmpeg y Whisper.</p>
+  <p>rtex es el motor que usa Nei para crear reels (videos verticales cortos) de ARCKHÉ con su propio rostro: su avatar de HeyGen dice el guion, y el motor dibuja encima las pantallas, los subtítulos palabra por palabra y la tarjeta final. Cada video trata un solo tema, en un formato fijo: un gancho fuerte en el cuadro de apertura, los pasos del método en «N piezas» y, al final, una pregunta de opinión para que el público responda en los comentarios. Un validador, un crítico automático y un control de calidad revisan el formato antes de publicarlo. El código es abierto para estudiar y adaptar; para generar tu video, necesitas tu propio avatar en HeyGen, además de Python, Node, ffmpeg y Whisper.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -218,7 +218,7 @@
     <div class="card"><h3>Qué es</h3><p>El video termina con una pregunta fuerte, emotiva y con una postura, ligada a la tesis, que la persona responde con su propia opinión: eligiendo una de dos o tres palabras («UM ou VÁRIOS?» (¿UNO o VARIOS?)) o contando su experiencia. Nei dice su postura primero para provocar. La tensión de la pregunta ya aparece en el cuadro 0 y vuelve al final.</p></div>
     <div class="card"><h3>Qué no se puede hacer</h3><p>No prometas nada a quien comenta. Nada de «te mando» (te lo envío), «yo envío», «manda el enlace», «enlace en la bio», «comenta X que…» ni «está en el comentario fijado». Nadie espera una respuesta, así que Nei no necesita responder a nadie. Sí se puede pedir «comenta UM ou VÁRIOS» (comenta UNO o VARIOS): lo que no se puede hacer es vincular el comentario a un premio. Los enlaces y las fuentes pueden quedar en el comentario fijado de la publicación.</p></div>
   </div>
-  <figure class="wide"><img src="../assets/v11-cartao.jpg" width="1200" height="474" loading="lazy" alt="Tres cuadros de la tarjeta final del guion modelo: la pregunta ¿Un solo agente o uno para cada tarea?, la píldora amarilla UM | VÁRIOS, el cuadro de comentario con UM mientras se escribe y luego publicado"><figcaption>La tarjeta final del guion modelo: la pregunta, las opciones en una sola píldora amarilla y la mano que escribe UM y pulsa Publicar; permanece ~9 s en pantalla. La etiqueta inema.club es solo la firma del canal, no una promesa. Vista previa sin avatar, solo los 2/3 superiores.</figcaption></figure>
+  <figure class="wide"><img src="../assets/v11-cartao.jpg" width="1200" height="474" loading="lazy" alt="Tres cuadros de la tarjeta final del guion modelo: la pregunta ¿Un solo agente o uno para cada tarea?, la píldora amarilla UM | VÁRIOS, el cuadro de comentario con UM mientras se escribe y luego publicado"><figcaption>La tarjeta final del guion modelo: la pregunta, las opciones en una sola píldora amarilla y la mano que escribe UM y pulsa Publicar; permanece ~9 s en pantalla. La etiqueta ARCKHÉ AI es solo la firma del canal, no una promesa. Vista previa sin avatar, solo los 2/3 superiores.</figcaption></figure>
   <h3 style="margin:34px 0 12px">Glosario rápido</h3>
   <div class="grid g3">
     <div class="card"><h3>Cuadro 0</h3><p>El primer cuadro del video. Ya muestra el titular listo y sirve de portada.</p></div>
@@ -248,8 +248,8 @@
     <tr><td>Avatar</td><td>media pantalla abajo durante el gancho, luego en una esquina</td><td class="new">en el tercio inferior durante todo el reel; los 2/3 superiores son para el contenido</td></tr>
     <tr><td>Estructura en pantalla</td><td>paneles al ritmo de la voz, contador</td><td class="new">índice 01–N que se convierte en píldoras en la parte superior, etiqueta «0N / NOMBRE» en cada pieza</td></tr>
     <tr><td>Honestidad</td><td>—</td><td class="new">salvedad obligatoria antes de la máxima; todas las cifras con fuente revisada hace ≤ 7 días</td></tr>
-    <tr><td>Cierre</td><td>comentario «tá tudo no inema.club» (está todo en inema.club)</td><td class="new">silencio, máxima en forma de antítesis, pregunta de opinión con postura (sin nada que entregar), tarjeta de 9 s</td></tr>
-    <tr><td>Color</td><td>negro + amarillo de noticiero</td><td class="new">negro INEMA con amarillo dosificado: una sola superficie amarilla, la píldora con las opciones de la pregunta (QA la cuenta)</td></tr>
+    <tr><td>Cierre</td><td>comentario «tá tudo no ARCKHÉ AI» (está todo en ARCKHÉ AI)</td><td class="new">silencio, máxima en forma de antítesis, pregunta de opinión con postura (sin nada que entregar), tarjeta de 9 s</td></tr>
+    <tr><td>Color</td><td>negro + amarillo de noticiero</td><td class="new">negro ARCKHÉ con amarillo dosificado: una sola superficie amarilla, la píldora con las opciones de la pregunta (QA la cuenta)</td></tr>
     <tr><td>Se mantiene</td><td colspan="2">avatar desde el estudio de HeyGen, subtítulos karaoke, ritmo de la voz, Whisper, crítico + revisor independiente, cola de publicación con temporizador y envío al bot de Telegram (estos dos, solo en la máquina de Nei)</td></tr>
   </table></div>
 </div></section>
@@ -282,13 +282,13 @@
   <h2>Qué debe estar instalado en la máquina</h2>
   <p class="sub">El motor se creó para la máquina de Nei (Linux). Las rutas de abajo están en el código; en otra máquina, usa las variables indicadas o ajusta el archivo.</p>
   <div class="grid g3">
-    <div class="card"><h3>Avatar: HeyGen desde el estudio</h3><p>Una cuenta de HeyGen con tu avatar y tu voz. El estudio se abre en un navegador con ventana, por lo que necesita una pantalla: la pantalla virtual <code>:99</code> (Xvfb). Solo una vez: (1) inicia sesión en un perfil del navegador de Playwright; (2) en el estudio, crea un proyecto de video con el nombre exacto <code>TEMPLATE-AVATAR16</code> (u otro en <code>RTEX_HEYGEN_TEMPLATE</code>), con tu avatar y tu voz: el motor abre ese proyecto, elige «editar como nuevo» y cambia la voz; (3) coloca tu clave de API de HeyGen en el archivo que lee la descarga (ruta fija en <code>heygen/heygen-estudio-baixar.mjs</code>; solo consulta el estado y descarga el video).</p><pre><span class="k">npx playwright open</span> --user-data-dir ~/.cache/inemaccbot/perfil-heygen <span class="s">https://app.heygen.com</span>   <span class="c"># login; u otro dir en RTEX_HEYGEN_PERFIL</span>
+    <div class="card"><h3>Avatar: HeyGen desde el estudio</h3><p>Una cuenta de HeyGen con tu avatar y tu voz. El estudio se abre en un navegador con ventana, por lo que necesita una pantalla: la pantalla virtual <code>:99</code> (Xvfb). Solo una vez: (1) inicia sesión en un perfil del navegador de Playwright; (2) en el estudio, crea un proyecto de video con el nombre exacto <code>TEMPLATE-AVATAR16</code> (u otro en <code>RTEX_HEYGEN_TEMPLATE</code>), con tu avatar y tu voz: el motor abre ese proyecto, elige «editar como nuevo» y cambia la voz; (3) coloca tu clave de API de HeyGen en el archivo que lee la descarga (ruta fija en <code>heygen/heygen-estudio-baixar.mjs</code>; solo consulta el estado y descarga el video).</p><pre><span class="k">npx playwright open</span> --user-data-dir ~/.cache/ARCKHÉccbot/perfil-heygen <span class="s">https://app.heygen.com</span>   <span class="c"># login; u otro dir en RTEX_HEYGEN_PERFIL</span>
 <span class="k">mkdir -p</span> ~/projetos/openpcbotv2
 <span class="k">echo</span> <span class="s">"HEYGEN_API_KEY=sua-chave"</span> &gt;&gt; ~/projetos/openpcbotv2/.env</pre></div>
-    <div class="card"><h3>Whisper (inemavox)</h3><p><a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inematds/inemavox</a> en <code>~/projetos/inemavox</code> (u otra ruta en <code>CS_INEMAVOX</code>). rtex intenta usar Whisper residente en el puerto 7871 y, si no está disponible, ejecuta <code>transcrever_v1.py</code> de inemavox con large-v3 (unos 10 GB en la tarjeta gráfica NVIDIA). Python para el Whisper residente se indica mediante <code>CS_WHISPER_PY</code>; el valor predeterminado apunta a un entorno conda <code>chatterbox</code> de la máquina de Nei, así que configúralo para el tuyo.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/inemavox</span> ~/projetos/inemavox
-<span class="c"># dependências: consultar el README de inemavox</span>
+    <div class="card"><h3>Whisper (ARCKHÉvox)</h3><p><a href="https://github.com/linnoff88-dev/ARCKHÉvox" target="_blank" rel="noopener">linnoff88-dev/ARCKHÉvox</a> en <code>~/projetos/ARCKHÉvox</code> (u otra ruta en <code>CS_ARCKHÉVOX</code>). rtex intenta usar Whisper residente en el puerto 7871 y, si no está disponible, ejecuta <code>transcrever_v1.py</code> de ARCKHÉvox con large-v3 (unos 10 GB en la tarjeta gráfica NVIDIA). Python para el Whisper residente se indica mediante <code>CS_WHISPER_PY</code>; el valor predeterminado apunta a un entorno conda <code>chatterbox</code> de la máquina de Nei, así que configúralo para el tuyo.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/ARCKHÉvox</span> ~/projetos/ARCKHÉvox
+<span class="c"># dependências: consultar el README de ARCKHÉvox</span>
 <span class="k">export</span> CS_WHISPER_PY=<span class="s">/caminho/do/seu/python3</span></pre></div>
-    <div class="card"><h3>Node, ffmpeg y Python</h3><p>Node 18+, ffmpeg con ffprobe, Python 3 con Pillow, numpy y cairosvg, la fuente DejaVu (paquete <code>fonts-dejavu-core</code>, usada en la etiqueta del nombre) y la CLI <code>claude</code> con sesión iniciada para el crítico. Los logotipos de los productos (por ejemplo, el de Claude en el guion modelo) provienen de un paquete abierto que <code>ferramentas/logos.sh</code> descarga una vez en <code>~/.cache/r7ex/lobe-icons</code>; sin él, el paso <code>prints</code> se detiene.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/rtex</span>
+    <div class="card"><h3>Node, ffmpeg y Python</h3><p>Node 18+, ffmpeg con ffprobe, Python 3 con Pillow, numpy y cairosvg, la fuente DejaVu (paquete <code>fonts-dejavu-core</code>, usada en la etiqueta del nombre) y la CLI <code>claude</code> con sesión iniciada para el crítico. Los logotipos de los productos (por ejemplo, el de Claude en el guion modelo) provienen de un paquete abierto que <code>ferramentas/logos.sh</code> descarga una vez en <code>~/.cache/r7ex/lobe-icons</code>; sin él, el paso <code>prints</code> se detiene.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/rtex</span>
 <span class="k">cd</span> rtex
 <span class="k">npm i</span>
 <span class="k">npx playwright install</span> chromium
@@ -417,7 +417,7 @@
     <div>
       <h3 style="margin-bottom:.6em">Lo que midió el QA</h3>
       <table class="qa"><tr><td>Duración</td><td>76,1 s</td></tr><tr><td>Ritmo del habla</td><td>188 palabras/min</td></tr><tr><td>Volumen</td><td>−14,3 LUFS</td></tr><tr><td>Cambios de pantalla</td><td>38 por minuto</td></tr><tr><td>Tramo quieto más largo</td><td>3,5 s</td></tr><tr><td>Silencio antes de la máxima</td><td>0,52 s</td></tr><tr><td>Tarjeta final</td><td>9,0 s</td></tr><tr><td>Revisor independiente</td><td>aprobado, 8/10</td></tr></table>
-      <p class="mut" style="margin-top:1em">Sale en el canal INEMA (lives3) por la cola de publicación. Kit de auditoría del tema: <a href="https://inematds.github.io/audit-ablacaocc/guia/es/" target="_blank" rel="noopener">audit-ablacaocc</a>.</p>
+      <p class="mut" style="margin-top:1em">Sale en el canal ARCKHÉ (lives3) por la cola de publicación. Kit de auditoría del tema: <a href="https://linnoff88-dev.github.io/arckhe-/guia/es/" target="_blank" rel="noopener">audit-ablacaocc</a>.</p>
     </div>
   </div>
 </div></section>
@@ -480,9 +480,9 @@
 <footer>
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">Playwright</div><div class="pill">ffmpeg</div><div class="pill">HeyGen (estudio)</div><div class="pill">Whisper large-v3</div><div class="pill">claude -p</div>
-    <p style="margin-top:18px">rtex · el reel de «N piezas» de INEMA ·
-      <a href="https://github.com/inematds/rtex">inematds/rtex</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+    <p style="margin-top:18px">rtex · el reel de «N piezas» de ARCKHÉ ·
+      <a href="https://github.com/linnoff88-dev/rtex">linnoff88-dev/rtex</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

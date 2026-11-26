@@ -1,4 +1,4 @@
-ï»¿# rtex ê¢â¬â o reel de "N peêÂ§as" do INEMA
+ï»¿# rtex ê¢â¬â o reel de "N peêÂ§as" do ARCKHÉ
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,25 +6,25 @@
 </div>
 
 
-[![rtex](capa/capa.png)](https://inematds.github.io/rtex/guia/)
+[![rtex](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
 ## O que êÂ©
 
-O rtex êÂ© o motor que o Nei usa para fazer reels (vêÂ­deos curtos verticais) do INEMA com o prêÂ³prio rosto: o avatar dele no HeyGen fala o roteiro, e o motor desenha por cima as telas, a legenda palavra por palavra e o cartêÂ£o final. Cada vêÂ­deo trata de um tema sêÂ³, num formato fixo: um gancho forte no quadro de abertura, os passos do mêÂ©todo em "N peêÂ§as" e, no fim, uma pergunta de opiniêÂ£o para o pêÂºblico responder nos comentêÂ¡rios. Um validador, um crêÂ­tico automêÂ¡tico e um QA conferem o formato antes de publicar. O cêÂ³digo êÂ© aberto para estudar e adaptar; para gerar o seu vêÂ­deo, vocêÂª precisa do seu prêÂ³prio avatar no HeyGen, alêÂ©m de Python, Node, ffmpeg e Whisper.
+O rtex êÂ© o motor que o Nei usa para fazer reels (vêÂ­deos curtos verticais) do ARCKHÉ com o prêÂ³prio rosto: o avatar dele no HeyGen fala o roteiro, e o motor desenha por cima as telas, a legenda palavra por palavra e o cartêÂ£o final. Cada vêÂ­deo trata de um tema sêÂ³, num formato fixo: um gancho forte no quadro de abertura, os passos do mêÂ©todo em "N peêÂ§as" e, no fim, uma pergunta de opiniêÂ£o para o pêÂºblico responder nos comentêÂ¡rios. Um validador, um crêÂ­tico automêÂ¡tico e um QA conferem o formato antes de publicar. O cêÂ³digo êÂ© aberto para estudar e adaptar; para gerar o seu vêÂ­deo, vocêÂª precisa do seu prêÂ³prio avatar no HeyGen, alêÂ©m de Python, Node, ffmpeg e Whisper.
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo + o que muda em relaêÂ§êÂ£o ao r7ex): **https://inematds.github.io/rtex/guia/** êÂ· vêÂ­deo exemplo (formato v1.0.0, antes da isca de opiniêÂ£o): https://www.youtube.com/watch?v=vLOgLCVs7gg
+Guia completo (landing + passo a passo + o que muda em relaêÂ§êÂ£o ao r7ex): **https://linnoff88-dev.github.io/arckhe-/guia/** êÂ· vêÂ­deo exemplo (formato v1.0.0, antes da isca de opiniêÂ£o): https://www.youtube.com/watch?v=vLOgLCVs7gg
 
-**rtex = o que o INEMA jêÂ¡ tem (motor r7ex v1.1.0) + o padrêÂ£o rtex de roteiro e tela.**
+**rtex = o que o ARCKHÉ jêÂ¡ tem (motor r7ex v1.1.0) + o padrêÂ£o rtex de roteiro e tela.**
 Um reel vertical (9:16, 60ê¢â¬â90 s), um tema por vêÂ­deo, com o avatar real do Nei falando em 1êÂª pessoa: o gancho no quadro 0
 (manchete curta e agressiva + um objeto que se quebra), uma prova com fonte ou autoridade atêÂ© 20 s, o problema de quem assiste
 (com "nêÂ£o êÂ© culpa sua"), "N peêÂ§as" (os passos do mêÂ©todo) com êÂ­ndice, uma prova com fonte, a ressalva honesta, a mêÂ¡xima em
-antêÂ­tese depois de um silêÂªncio e o fecho com uma **pergunta de opiniêÂ£o** com o cartêÂ£o segurado. Objetivo: levar gente ao inema.club.
+antêÂ­tese depois de um silêÂªncio e o fecho com uma **pergunta de opiniêÂ£o** com o cartêÂ£o segurado. Objetivo: levar gente ao ARCKHÉ AI.
 
-VersêÂ£o **1.4.0** (13/11/2026: retenêÂ§êÂ£o ê¢â¬â pesquisa de ganchos no YouTube em `gancho.referencias`, CTA de pertencimento antes da isca e loop do fim avaliado pelo crêÂ­tico). VersêÂ£o 1.3.0 (12/11/2026: ganchos `promessa` e `acusacao`, a dor ou o desejo de quem assiste em "vocêÂª", e crêÂ­tico com o teste dos 15 s; regra `inema-design/regras/chamada.md`). VersêÂ£o 1.2.0 em 05/11/2026 (`/rtex` no inemaccbot + produêÂ§êÂ£o sem sessêÂ£o). VersêÂ£o 1.1.0 em 28/10/2026. Repo: `inematds/rtex`.
+VersêÂ£o **1.4.0** (13/11/2026: retenêÂ§êÂ£o ê¢â¬â pesquisa de ganchos no YouTube em `gancho.referencias`, CTA de pertencimento antes da isca e loop do fim avaliado pelo crêÂ­tico). VersêÂ£o 1.3.0 (12/11/2026: ganchos `promessa` e `acusacao`, a dor ou o desejo de quem assiste em "vocêÂª", e crêÂ­tico com o teste dos 15 s; regra `ARCKHÉ-design/regras/chamada.md`). VersêÂ£o 1.2.0 em 05/11/2026 (`/rtex` no ARCKHÉccbot + produêÂ§êÂ£o sem sessêÂ£o). VersêÂ£o 1.1.0 em 28/10/2026. Repo: `linnoff88-dev/rtex`.
 
 ---
 
@@ -34,10 +34,10 @@ VersêÂ£o **1.4.0** (13/11/2026: retenêÂ§êÂ£o ê¢â¬â pes
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Pedido | o Nei diz o tema (ou as pautas), a pêÂ¡gina do inema.club e o canal | Nei |
+| 1 | Pedido | o Nei diz o tema (ou as pautas), a pêÂ¡gina do ARCKHÉ AI e o canal | Nei |
 | 2 | Pesquisa e fontes | conferir cada nêÂºmero na fonte (estrelas do GitHub no dia, matêÂ©ria com data) e anotar em `fontes[]` com `valor` e `verificado_em`; **ganchos de quem fala do tema** (1.4.0): têÂ­tulos com `yt-dlp --flat-playlist "ytsearch15:<termo>"` e a 1êÂª fala (0ê¢â¬â35 s) pela legenda automêÂ¡tica ê¢â â `gancho.referencias` (3ê¢â¬â5 `{canal, titulo, abertura, gatilho}`; nêÂºmero de terceiro nêÂ£o entra no roteiro, sêÂ³ serve de rêÂ©gua) | ê°Å¸Â§Â  |
 | 3 | Roteiro | `python3 rtex.py novo <slug>` e escrever `roteiro.json`: um tema, o `gancho`, os blocos do padrêÂ£o (abaixo), a fala por extenso, o objeto de cada bloco, a `isca` de opiniêÂ£o | ê°Å¸Â§Â  |
-| 4 | Validador | `python3 rtex.py checar <pasta>`: gancho (tipo, manchete ê¢â°Â¤ 6 palavras em caixa alta com 1 palavra amarela, sem lista/"vocêÂª sabia"/"eu fiz", objeto-metêÂ¡fora), prova ê¢â°Â¤ 20 s, problema com absolviêÂ§êÂ£o logo depois, um tema (mêÂ©todo sem 3+ fontes diferentes), ordem dos blocos, êÂ­ndice = mêÂ©todo, fala sem algarismo nem "!", ê¢â°Â¥ 8 palavras por bloco, gatilhos na fala, fonte em todo nêÂºmero, isca de opiniêÂ£o (abaixo), duraêÂ§êÂ£o estimada 60ê¢â¬â90 s; **avisos** 1.4.0: sem `gancho.referencias` (3ê¢â¬â5) e CTA sem "inema ponto club" ou sem frase de comunidade antes da pergunta | ê¢Å¡â¢ê¯Â¸Â |
+| 4 | Validador | `python3 rtex.py checar <pasta>`: gancho (tipo, manchete ê¢â°Â¤ 6 palavras em caixa alta com 1 palavra amarela, sem lista/"vocêÂª sabia"/"eu fiz", objeto-metêÂ¡fora), prova ê¢â°Â¤ 20 s, problema com absolviêÂ§êÂ£o logo depois, um tema (mêÂ©todo sem 3+ fontes diferentes), ordem dos blocos, êÂ­ndice = mêÂ©todo, fala sem algarismo nem "!", ê¢â°Â¥ 8 palavras por bloco, gatilhos na fala, fonte em todo nêÂºmero, isca de opiniêÂ£o (abaixo), duraêÂ§êÂ£o estimada 60ê¢â¬â90 s; **avisos** 1.4.0: sem `gancho.referencias` (3ê¢â¬â5) e CTA sem "ARCKHÉ ponto club" ou sem frase de comunidade antes da pergunta | ê¢Å¡â¢ê¯Â¸Â |
 | 5 | CrêÂ­tico | `python3 rtex.py critico <pasta>` (`prompts/critico.md`): nota por bloco + bloqueios; passa sem bloqueio, tese ê¢â°Â¥ 8, mêÂ©dia ê¢â°Â¥ 7,2, nenhum < 6; atêÂ© 3 rodadas, com saêÂ­da marcada para sugestêÂ£o (tese ê¢â°Â¥ 7) e histêÂ³rico em `criticas.jsonl` (D29); compara o gancho com a melhor referêÂªncia, como sugestêÂ£o, cobra o loop do fim (tese/autoridade prometem o que a mêÂ¡xima entrega) e a frase de comunidade no CTA (1.4.0) | ê°Å¸Â¤â |
 | 6 | OK do avatar | `avatar/APROVADO_HEYGEN` com a frase do Nei para ESTA produêÂ§êÂ£o (um avatar por reel) | ê°Å¸Â§Â  |
 | 7 | EstêÂºdio | `python3 rtex.py avatar-enviar <pasta>`: a fala vai ao estêÂºdio do HeyGen (assinatura, tela `:99`), grava `avatar/video_id.txt` | ê¢Å¡â¢ê¯Â¸Â |
@@ -53,7 +53,7 @@ VersêÂ£o **1.4.0** (13/11/2026: retenêÂ§êÂ£o ê¢â¬â pes
 
 Atalho: `python3 rtex.py fazer <pasta>` = passos 4, 8, 10, 11 e 12 em sequêÂªncia.
 
-**Pelo bot, sem sessêÂ£o nenhuma (05/11/2026): `/rtex <tema>` no inemaccbot** (prefixo `RT`; antes era apelido do `/r7ex`).
+**Pelo bot, sem sessêÂ£o nenhuma (05/11/2026): `/rtex <tema>` no ARCKHÉccbot** (prefixo `RT`; antes era apelido do `/r7ex`).
 O comando vale como OK do avatar daquele pedido.
 
 | # | Passo | Comando / o que acontece | Quem |
@@ -69,11 +69,11 @@ Teste da produêÂ§êÂ£o sem HeyGen nem Telegram: `python3 producao/teste
 
 ## DecisêÂµes (28/10/2026; isca de opiniêÂ£o, gancho e um tema por vêÂ­deo na v1.1.0)
 
-- **Paleta INEMA:** fundo `#0c0c10`, cartêÂ£o `#16161e` com borda `#272730`, texto `#e9e9ee`/`#9a9aa6`. TêÂ­tulos **Sora**, corpo **Inter**,
+- **Paleta ARCKHÉ:** fundo `#0c0c10`, cartêÂ£o `#16161e` com borda `#272730`, texto `#e9e9ee`/`#9a9aa6`. TêÂ­tulos **Sora**, corpo **Inter**,
   rêÂ³tulos/fonte/êÂ­ndice **JetBrains Mono**, legenda Montserrat Black com contorno preto. **Amarelo `#FACC15` racionado:** como letra
   (palavra-chave, item ativo, destaque do têÂ­tulo) e **uma êÂºnica superfêÂ­cie amarela sêÂ³lida no vêÂ­deo inteiro: a pêÂ­lula das opêÂ§êÂµes da
   isca** (um elemento sêÂ³, com as opêÂ§êÂµes separadas por divisêÂ³rias escuras). O QA conta (`background:` amarelo no palco = 1). Verde `#2bff88` sêÂ³ para ê¢Åâ, vermelho `#ff2a1f` sêÂ³ para ê¢Åâ/erro, `#F2B45C` na ressalva,
-  azul `#38bdf8` sêÂ³ na pêÂ­lula inema.club.
+  azul `#38bdf8` sêÂ³ na pêÂ­lula ARCKHÉ AI.
 - **Apresentador:** o avatar real do Nei no HeyGen, pelo estêÂºdio (assinatura), como no r7ex ê¢â¬â nêÂ£o ilustraêÂ§êÂ£o. Fica no **terêÂ§o de baixo**
   (1080êâ640 em y 1280) o reel inteiro; os 2/3 de cima sêÂ£o do conteêÂºdo (como a D17 do kit para reels 9:16).
 - **Um tema por vêÂ­deo (v1.1.0):** o formato de lista com 5 temas diferentes no mesmo vêÂ­deo saiu do modelo; as "N peêÂ§as" sêÂ£o os
@@ -92,7 +92,7 @@ Teste da produêÂ§êÂ£o sem HeyGen nem Telegram: `python3 producao/teste
   6. `prova` ê¢â¬â um fato com fonte que confirma;
   7. `ressalva` ê¢â¬â limitaêÂ§êÂµes honestas faladas, legêÂ­veis (ê¢â°Â¥ 40 px), convertidas em instruêÂ§êÂ£o;
   8. `maxima` ê¢â¬â antêÂ­tese curta, com ~0,6ê¢â¬â0,75 s de silêÂªncio antes (voz e trilha somem);
-  9. `cta` ê¢â¬â primeiro uma frase de **comunidade** (1.4.0: "Toda semana tem kit novo, grêÂ¡tis, no inema ponto club."), depois a **isca de opiniêÂ£o** (v1.1.0, pedido do Nei em 28/10/2026: a isca nêÂ£o pode obrigar o Nei a responder cada comentêÂ¡rio):
+  9. `cta` ê¢â¬â primeiro uma frase de **comunidade** (1.4.0: "Toda semana tem kit novo, grêÂ¡tis, no ARCKHÉ ponto club."), depois a **isca de opiniêÂ£o** (v1.1.0, pedido do Nei em 28/10/2026: a isca nêÂ£o pode obrigar o Nei a responder cada comentêÂ¡rio):
      uma pergunta forte, emocional e com lado, ligada êÂ  tese, que a pessoa responde com a prêÂ³pria opiniêÂ£o. O Nei diz o lado dele
      antes, para provocar. O cartêÂ£o fica 9 s depois da êÂºltima palavra com a pergunta, as opêÂ§êÂµes e o gesto de comentar encenado
      (a mêÂ£o digita uma opêÂ§êÂ£o e aperta Publicar). **Nada êÂ© entregue a quem comenta.**
@@ -140,7 +140,7 @@ Teste da produêÂ§êÂ£o sem HeyGen nem Telegram: `python3 producao/teste
 
 ## PendêÂªncias
 
-- Registrar as decisêÂµes do rtex no kit `inema-design` (`DECISOES.md`/`HISTORICO.md`) ê¢â¬â o orquestrador decide o nêÂºmero (o D18 jêÂ¡ estêÂ¡ duplicado lêÂ¡).
+- Registrar as decisêÂµes do rtex no kit `ARCKHÉ-design` (`DECISOES.md`/`HISTORICO.md`) ê¢â¬â o orquestrador decide o nêÂºmero (o D18 jêÂ¡ estêÂ¡ duplicado lêÂ¡).
 - Skill `/rtex` no terminal (a produêÂ§êÂ£o sem sessêÂ£o e o `/rtex` do bot saêÂ­ram em 05/11/2026).
 - Modo longo (110ê¢â¬â135 s), skin claro (`papel`) e composiêÂ§êÂ£o em HyperFrames ficam para a v2.
 - A ediêÂ§êÂ£o publicada `2026-10-28-cinco-pecas-ia` êÂ© do formato antigo (isca PASTA + entregêÂ¡vel, lista de 5 temas); propostas de

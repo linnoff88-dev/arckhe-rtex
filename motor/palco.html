@@ -4,7 +4,7 @@
 <script src="cena.js"></script>
 <!-- palco do rtex (28/10/2026): composiçêo única 1080x1920, zero cortes; só o objeto troca, no tempo da palavra.
      Contrato com motor/render.mjs: window.pronto (Promise) + window.render(t) → Promise. Avatar no terço de baixo
-     (y 1280–1920) entra no ffmpeg (motor/mix.sh); aqui essa faixa fica livre. Paleta INEMA: amarelo #FACC15 só como LETRA,
+     (y 1280–1920) entra no ffmpeg (motor/mix.sh); aqui essa faixa fica livre. Paleta ARCKHÉ: amarelo #FACC15 só como LETRA,
      exceto a pílula das opções da isca de opiniêo (UM elemento: a única superfície amarela sólida do vídeo).
      v1.1.0: quadro 0 com objeto-metáfora com dano (metafora "fio"); cartêo final com a pergunta e as opções; nada útil na
      coluna direita dos ícones (x > 950). -->
@@ -223,7 +223,7 @@ const COMP={
    ${p.lado_tela?`<div class="lado" style="${ent(t,(p.lado_em||b.ini)-.15,16)}">${p.lado_tela}</div>`:''}
    <div class="q" style="${ent(t,(p.q_em||b.ini+.4)-.2)}">${p.pergunta}</div>
    ${op.length?`<div class="ops" style="font-size:${Math.min(100,Math.round(840/op.join('').length))}px;opacity:${k};transform:scale(${.85+.15*k})">${op.join('<i></i>')}</div>`:''}
-   <div><div class="club" style="${ent(t,p.em+.8,20)}">inema.club</div></div></div>`;}
+   <div><div class="club" style="${ent(t,p.em+.8,20)}">ARCKHÉ AI</div></div></div>`;}
 };
 
 function comenta(t){const c=C.comenta,CM=document.getElementById('com');

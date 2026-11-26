@@ -9,7 +9,7 @@ Gancho de um de 4 tipos (contrário, perda, estatística de medo, história de a
 O fecho é uma pergunta de opiniêo com lado; ninguém recebe nada por comentar.
 
 O que ele entende do texto:
-  canal: lives1, lives4… ou o nome ("INEMA Tec"). Sem canal → lives11
+  canal: lives1, lives4… ou o nome ("ARCKHÉ Tec"). Sem canal → lives11
   "agora", "urgente", "hoje" → entra na FRENTE da fila do canal
 
 O que acontece (o comando já vale como OK do avatar desta produçêo):

@@ -1,24 +1,24 @@
-# rtex — INEMA’s “N pieces” reel
+# rtex — ARCKHÉ’s “N pieces” reel
 
-[![rtex](capa/capa.png)](https://inematds.github.io/rtex/guia/en/)
+[![rtex](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-rtex is the engine Nei uses to make reels (short vertical videos) for INEMA featuring his own face: his HeyGen avatar speaks the script, while the engine overlays the screens, word-by-word captions, and final card. Each video covers just one topic in a fixed format: a strong hook in the opening frame, the method’s steps in “N pieces,” and, at the end, an opinion question for the audience to answer in the comments. A validator, an automatic critic, and QA check the format before publication. The code is open to study and adapt; to generate your own video, you need your own HeyGen avatar, as well as Python, Node, ffmpeg, and Whisper.
+rtex is the engine Nei uses to make reels (short vertical videos) for ARCKHÉ featuring his own face: his HeyGen avatar speaks the script, while the engine overlays the screens, word-by-word captions, and final card. Each video covers just one topic in a fixed format: a strong hook in the opening frame, the method’s steps in “N pieces,” and, at the end, an opinion question for the audience to answer in the comments. A validator, an automatic critic, and QA check the format before publication. The code is open to study and adapt; to generate your own video, you need your own HeyGen avatar, as well as Python, Node, ffmpeg, and Whisper.
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough + what changes compared with r7ex): **https://inematds.github.io/rtex/guia/en/** · sample video (format v1.0.0, before the opinion hook): https://www.youtube.com/watch?v=vLOgLCVs7gg
+Complete guide (landing page + walkthrough + what changes compared with r7ex): **https://linnoff88-dev.github.io/arckhe-/guia/en/** · sample video (format v1.0.0, before the opinion hook): https://www.youtube.com/watch?v=vLOgLCVs7gg
 
-**rtex = what INEMA already has (r7ex v1.1.0 engine) + the rtex script and screen standard.**
+**rtex = what ARCKHÉ already has (r7ex v1.1.0 engine) + the rtex script and screen standard.**
 One vertical reel (9:16, 60–90 s), one topic per video, with Nei’s real avatar speaking in the first person: the hook in frame 0
 (short, aggressive headline + an object that breaks), proof with a source or authority within 20 s, the viewer’s problem
 (with “nêo é culpa sua” (“it’s not your fault”)), “N pieces” (the method’s steps) with an index, proof with a source, an honest caveat, the maxim in
-antithesis after a silence, and a close with an **opinion question** and the card held on screen. Goal: bring people to inema.club.
+antithesis after a silence, and a close with an **opinion question** and the card held on screen. Goal: bring people to ARCKHÉ AI.
 
-Version **1.3.0** (12/11/2026: `promessa` and `acusacao` hooks, the viewer’s pain or desire addressed as “you,” and a critic that runs the 15 s test; rule `inema-design/regras/chamada.md`). Version 1.2.0 on 05/11/2026 (`/rtex` in inemaccbot + production without a session). Version 1.1.0 on 28/10/2026. Repo: `inematds/rtex`.
+Version **1.3.0** (12/11/2026: `promessa` and `acusacao` hooks, the viewer’s pain or desire addressed as “you,” and a critic that runs the 15 s test; rule `ARCKHÉ-design/regras/chamada.md`). Version 1.2.0 on 05/11/2026 (`/rtex` in ARCKHÉccbot + production without a session). Version 1.1.0 on 28/10/2026. Repo: `linnoff88-dev/rtex`.
 
 ---
 
@@ -28,7 +28,7 @@ Version **1.3.0** (12/11/2026: `promessa` and `acusacao` hooks, the viewer’s p
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Request | Nei gives the topic (or topics), the inema.club page, and the channel | Nei |
+| 1 | Request | Nei gives the topic (or topics), the ARCKHÉ AI page, and the channel | Nei |
 | 2 | Research and sources | verify each number against the source (GitHub stars on the day, dated article) and record it in `fontes[]` with `valor` and `verificado_em` | 🧠 |
 | 3 | Script | `python3 rtex.py novo <slug>` and write `roteiro.json`: one topic, the `gancho`, the standard blocks (below), the full spoken text, the object for each block, the opinion `isca` | 🧠 |
 | 4 | Validator | `python3 rtex.py checar <pasta>`: hook (type, headline ≤ 6 words in uppercase with 1 yellow word, no list/“did you know”/“I did,” metaphor object), proof ≤ 20 s, problem followed immediately by absolution, one topic (method without 3+ different sources), block order, index = method, speech without numerals or “!”, ≥ 8 words per block, spoken triggers, source for every number, opinion hook (below), estimated duration 60–90 s | ⚙️ |
@@ -50,11 +50,11 @@ Shortcut: `python3 rtex.py fazer <pasta>` = steps 4, 8, 10, 11, and 12 in sequen
 
 ## Decisions (28/10/2026; opinion hook, opening hook, and one topic per video in v1.1.0)
 
-- **INEMA palette:** background `#0c0c10`, card `#16161e` with `#272730` border, text `#e9e9ee`/`#9a9aa6`. Titles **Sora**, body **Inter**,
+- **ARCKHÉ palette:** background `#0c0c10`, card `#16161e` with `#272730` border, text `#e9e9ee`/`#9a9aa6`. Titles **Sora**, body **Inter**,
   labels/source/index **JetBrains Mono**, Montserrat Black captions with black outline. **Yellow `#FACC15` is rationed:** used as lettering
   (keyword, active item, title highlight) and for **one solid yellow surface in the entire video: the options pill for the
   hook** (one element, with options separated by dark dividers). QA counts it (`background:` yellow on the stage = 1). Green `#2bff88` only for ✓, red `#ff2a1f` only for ✗/errors, `#F2B45C` for the caveat,
-  blue `#38bdf8` only on the inema.club pill.
+  blue `#38bdf8` only on the ARCKHÉ AI pill.
 - **Presenter:** Nei’s real HeyGen avatar, through the studio (subscription), as in r7ex — not an illustration. It stays in the **lower third**
   (1080×640 at y 1280) throughout the reel; the top 2/3 are for the content (as in D17 of the kit for 9:16 reels).
 - **One topic per video (v1.1.0):** the list format with 5 different topics in the same video was removed from the model; “N pieces” are the
@@ -112,9 +112,9 @@ Shortcut: `python3 rtex.py fazer <pasta>` = steps 4, 8, 10, 11, and 12 in sequen
 
 ## Pending items
 
-- **`/rtex` command in inemaccbot:** currently an alias for `/r7ex` and already counts as avatar OK. **It was not changed.** Point it to this engine
+- **`/rtex` command in ARCKHÉccbot:** currently an alias for `/r7ex` and already counts as avatar OK. **It was not changed.** Point it to this engine
   (or create another command) only with Nei’s knowledge.
-- Record the rtex decisions in the `inema-design` kit (`DECISOES.md`/`HISTORICO.md`) — the orchestrator decides the number (D18 is already duplicated there).
+- Record the rtex decisions in the `ARCKHÉ-design` kit (`DECISOES.md`/`HISTORICO.md`) — the orchestrator decides the number (D18 is already duplicated there).
 - Production without a session (timer like r7ex’s `producao/`) and `/rtex` skill.
 - Long mode (110–135 s), light skin (`papel`), and HyperFrames composition are deferred to v2.
 - The published edition `2026-10-28-cinco-pecas-ia` uses the old format (PASTA hook + deliverable, list of 5 topics); question and headline proposals for the next one are in `edicoes/2026-10-28-cinco-pecas-ia/PROPOSTA-ISCA.md` (do not re-render without Nei’s OK).

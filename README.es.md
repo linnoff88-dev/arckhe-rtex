@@ -1,24 +1,24 @@
-# rtex — el reel de «N piezas» de INEMA
+# rtex — el reel de «N piezas» de ARCKHÉ
 
-[![rtex](capa/capa.png)](https://inematds.github.io/rtex/guia/es/)
+[![rtex](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-rtex es el motor que Nei usa para hacer reels (videos cortos verticales) de INEMA con su propio rostro: su avatar de HeyGen dice el guion, y el motor dibuja encima las pantallas, los subtítulos palabra por palabra y la tarjeta final. Cada video trata un solo tema, con un formato fijo: un gancho fuerte en el cuadro de apertura, los pasos del método en «N piezas» y, al final, una pregunta de opinión para que el público responda en los comentarios. Un validador, un crítico automático y un QA comprueban el formato antes de publicar. El código es abierto para estudiar y adaptar; para generar tu video, necesitas tu propio avatar en HeyGen, además de Python, Node, ffmpeg y Whisper.
+rtex es el motor que Nei usa para hacer reels (videos cortos verticales) de ARCKHÉ con su propio rostro: su avatar de HeyGen dice el guion, y el motor dibuja encima las pantallas, los subtítulos palabra por palabra y la tarjeta final. Cada video trata un solo tema, con un formato fijo: un gancho fuerte en el cuadro de apertura, los pasos del método en «N piezas» y, al final, una pregunta de opinión para que el público responda en los comentarios. Un validador, un crítico automático y un QA comprueban el formato antes de publicar. El código es abierto para estudiar y adaptar; para generar tu video, necesitas tu propio avatar en HeyGen, además de Python, Node, ffmpeg y Whisper.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso + qué cambia con respecto a r7ex): **https://inematds.github.io/rtex/guia/es/** · video de ejemplo (formato v1.0.0, antes del anzuelo de opinión): https://www.youtube.com/watch?v=vLOgLCVs7gg
+Guía completa (landing + paso a paso + qué cambia con respecto a r7ex): **https://linnoff88-dev.github.io/arckhe-/guia/es/** · video de ejemplo (formato v1.0.0, antes del anzuelo de opinión): https://www.youtube.com/watch?v=vLOgLCVs7gg
 
-**rtex = lo que INEMA ya tiene (motor r7ex v1.1.0) + el estándar rtex de guion y pantalla.**
+**rtex = lo que ARCKHÉ ya tiene (motor r7ex v1.1.0) + el estándar rtex de guion y pantalla.**
 Un reel vertical (9:16, 60–90 s), un tema por video, con el avatar real de Nei hablando en primera persona: el gancho en el cuadro 0
 (titular corto y agresivo + un objeto que se rompe), una prueba con fuente o autoridad antes de los 20 s, el problema de quien mira
 (con «nêo é culpa sua» («no es culpa tuya»)), «N piezas» (los pasos del método) con índice, una prueba con fuente, la salvedad honesta, la máxima en
-antítesis después de un silencio y el cierre con una **pregunta de opinión** y la tarjeta sostenida. Objetivo: llevar gente a inema.club.
+antítesis después de un silencio y el cierre con una **pregunta de opinión** y la tarjeta sostenida. Objetivo: llevar gente a ARCKHÉ AI.
 
-Versión **1.3.0** (12/11/2026: ganchos `promessa` y `acusacao`, el dolor o deseo de quien ve, dirigido a «tú», y crítico con la prueba de los 15 s; regla `inema-design/regras/chamada.md`). Versión 1.2.0 el 05/11/2026 (`/rtex` en inemaccbot + producción sin sesión). Versión 1.1.0 el 28/10/2026. Repo: `inematds/rtex`.
+Versión **1.3.0** (12/11/2026: ganchos `promessa` y `acusacao`, el dolor o deseo de quien ve, dirigido a «tú», y crítico con la prueba de los 15 s; regla `ARCKHÉ-design/regras/chamada.md`). Versión 1.2.0 el 05/11/2026 (`/rtex` en ARCKHÉccbot + producción sin sesión). Versión 1.1.0 el 28/10/2026. Repo: `linnoff88-dev/rtex`.
 
 ---
 
@@ -28,7 +28,7 @@ Versión **1.3.0** (12/11/2026: ganchos `promessa` y `acusacao`, el dolor o dese
 
 | # | Paso | Comando / qué sucede | Quién |
 |---|---|---|---|
-| 1 | Pedido | Nei dice el tema (o los temas), la página de inema.club y el canal | Nei |
+| 1 | Pedido | Nei dice el tema (o los temas), la página de ARCKHÉ AI y el canal | Nei |
 | 2 | Investigación y fuentes | comprobar cada número en la fuente (estrellas de GitHub ese día, artículo con fecha) y anotarlo en `fontes[]` con `valor` y `verificado_em` | 🧠 |
 | 3 | Guion | `python3 rtex.py novo <slug>` y escribir `roteiro.json`: un tema, el `gancho`, los bloques del estándar (abajo), el texto completo, el objeto de cada bloque, el `isca` de opinión | 🧠 |
 | 4 | Validador | `python3 rtex.py checar <pasta>`: gancho (tipo, titular ≤ 6 palabras en mayúsculas con 1 palabra amarilla, sin lista/«¿sabías que?»/«yo hice», objeto-metáfora), prueba ≤ 20 s, problema con absolución justo después, un tema (método sin 3+ fuentes diferentes), orden de los bloques, índice = método, texto sin cifras ni «!», ≥ 8 palabras por bloque, desencadenantes en el texto, fuente para cada número, anzuelo de opinión (abajo), duración estimada de 60–90 s | ⚙️ |
@@ -50,11 +50,11 @@ Atajo: `python3 rtex.py fazer <pasta>` = pasos 4, 8, 10, 11 y 12 en secuencia.
 
 ## Decisiones (28/10/2026; anzuelo de opinión, gancho y un tema por video en la v1.1.0)
 
-- **Paleta INEMA:** fondo `#0c0c10`, tarjeta `#16161e` con borde `#272730`, texto `#e9e9ee`/`#9a9aa6`. Títulos **Sora**, cuerpo **Inter**,
+- **Paleta ARCKHÉ:** fondo `#0c0c10`, tarjeta `#16161e` con borde `#272730`, texto `#e9e9ee`/`#9a9aa6`. Títulos **Sora**, cuerpo **Inter**,
   etiquetas/fuente/índice **JetBrains Mono**, subtítulos Montserrat Black con contorno negro. **Amarillo `#FACC15` racionado:** como letra
   (palabra clave, elemento activo, destaque del título) y **una única superficie amarilla sólida en todo el video: la píldora de opciones del
   anzuelo** (un solo elemento, con las opciones separadas por divisores oscuros). El QA lo cuenta (`background:` amarillo en el escenario = 1). Verde `#2bff88` solo para ✓, rojo `#ff2a1f` solo para ✗/error, `#F2B45C` en la salvedad,
-  azul `#38bdf8` solo en la píldora inema.club.
+  azul `#38bdf8` solo en la píldora ARCKHÉ AI.
 - **Presentador:** el avatar real de Nei en HeyGen, desde el estudio (suscripción), como en r7ex — no una ilustración. Queda en el **tercio inferior**
   (1080×640 en y 1280) durante todo el reel; los 2/3 superiores son para el contenido (como la D17 del kit para reels 9:16).
 - **Un tema por video (v1.1.0):** el formato de lista con 5 temas diferentes en el mismo video salió del modelo; las «N piezas» son los
@@ -114,9 +114,9 @@ Atajo: `python3 rtex.py fazer <pasta>` = pasos 4, 8, 10, 11 y 12 en secuencia.
 
 ## Pendientes
 
-- **Comando `/rtex` de inemaccbot:** hoy es un alias de `/r7ex` y ya cuenta como OK del avatar. **No se modificó.** Redirigirlo a este motor
+- **Comando `/rtex` de ARCKHÉccbot:** hoy es un alias de `/r7ex` y ya cuenta como OK del avatar. **No se modificó.** Redirigirlo a este motor
   (o crear otro comando) solo cuando Nei lo sepa.
-- Registrar las decisiones de rtex en el kit `inema-design` (`DECISOES.md`/`HISTORICO.md`) — el orquestador decide el número (D18 ya está duplicado allí).
+- Registrar las decisiones de rtex en el kit `ARCKHÉ-design` (`DECISOES.md`/`HISTORICO.md`) — el orquestador decide el número (D18 ya está duplicado allí).
 - Producción sin sesión (temporizador como el `producao/` de r7ex) y skill `/rtex`.
 - El modo largo (110–135 s), la apariencia clara (`papel`) y la composición en HyperFrames quedan para la v2.
 - La edición publicada `2026-10-28-cinco-pecas-ia` es del formato antiguo (anzuelo PASTA + entregable, lista de 5 temas); las propuestas de

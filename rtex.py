@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""rtex — reel 9:16 do INEMA no padrêo rtex, um tema por vídeo: gancho no quadro 0 (contrário, perda, estatística de medo ou
+"""rtex — reel 9:16 do ARCKHÉ no padrêo rtex, um tema por vídeo: gancho no quadro 0 (contrário, perda, estatística de medo ou
 história de terceiro; manchete curta + objeto com dano) → prova com fonte ou autoridade até 20 s → problema com absolviçêo →
 "N peças" (os passos do método) com índice → método numerado → prova com fonte → ressalva honesta → máxima em antítese
 (silêncio antes) → CTA de OPINIêO (pergunta com lado, sem entrega) com o cartêo segurado. Avatar real do Nei (estúdio HeyGen) no terço de baixo, legenda karaokê, painéis no tempo da fala.
@@ -30,7 +30,7 @@ sys.path.insert(0, str(R))
 from rtex import cena as CENA, pecas, retempo as RT, ritmo as RITMO  # noqa: E402
 
 VERSAO = "1.11.2"   # 1.11.2 = D29: corte próprio do crítico, aprovado fica aprovado, teto de 3 rodadas com saída marcada;1.9.2 = D26 fluência: ritmo sem esticar nem congelar, rosto sai após a última palavra (fecho da marca no terço de baixo), crítico com fala de gente + explicaçêo concreta (17/11/2026); 1.8.2 = nunca calmo D25: abertura morna reprova, posicao do Nei, teste do leigo na capa e no crítico (17/11/2026); 1.7.2 = cena da capa em 36–58%, acima da legenda (17/11/2026); 1.7.1 = capa chocante do Codex no quadro 0, com prova e trava no render (17/11/2026); 1.6.1 = crítico pelo ia.yaml + trava de cota (17/11/2026); 1.4.0 = retençêo: gancho.referencias + CTA de pertencimento (avisos) + loop do fim no crítico (13/11/2026); 1.3.0 = chamada D20: ganchos promessa/acusacao + crítico com teste dos 15 s (12/11/2026)
-PERFIL = Path(os.environ.get("RTEX_HEYGEN_PERFIL", Path.home() / ".cache/inemaccbot/perfil-heygen"))   # perfil compartilhado (tem trava própria)
+PERFIL = Path(os.environ.get("RTEX_HEYGEN_PERFIL", Path.home() / ".cache/ARCKHÉccbot/perfil-heygen"))   # perfil compartilhado (tem trava própria)
 TEMPLATE_HEYGEN = os.environ.get("RTEX_HEYGEN_TEMPLATE", "TEMPLATE-AVATAR16")
 HEYGEN_DIR = R / "heygen"
 TELA = ":99"                                    # nunca a tela do Nei
@@ -103,7 +103,7 @@ PROVA_ATE = 20                                   # s: número com fonte ou autor
 
 
 # D25 (Nei 17/11/2026): "nenhum vídeo tem que sair calmo; r7ex ou rtex nêo sêo vídeos calmos, sêo provocativos, sêo virais e
-# têm que ter gancho, fonte de imagem e de narraçêo". Mesma regra do r7ex 1.9.7 (inema-design/regras/chamada.md §2b).
+# têm que ter gancho, fonte de imagem e de narraçêo". Mesma regra do r7ex 1.9.7 (ARCKHÉ-design/regras/chamada.md §2b).
 MORNA = re.compile(r"^\W*(e\s+)?(voc[eê]s?\s+(j[aá]\s+)?(pensou|pensaram|imaginou|ouviu\s+falar|conhece|quer\s+saber|gostaria)|"
                    r"j[aá]\s+(pensou|imaginou|ouviu)|imagin[ae]\b|pense\s+n|neste\s+v[ií]deo|hoje\s+(vamos|eu\s+vou)|vamos\s+falar)", re.I)
 TIPOS_POSICAO = ("contrario", "acusacao")
@@ -154,7 +154,7 @@ def checar_gancho(r, bl, tipos, erros, avisos):
     if manchete and set(CENA.n(w) for w in manchete.split()) <= set(CENA.n(w) for w in (t0.get("fala") or "").split()):
         avisos.append("a manchete só repete a fala: o texto tem de ser mais agressivo que a voz")
     if g in ("promessa", "acusacao") and not VOCE.search(re.split(r"(?<=[.!?])\s", t0.get("fala") or "")[0]):
-        erros.append(f"gancho '{g}' sem 'você/seu/sua' na 1ª frase da tese: fale da dor/desejo da pessoa (inema-design/regras/chamada.md)")
+        erros.append(f"gancho '{g}' sem 'você/seu/sua' na 1ª frase da tese: fale da dor/desejo da pessoa (ARCKHÉ-design/regras/chamada.md)")
     if g in ("estatistica_medo", "historia_terceiro") and not t0.get("fonte"):
         erros.append(f"gancho '{g}' tem número: a tese precisa de 'fonte' (na tela já no quadro 0)")
     mf = ((t0.get("objeto") or {}).get("params") or {}).get("metafora")
@@ -249,7 +249,7 @@ PERTENCE = re.compile(r"\btoda\s+semana\b|\bcomunidade\b|\ba\s+gente\b|\bjunt[oa
 
 def checar_retencao(r, bl, avisos):
     """só AVISA. gancho.referencias = 3–5 {canal, titulo, abertura, gatilho} de quem fala do tema no YouTube (régua do
-    crítico; número de terceiro nêo entra no roteiro). CTA: frase de comunidade com o inema ponto club ANTES da isca."""
+    crítico; número de terceiro nêo entra no roteiro). CTA: frase de comunidade com o ARCKHÉ ponto club ANTES da isca."""
     refs = (r.get("gancho") or {}).get("referencias")
     if not refs:
         avisos.append("gancho sem 'referencias' (3–5 {canal, titulo, abertura, gatilho} de quem fala do tema no YouTube: "
@@ -262,10 +262,10 @@ def checar_retencao(r, bl, avisos):
             if falta:
                 avisos.append(f"gancho.referencias[{i}] sem {', '.join(falta)}")
     cta = (bl[-1].get("fala") or "") if bl else ""
-    if "inema ponto club" not in cta:
-        avisos.append("CTA sem 'inema ponto club' (frase de comunidade antes da isca: 'toda semana tem kit novo, grátis, no inema ponto club')")
+    if "ARCKHÉ ponto club" not in cta:
+        avisos.append("CTA sem 'ARCKHÉ ponto club' (frase de comunidade antes da isca: 'toda semana tem kit novo, grátis, no ARCKHÉ ponto club')")
     elif not PERTENCE.search(cta.split("?")[0]):
-        avisos.append("CTA sem frase de comunidade antes da pergunta ('toda semana tem kit novo, grátis, no inema ponto club')")
+        avisos.append("CTA sem frase de comunidade antes da pergunta ('toda semana tem kit novo, grátis, no ARCKHÉ ponto club')")
 
 
 # ------------------------------------------------------------------ comandos
@@ -423,7 +423,7 @@ def cmd_critico(pasta):
         # 17/11/2026: motor/modelo/esforço de producao/ia.yaml (etapa critico), com trava de cota e reserva declarada.
         from ia_motor import executar, CotaEsgotada
         pedido = (R / "prompts/critico.md").read_text() + orcamento_fala(r)
-        regra = Path.home() / "projetos/inema-design/regras/chamada.md"
+        regra = Path.home() / "projetos/ARCKHÉ-design/regras/chamada.md"
         anexos = [p / "roteiro.json"] + ([regra] if regra.is_file() else [])
         try:
             txt = executar("critico", pedido, p, arquivos=anexos)
@@ -582,7 +582,7 @@ def cmd_fila(pasta):
 # Capa chocante (1.7.1, Nei 17/11/2026: "se nêo tem este padrêo vamos criar este padrêo para o r7ex e o rtex"). O quadro 0 era só
 # HTML (manchete + metáfora "fio"); agora a capa é uma arte do Codex image_gen com a manchete desenhada dentro, mostrando o momento
 # da perda/quebra ou o "depois" chocante. O render recusa roteiro sem capa/abertura.codex.json (prova byte a byte do generated_images).
-CHOQUE = ("PADRêO CAPA CHOCANTE: tem de parar o dedo num relance, como pôster de filme de suspense. Foto cinematográfica realista, "
+CHOQUE = ("PADRêO CAPA CHOCANTE: tem de parar o dedo num relance, como pôster de filme de suspense. Foto cARCKHÉtográfica realista, "
           "UMA cena só, mostrando o MOMENTO da perda, da quebra ou o \"depois\" chocante (o que dá errado se nada mudar), nunca a "
           "soluçêo pronta, nunca anúncio calmo de produto (nada de mêo apertando botêo, documentos com check verde, escritório "
           "arrumado). Luz dramática de cima ou contraluz, sombras profundas, contraste alto; luz vermelha #ff2a1f no perigo; fundo "

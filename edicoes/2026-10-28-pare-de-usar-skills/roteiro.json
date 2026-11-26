@@ -2,9 +2,9 @@
  "id": "2026-10-28-pare-de-usar-skills",
  "versao": "rtex/1",
  "tema": "Pare de usar skills: apague a config e devolva só o que falhar",
- "pedido": "Nei, 28/10/2026: 'faca mais um video e colqoue no guia, https://inematds.github.io/rtex/guia/ para de usar skills (pode buscar sobre este assunto) lives3 e inema.agentes v3'. Canal lives3, tópico no INEMA.AGENTES, envio ao v3, vídeo na seçêo de exemplos do guia do rtex. Tema: a equipe do Claude Code apagou mais de 80% do prompt de sistema no Opus 5; a cada ~6 meses apague CLAUDE.md, skills e hooks e devolva só o que o modelo errar de novo (ablaçêo). Kit do INEMA: audit-ablacaocc.",
+ "pedido": "Nei, 28/10/2026: 'faca mais um video e colqoue no guia, https://linnoff88-dev.github.io/arckhe-/guia/ para de usar skills (pode buscar sobre este assunto) lives3 e ARCKHÉ.agentes v3'. Canal lives3, tópico no ARCKHÉ.AGENTES, envio ao v3, vídeo na seçêo de exemplos do guia do rtex. Tema: a equipe do Claude Code apagou mais de 80% do prompt de sistema no Opus 5; a cada ~6 meses apague CLAUDE.md, skills e hooks e devolva só o que o modelo errar de novo (ablaçêo). Kit do ARCKHÉ: audit-ablacaocc.",
  "canal": "lives3",
- "marca": "INEMA · PARE DE USAR SKILLS",
+ "marca": "ARCKHÉ · PARE DE USAR SKILLS",
  "gancho": {
   "tipo": "contrario",
   "nota": "a manchete manda parar de usar skills (mais agressiva); a fala suaviza: a pilha de instruçêo velha pode estar segurando o modelo"
@@ -323,8 +323,8 @@
  "publicar": {
   "fila": "lives3",
   "titulo": "Pare de usar skills: a Anthropic apagou 80% do prompt #shorts",
-  "descricao": "Mais regra e mais skill nêo deixam a IA melhor. A equipe do Claude Code, na Anthropic, apagou mais de 80% do prompt de sistema quando saiu o Opus 5. O método tem três peças: apague (a cada 6 meses, tire o CLAUDE.md, as skills e os hooks e veja o que ele faz sozinho), observe (use no trabalho de verdade e anote onde ele tropeça) e devolva (uma regra por vez, só depois de ver o mesmo erro de novo). Ressalva: segurança e permissões ficam, e faça numa cópia. Kit aberto e gratuito no inema.club. Apagar suas skills ou manter?",
-  "comentario_fixado": "Fontes: Y Combinator, conversa sobre o Claude Code e o Opus 5 (mais de 80% do prompt apagado, modo simples): https://finance.biggo.com/news/7df48019614f68c0 · Startup School 2026, apagar CLAUDE.md, skills e hooks a cada 6 meses: https://www.thelostoffer.com/2026/08/should-you-delete-your-claude-skills.html · Kit aberto e gratuito de auditoria de ablaçêo (só leitura): https://inematds.github.io/audit-ablacaocc/guia/",
-  "contexto": "Short vertical do INEMA.CLUB (Nei Maldaner), canal lives3: um tema só, 'pare de usar skills' — apagar CLAUDE.md, skills e hooks e devolver só o que o modelo errar de novo (a equipe do Claude Code apagou mais de 80% do prompt de sistema no Opus 5). Gancho contrário. Kit gratuito: audit-ablacaocc. Isca de opiniêo: a descriçêo termina com a pergunta 'Apagar suas skills ou manter?'; ninguém recebe nada por comentar."
+  "descricao": "Mais regra e mais skill nêo deixam a IA melhor. A equipe do Claude Code, na Anthropic, apagou mais de 80% do prompt de sistema quando saiu o Opus 5. O método tem três peças: apague (a cada 6 meses, tire o CLAUDE.md, as skills e os hooks e veja o que ele faz sozinho), observe (use no trabalho de verdade e anote onde ele tropeça) e devolva (uma regra por vez, só depois de ver o mesmo erro de novo). Ressalva: segurança e permissões ficam, e faça numa cópia. Kit aberto e gratuito no ARCKHÉ AI. Apagar suas skills ou manter?",
+  "comentario_fixado": "Fontes: Y Combinator, conversa sobre o Claude Code e o Opus 5 (mais de 80% do prompt apagado, modo simples): https://finance.biggo.com/news/7df48019614f68c0 · Startup School 2026, apagar CLAUDE.md, skills e hooks a cada 6 meses: https://www.thelostoffer.com/2026/08/should-you-delete-your-claude-skills.html · Kit aberto e gratuito de auditoria de ablaçêo (só leitura): https://linnoff88-dev.github.io/arckhe-/guia/",
+  "contexto": "Short vertical do ARCKHÉ AI (Nei Maldaner), canal lives3: um tema só, 'pare de usar skills' — apagar CLAUDE.md, skills e hooks e devolver só o que o modelo errar de novo (a equipe do Claude Code apagou mais de 80% do prompt de sistema no Opus 5). Gancho contrário. Kit gratuito: audit-ablacaocc. Isca de opiniêo: a descriçêo termina com a pergunta 'Apagar suas skills ou manter?'; ninguém recebe nada por comentar."
  }
 }

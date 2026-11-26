@@ -4,7 +4,7 @@
  "tema": "Para de criar agente: um agente só e uma pasta por tarefa",
  "pedido": "Modelo do rtex v1.1.0 (28/10/2026): um tema por vídeo (pauta 1, 'um agente só + uma pasta por tarefa'), gancho contrário, isca de opiniêo. As N peças sêo os passos do método desse tema. Troque tudo pelo seu tema; as fontes têm de ser conferidas de novo (máx. 7 dias).",
  "canal": "lives11",
- "marca": "INEMA · UM AGENTE SÓ",
+ "marca": "ARCKHÉ · UM AGENTE SÓ",
  "gancho": {
   "tipo": "contrario",
   "nota": "a manchete manda parar (mais agressiva); a fala suaviza e explica o porquê",
@@ -70,7 +70,7 @@
   "Dois:": "2:",
   "Três:": "3:",
   "é cê cê": "ECC",
-  "inema ponto club": "inema.club"
+  "ARCKHÉ ponto club": "ARCKHÉ AI"
  },
  "cores": {
   "agente": "#FACC15",
@@ -305,7 +305,7 @@
   },
   {
    "tipo": "cta",
-   "fala": "Toda semana tem kit novo, grátis, no inema ponto club. Eu já escolhi o meu lado: um agente só. E você? Um agente só ou um para cada tarefa? Comenta um ou vários.",
+   "fala": "Toda semana tem kit novo, grátis, no ARCKHÉ ponto club. Eu já escolhi o meu lado: um agente só. E você? Um agente só ou um para cada tarefa? Comenta um ou vários.",
    "objeto": {
     "comp": "isca",
     "params": {
@@ -320,8 +320,8 @@
  "publicar": {
   "fila": "lives11",
   "titulo": "Para de criar um agente para cada tarefa #shorts",
-  "descricao": "Um agente para o e-mail, outro para o Instagram, outro para as propostas: o fio que liga todos eles arrebenta. A própria Anthropic organiza de outro jeito, com Agent Skills: um agente só e uma pasta por tarefa. Dentro da pasta, três peças: o processo (a IA te entrevista, uma pergunta por vez), a caixa (o que deu certo fica guardado) e a prova (a checklist do que é pronto, e cada item pode falhar). Ressalva: a pasta nêo pensa por você e a primeira dá trabalho; comece por uma tarefa só. Curso aberto e gratuito no inema.club. Um agente só ou um para cada tarefa?",
-  "comentario_fixado": "Fontes: Agent Skills (Anthropic): https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills · ECC: https://github.com/affaan-m/ECC · Curso aberto e gratuito Claude como gestor de agentes: https://inematds.github.io/claude-gestor-de-agentes-v72/",
-  "contexto": "Short vertical do INEMA.CLUB (Nei Maldaner), canal lives11: um tema só, 'um agente só + uma pasta por tarefa' (Agent Skills). Gancho contrário: para de criar um agente para cada tarefa. Nêo citar nenhum criador nem perfil de onde as ideias vieram. Isca de opiniêo: a descriçêo termina com a pergunta 'Um agente só ou um para cada tarefa?'; ninguém recebe nada por comentar."
+  "descricao": "Um agente para o e-mail, outro para o Instagram, outro para as propostas: o fio que liga todos eles arrebenta. A própria Anthropic organiza de outro jeito, com Agent Skills: um agente só e uma pasta por tarefa. Dentro da pasta, três peças: o processo (a IA te entrevista, uma pergunta por vez), a caixa (o que deu certo fica guardado) e a prova (a checklist do que é pronto, e cada item pode falhar). Ressalva: a pasta nêo pensa por você e a primeira dá trabalho; comece por uma tarefa só. Curso aberto e gratuito no ARCKHÉ AI. Um agente só ou um para cada tarefa?",
+  "comentario_fixado": "Fontes: Agent Skills (Anthropic): https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills · ECC: https://github.com/affaan-m/ECC · Curso aberto e gratuito Claude como gestor de agentes: https://linnoff88-dev.github.io/arckhe-/",
+  "contexto": "Short vertical do ARCKHÉ AI (Nei Maldaner), canal lives11: um tema só, 'um agente só + uma pasta por tarefa' (Agent Skills). Gancho contrário: para de criar um agente para cada tarefa. Nêo citar nenhum criador nem perfil de onde as ideias vieram. Isca de opiniêo: a descriçêo termina com a pergunta 'Um agente só ou um para cada tarefa?'; ninguém recebe nada por comentar."
  }
 }

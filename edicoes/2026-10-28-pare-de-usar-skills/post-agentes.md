@@ -19,9 +19,9 @@ E no **modo simples** (`CLAUDE_CODE_SIMPLE=1`), que tira os prompts, o modelo fi
 > Regra velha nêo te protege. Ela te prende.
 ---
 **Kit aberto e gratuito** — auditoria de ablaçêo (só leitura, nêo apaga nada, só propõe):
-https://inematds.github.io/audit-ablacaocc/guia/
+https://linnoff88-dev.github.io/arckhe-/guia/
 
 **O motor que fez este vídeo (rtex):**
-https://inematds.github.io/rtex/guia/
+https://linnoff88-dev.github.io/arckhe-/guia/
 
 E você: **apagar suas skills ou manter?**
