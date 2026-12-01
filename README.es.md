@@ -87,7 +87,7 @@ Atajo: `python3 rtex.py fazer <pasta>` = pasos 4, 8, 10, 11 y 12 en secuencia.
   de la pregunta que está en el cuadro 0 (titular o texto de la tesis) y vuelve en la máxima o en el CTA. `publicar.descricao` termina con la pregunta.
   `checar` rechaza promesas de entrega en cualquier intervención, en el anzuelo, en los parámetros del CTA, en el título, en la descripción y en el contexto
   («te mando» («te lo envío»), «eu mando» («yo lo envío»), «eu envio» («yo lo envío»), «manda o link» («pide el enlace»), «link na bio» («enlace en la bio»), «comenta X que…» («comenta X y…»), «para receber» («para recibir»), «no privado» («por privado»)) y, en el texto hablado, cualquier mención al comentario fijado. `isca.palavra` e `isca.entregavel` dan error: se acabaron. `publicar.comentario_fixado` puede incluir enlaces y fuentes (se queda fijo, nadie necesita interactuar).
-- **Se mantiene de r7ex:** avatar desde el estudio, subtítulos karaoke, paneles al ritmo del texto hablado, ritmo (`rtex/ritmo.py`), Whisper/ajuste de tiempos,
+- **Se mantiene de r7ex:** avatar desde el estudio, subtítulos karaoke, paneles al ritmo del texto hablado, ritmo (`arckhe-rtex/ritmo.py`), Whisper/ajuste de tiempos,
   crítico 🤖 + revisor independiente, cola con temporizador y envío al v3.
 - **Ritmo y sonido:** texto hablado a 160–190 palabras/min, −14 LUFS (TP ≤ −1,5), cambio visual ≥ 17/min (medido por los eventos de la escena; la medición de
   luminancia a 1 fps va en el QA como información, porque los fundidos cuentan de menos).
@@ -102,12 +102,12 @@ Atajo: `python3 rtex.py fazer <pasta>` = pasos 4, 8, 10, 11 y 12 en secuencia.
 |---|---|
 | `rtex.py` | la línea de comandos (validador, crítico, estudio, capturas, escena, render, QA, envío, cola) |
 | `modelo/roteiro.json` | guion modelo de la v1.1.0 (un tema: «un agente solo y una carpeta por tarea», gancho contrario, anzuelo de opinión) — el formato de `roteiro.json` |
-| `rtex/cena.py` | guion + tiempos de las palabras → `cena.js` (cada desencadenante de palabra se convierte en un instante; lista de eventos para el QA) |
+| `arckhe-rtex/cena.py` | guion + tiempos de las palabras → `cena.js` (cada desencadenante de palabra se convierte en un instante; lista de eventos para el QA) |
 | `motor/palco.html` | la composición: componentes `tese` (con la metáfora `fio` en el cuadro 0), `contador`, `chat_riscado`, `indice` (+ píldoras de progreso), `pasta`, `repo` (captura real + estrellas), `manchete`, `selo_prova`, `ressalva`, `maxima` (destello tipográfico), `isca` (pregunta + píldora amarilla de opciones) y el cuadro de comentario |
 | `motor/render.mjs` | graba el escenario a 30 fps (Playwright, pantalla `:99`) |
 | `motor/mix.sh` | avatar en el tercio inferior + pista con ducking + nivel de sonoridad en 2 pasadas |
-| `rtex/qa.py` | mediciones y hoja de revisión |
-| `rtex/ritmo.py`, `retempo.py`, `whisper.py`, `pecas.py`, `heygen/` | copias de r7ex v1.1.0 (ritmo del texto hablado, tiempos, transcripción, capturas/logos, estudio de HeyGen) |
+| `arckhe-rtex/qa.py` | mediciones y hoja de revisión |
+| `arckhe-rtex/ritmo.py`, `retempo.py`, `whisper.py`, `pecas.py`, `heygen/` | copias de r7ex v1.1.0 (ritmo del texto hablado, tiempos, transcripción, capturas/logos, estudio de HeyGen) |
 | `ferramentas/print.mjs` | captura de página con Playwright |
 | `ferramentas/tempos_sinteticos.py` | vista previa del escenario sin avatar (tiempos y ritmo sintéticos; con un video gris de referencia en lugar del avatar también se puede ejecutar `render` y `qa`) |
 | `prompts/critico.md` | instrucción para el crítico de viralidad |

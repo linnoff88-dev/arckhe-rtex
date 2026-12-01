@@ -1,6 +1,6 @@
 {
  "id": "2026-10-28-pare-de-usar-skills",
- "versao": "rtex/1",
+ "versao": "arckhe-rtex/1",
  "tema": "Pare de usar skills: apague a config e devolva só o que falhar",
  "pedido": "Nei, 28/10/2026: 'faca mais um video e colqoue no guia, https://linnoff88-dev.github.io/arckhe-/guia/ para de usar skills (pode buscar sobre este assunto) lives3 e ARCKHÉ.agentes v3'. Canal lives3, tópico no ARCKHÉ.AGENTES, envio ao v3, vídeo na seçêo de exemplos do guia do rtex. Tema: a equipe do Claude Code apagou mais de 80% do prompt de sistema no Opus 5; a cada ~6 meses apague CLAUDE.md, skills e hooks e devolva só o que o modelo errar de novo (ablaçêo). Kit do ARCKHÉ: audit-ablacaocc.",
  "canal": "lives3",

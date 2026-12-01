@@ -8,7 +8,7 @@ Tese longa com capa: `objeto.params.linhas` na tese tira a capa na primeira pala
 
 ## 1.9.2 — 17/11/2026
 
-Fluência (D26, Nei 17/11/2026: "parece nêo tem fluência, nêo parece natural eu falando"; "explicaçêo tem que ser impactante. imagem também"). Caso: r7ex do enxame v2 (lives4), com avatar esticado 7%, quadro congelado e fala telegráfica. `rtex/ritmo.py` v2: k = 1 (velocidade natural do HeyGen), sem pausa inserida (`ritmo.pausa_congelada: true` religa); `motor/mix.sh`: o rosto sai 0,5 s depois da última palavra e o terço de baixo vira o fecho da marca ("ARCKHÉ AI · toda semana tem kit novo"), em vez de 9 s de rosto parado. Crítico: fala de gente (frase telegráfica ≤ 6) e explicaçêo com comparaçêo concreta + tela que a mostra. Revisor: fecho sem o rosto é o padrêo. Testado: remix de `2026-11-12-nivel-escada` com o fecho novo conferido no quadro.
+Fluência (D26, Nei 17/11/2026: "parece nêo tem fluência, nêo parece natural eu falando"; "explicaçêo tem que ser impactante. imagem também"). Caso: r7ex do enxame v2 (lives4), com avatar esticado 7%, quadro congelado e fala telegráfica. `arckhe-rtex/ritmo.py` v2: k = 1 (velocidade natural do HeyGen), sem pausa inserida (`ritmo.pausa_congelada: true` religa); `motor/mix.sh`: o rosto sai 0,5 s depois da última palavra e o terço de baixo vira o fecho da marca ("ARCKHÉ AI · toda semana tem kit novo"), em vez de 9 s de rosto parado. Crítico: fala de gente (frase telegráfica ≤ 6) e explicaçêo com comparaçêo concreta + tela que a mostra. Revisor: fecho sem o rosto é o padrêo. Testado: remix de `2026-11-12-nivel-escada` com o fecho novo conferido no quadro.
 
 ## 1.8.2 — 17/11/2026
 

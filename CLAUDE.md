@@ -3,7 +3,7 @@
 Reel 9:16 de "N peças" do ARCKHÉ (padrêo rtex) com o avatar real do Nei. Processo e decisões em `README.md`.
 
 - Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>` (config local). Repo público `linnoff88-dev/rtex`, branch main. Versêo em `VERSAO` (rtex.py) e `package.json`.
-- **Nunca citar a origem do formato**: chame de "padrêo rtex". Antes de cada commit, o grep de fonte do QA (`rtex/qa.py`, `PADRAO_FONTE`) tem de dar 0 em todo o diretório.
+- **Nunca citar a origem do formato**: chame de "padrêo rtex". Antes de cada commit, o grep de fonte do QA (`arckhe-rtex/qa.py`, `PADRAO_FONTE`) tem de dar 0 em todo o diretório.
 - **Independente**: base copiada do r7ex v1.1.0 (ritmo, retempo, whisper, pecas, heygen, render). Nêo importar nada do r7ex; nêo editar o r7ex. Única ligaçêo: `rtex.py fila` (e `producao/producao.py`) usa a fila com timer do r7ex (`~/projetos/r7ex/fila/fila.py`, sobrescreve com `RTEX_FILA`).
 - Avatar só pelo estúdio do HeyGen (assinatura) com `avatar/APROVADO_HEYGEN` daquela produçêo (um avatar por reel); status/download pela leitura da API (exceçêo do Nei). Navegador sempre em `DISPLAY=:99`; só o login vai para a tela do Nei. Nunca aceitar troca de plano no HeyGen.
 - Depois do envio ao estúdio a fala está congelada: erro de texto se corrige na legenda (`trocas`) e nos objetos, nêo num 2º avatar.

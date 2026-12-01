@@ -1,8 +1,8 @@
 ï»¿# rtex ê¢â¬â o reel de "N peêÂ§as" do ARCKHÉ
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -113,7 +113,7 @@ Teste da produêÂ§êÂ£o sem HeyGen nem Telegram: `python3 producao/teste
   ("te mando", "eu mando", "eu envio", "manda o link", "link na bio", "comenta X queê¢â¬Â¦", "para receber", "no privado") e, na fala,
   qualquer menêÂ§êÂ£o ao comentêÂ¡rio fixado. `isca.palavra` e `isca.entregavel` dêÂ£o erro: acabaram. `publicar.comentario_fixado` pode
   trazer links e fontes (fica parado, ninguêÂ©m precisa interagir).
-- **Mantido do r7ex:** avatar pelo estêÂºdio, legenda karaokêÂª, painêÂ©is no tempo da fala, ritmo (`rtex/ritmo.py`), Whisper/retempo,
+- **Mantido do r7ex:** avatar pelo estêÂºdio, legenda karaokêÂª, painêÂ©is no tempo da fala, ritmo (`arckhe-rtex/ritmo.py`), Whisper/retempo,
   crêÂ­tico ê°Å¸Â¤â + revisor independente, fila com timer e envio ao v3.
 - **Ritmo e som:** fala 160ê¢â¬â190 palavras/min, ê¢Ëâ14 LUFS (TP ê¢â°Â¤ ê¢Ëâ1,5), troca visual ê¢â°Â¥ 17/min (medida pelos eventos da cena; a rêÂ©gua de
   luminêÂ¢ncia a 1 fps vai no QA como informaêÂ§êÂ£o, porque dissolve subconta).
@@ -128,12 +128,12 @@ Teste da produêÂ§êÂ£o sem HeyGen nem Telegram: `python3 producao/teste
 |---|---|
 | `rtex.py` | a linha de comando (validador, crêÂ­tico, estêÂºdio, prints, cena, render, QA, envio, fila) |
 | `modelo/roteiro.json` | roteiro modelo da v1.1.0 (um tema: "um agente sêÂ³ e uma pasta por tarefa", gancho contrêÂ¡rio, isca de opiniêÂ£o) ê¢â¬â o formato do `roteiro.json` |
-| `rtex/cena.py` | roteiro + tempos das palavras ê¢â â `cena.js` (cada gatilho de palavra vira um instante; lista de eventos para o QA) |
+| `arckhe-rtex/cena.py` | roteiro + tempos das palavras ê¢â â `cena.js` (cada gatilho de palavra vira um instante; lista de eventos para o QA) |
 | `motor/palco.html` | a composiêÂ§êÂ£o: componentes `tese` (com a metêÂ¡fora `fio` no quadro 0), `contador`, `chat_riscado`, `indice` (+ pêÂ­lulas de progresso), `pasta`, `repo` (print real + estrelas), `manchete`, `selo_prova`, `ressalva`, `maxima` (flash tipogrêÂ¡fico), `isca` (pergunta + pêÂ­lula amarela das opêÂ§êÂµes) e a caixa de comentêÂ¡rio |
 | `motor/render.mjs` | filma o palco a 30 fps (Playwright, tela `:99`) |
 | `motor/mix.sh` | avatar no terêÂ§o de baixo + trilha com ducking + loudness em 2 passadas |
-| `rtex/qa.py` | mediêÂ§êÂµes e folha de revisêÂ£o |
-| `rtex/ritmo.py`, `retempo.py`, `whisper.py`, `pecas.py`, `heygen/` | cêÂ³pias do r7ex v1.1.0 (ritmo da fala, tempos, transcriêÂ§êÂ£o, prints/logos, estêÂºdio do HeyGen) |
+| `arckhe-rtex/qa.py` | mediêÂ§êÂµes e folha de revisêÂ£o |
+| `arckhe-rtex/ritmo.py`, `retempo.py`, `whisper.py`, `pecas.py`, `heygen/` | cêÂ³pias do r7ex v1.1.0 (ritmo da fala, tempos, transcriêÂ§êÂ£o, prints/logos, estêÂºdio do HeyGen) |
 | `ferramentas/print.mjs` | print de pêÂ¡gina pelo Playwright |
 | `ferramentas/tempos_sinteticos.py` | prêÂ©via do palco sem avatar (tempos e ritmo sintêÂ©ticos; com um vêÂ­deo cinza de marcaêÂ§êÂ£o no lugar do avatar dêÂ¡ atêÂ© para rodar `render` e `qa`) |
 | `prompts/critico.md` | pedido do crêÂ­tico de viralidade |
@@ -152,6 +152,6 @@ MIT.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

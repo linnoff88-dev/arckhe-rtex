@@ -87,7 +87,7 @@ Shortcut: `python3 rtex.py fazer <pasta>` = steps 4, 8, 10, 11, and 12 in sequen
   from the question that appears in frame 0 (headline or thesis line) and returns in the maxim or CTA. `publicar.descricao` ends with the question.
   `checar` rejects promises of delivery in any spoken line, the hook, the CTA parameters, the title, the description, and the context
   (“te mando” (“I’ll send it to you”), “eu mando” (“I’ll send it”), “eu envio” (“I’ll send it”), “manda o link” (“send the link”), “link na bio” (“link in bio”), “comenta X que…” (“comment X and…”), “para receber” (“to receive”), “no privado” (“in a private message”)) and, in the spoken lines, any mention of the pinned comment. `isca.palavra` and `isca.entregavel` return errors: they’re gone. `publicar.comentario_fixado` can include links and sources (it stays static; no one needs to interact).
-- **Retained from r7ex:** avatar through the studio, karaoke captions, panels timed to speech, pacing (`rtex/ritmo.py`), Whisper/retiming,
+- **Retained from r7ex:** avatar through the studio, karaoke captions, panels timed to speech, pacing (`arckhe-rtex/ritmo.py`), Whisper/retiming,
   critic 🤖 + independent reviewer, queue with timer, and delivery to v3.
 - **Pacing and sound:** speech at 160–190 words/min, −14 LUFS (TP ≤ −1.5), visual change ≥ 17/min (measured by scene events; the luminance meter at 1 fps goes into QA as information because dissolves are undercounted).
 - **Safe zones for the reel:** nothing useful below 80% of the height (y > 1536) or in the network icons’ right column (x > 950).
@@ -100,12 +100,12 @@ Shortcut: `python3 rtex.py fazer <pasta>` = steps 4, 8, 10, 11, and 12 in sequen
 |---|---|
 | `rtex.py` | the command line (validator, critic, studio, screenshots, scene, render, QA, delivery, queue) |
 | `modelo/roteiro.json` | v1.1.0 sample script (one topic: “one agent and one folder per task,” contrary hook, opinion hook) — the `roteiro.json` format |
-| `rtex/cena.py` | script + word timings → `cena.js` (each word trigger becomes a moment; event list for QA) |
+| `arckhe-rtex/cena.py` | script + word timings → `cena.js` (each word trigger becomes a moment; event list for QA) |
 | `motor/palco.html` | the composition: `tese` components (with the `fio` metaphor in frame 0), `contador`, `chat_riscado`, `indice` (+ progress pills), `pasta`, `repo` (real screenshot + stars), `manchete`, `selo_prova`, `ressalva`, `maxima` (typographic flash), `isca` (question + yellow options pill), and the comment box |
 | `motor/render.mjs` | records the stage at 30 fps (Playwright, screen `:99`) |
 | `motor/mix.sh` | avatar in the lower third + soundtrack with ducking + loudness in 2 passes |
-| `rtex/qa.py` | measurements and review sheet |
-| `rtex/ritmo.py`, `retempo.py`, `whisper.py`, `pecas.py`, `heygen/` | copies from r7ex v1.1.0 (speech pacing, timings, transcription, screenshots/logos, HeyGen studio) |
+| `arckhe-rtex/qa.py` | measurements and review sheet |
+| `arckhe-rtex/ritmo.py`, `retempo.py`, `whisper.py`, `pecas.py`, `heygen/` | copies from r7ex v1.1.0 (speech pacing, timings, transcription, screenshots/logos, HeyGen studio) |
 | `ferramentas/print.mjs` | page screenshot using Playwright |
 | `ferramentas/tempos_sinteticos.py` | stage preview without an avatar (synthetic timings and pacing; with a gray placeholder video in place of the avatar, you can also run `render` and `qa`) |
 | `prompts/critico.md` | prompt for the virality critic |

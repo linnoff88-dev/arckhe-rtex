@@ -1,6 +1,6 @@
 **Pare de usar skills?** Cada skill nova é mais peso no fio que segura o seu Claude.
 
-[[img:/home/nmaldaner/projetos/rtex/edicoes/2026-10-28-pare-de-usar-skills/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-rtex/edicoes/2026-10-28-pare-de-usar-skills/video.mp4]]
 ---
 **O fato:** a própria equipe do Claude Code, na Anthropic, apagou **mais de 80% do prompt de sistema** quando saiu o Opus 5. O que sobrou é quase tudo segurança, permissões e interface.
 

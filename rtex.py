@@ -284,8 +284,8 @@ def cmd_checar(pasta):
     erros, avisos = [], []
     bl = r.get("blocos") or []
     tipos = [b.get("tipo") for b in bl]
-    if r.get("versao") != "rtex/1":
-        erros.append("versao deve ser 'rtex/1'")
+    if r.get("versao") != "arckhe-rtex/1":
+        erros.append("versao deve ser 'arckhe-rtex/1'")
     for t in tipos:
         if t not in ORDEM:
             erros.append(f"tipo de bloco desconhecido: {t}")
