@@ -1,15 +1,16 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8">
+<html lang="pt-BR"><head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@500;700;900&family=JetBrains+Mono:wght@500;800&family=Montserrat:wght@900&display=swap" rel="stylesheet">
 <script src="cena.js"></script>
 <!-- palco do rtex (28/10/2026): composiçêo única 1080x1920, zero cortes; só o objeto troca, no tempo da palavra.
      Contrato com motor/render.mjs: window.pronto (Promise) + window.render(t) → Promise. Avatar no terço de baixo
-     (y 1280–1920) entra no ffmpeg (motor/mix.sh); aqui essa faixa fica livre. Paleta ARCKHÉ: amarelo #FACC15 só como LETRA,
+     (y 1280–1920) entra no ffmpeg (motor/mix.sh); aqui essa faixa fica livre. Paleta ARCKHÉ: amarelo #6C67BD só como LETRA,
      exceto a pílula das opções da isca de opiniêo (UM elemento: a única superfície amarela sólida do vídeo).
      v1.1.0: quadro 0 com objeto-metáfora com dano (metafora "fio"); cartêo final com a pergunta e as opções; nada útil na
      coluna direita dos ícones (x > 950). -->
 <style>
-:root{--bg:#0c0c10;--card:#16161e;--line:#272730;--tx:#e9e9ee;--tx2:#9a9aa6;--am:#FACC15;--ok:#2bff88;--bad:#ff2a1f;--warn:#F2B45C;--sky:#38bdf8}
+:root{--bg:#0a0a14;--card:#1a1a2e;--line:#26263a;--tx:#e8e6e0;--tx2:#9a97a8;--am:#6C67BD;--ok:#2bff88;--bad:#ff2a1f;--warn:#AA85B1;--sky:#697B93}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--tx);font-family:Inter,sans-serif}
 #fundo{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(250,204,21,.07),transparent 62%),
@@ -88,7 +89,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:
 .prova .tt{font:800 92px/1.02 Sora;letter-spacing:-2px;margin-top:46px;color:#fff}.prova .tt em{font-style:normal;color:var(--am)}
 .prova .sb{font:800 46px 'JetBrains Mono';color:var(--tx2);margin-top:22px}
 /* ressalva */
-.res{background:#14141b;border:2px solid var(--line);border-left:12px solid var(--warn);border-radius:24px;padding:38px 40px}
+.res{background:#14141f;border:2px solid var(--line);border-left:12px solid var(--warn);border-radius:24px;padding:38px 40px}
 .res .hd{font:800 40px 'JetBrains Mono';letter-spacing:4px;color:var(--warn);margin-bottom:24px}
 .res .it{font:700 50px/1.22 Inter;color:#fff;margin-bottom:22px;display:flex;gap:20px}.res .it:before{content:'—';color:var(--warn)}
 .res .dc{margin-top:34px;padding:28px 30px;border-radius:20px;background:#0f1a14;border:2px solid rgba(43,255,136,.4);font:800 50px/1.2 Inter;color:#fff}
@@ -110,7 +111,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:
 .isca .lado{display:inline-block;margin-top:12px;font:800 32px 'JetBrains Mono';letter-spacing:2px;color:#fff;border:2px solid var(--line);border-radius:999px;padding:8px 26px;background:var(--card)}
 .isca .q{font:800 72px/1.06 Sora;color:#fff;letter-spacing:-1px;margin-top:16px}
 .isca .q em{font-style:normal;color:var(--am)}
-.isca .ops{display:inline-flex;align-items:center;margin-top:24px;background:var(--am);color:#1a1206;font:800 100px/1 Sora;letter-spacing:1px;border-radius:999px;padding:24px 56px}
+.isca .ops{display:inline-flex;align-items:center;margin-top:24px;background:var(--am);color:#0a0a14;font:800 100px/1 Sora;letter-spacing:1px;border-radius:999px;padding:24px 56px}
 .isca .ops i{display:inline-block;width:6px;height:84px;margin:0 38px;border-radius:3px;background:rgba(26,18,6,.35)}
 .isca .club{display:inline-block;margin-top:16px;font:800 40px 'JetBrains Mono';color:var(--sky);border:3px solid rgba(56,189,248,.55);border-radius:999px;padding:10px 30px}
 #com{position:absolute;left:60px;right:140px;top:800px;padding:26px 30px;opacity:0}
@@ -121,7 +122,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:
 #com .ph{color:rgba(255,255,255,.38);font:700 40px Inter}
 #com .cur{display:inline-block;width:5px;height:54px;background:#fff;margin-left:6px}
 #com .bt{display:flex;justify-content:flex-end;margin-top:20px;position:relative}
-#com .pub{background:#fff;color:#0c0c10;font:900 38px Inter;border-radius:999px;padding:14px 40px}
+#com .pub{background:#fff;color:#0a0a14;font:900 38px Inter;border-radius:999px;padding:14px 40px}
 #com .mao{position:absolute;font-size:72px}
 #com .ok{color:var(--ok);font:900 32px Inter;margin-top:6px}
 #com .pos{display:flex;gap:18px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
@@ -211,9 +212,9 @@ const COMP={
   return `<div class="cx tese" style="padding-top:40px">${L.map((l,i)=>`<div class="l">${realce(l,b.tela.destaque)}</div>`).join('')}
    <div class="dots">${dots}</div><div class="sub">${b.tela.sub||''}</div>
    <svg viewBox="0 0 400 300" style="position:absolute;left:220px;top:470px;width:520px;filter:drop-shadow(0 0 ${30+50*k}px rgba(250,204,21,${.25+.35*k}))">
-    <path d="M20 60 h120 l30 30 h210 v190 h-360z" fill="#1d1a12" stroke="#FACC15" stroke-width="6"/>
-    <g style="transform-origin:20px 110px;transform:skewX(${-18*k}deg) scaleY(${1-.35*k})"><path d="M20 110 h360 v170 h-360z" fill="#2a2414" stroke="#FACC15" stroke-width="6"/></g>
-    <rect x="70" y="${120-60*k}" width="260" height="14" rx="7" fill="#e9e9ee" opacity="${k}"/><rect x="70" y="${150-60*k}" width="200" height="14" rx="7" fill="#9a9aa6" opacity="${k}"/>
+    <path d="M20 60 h120 l30 30 h210 v190 h-360z" fill="#1d1a12" stroke="#6C67BD" stroke-width="6"/>
+    <g style="transform-origin:20px 110px;transform:skewX(${-18*k}deg) scaleY(${1-.35*k})"><path d="M20 110 h360 v170 h-360z" fill="#2a2414" stroke="#6C67BD" stroke-width="6"/></g>
+    <rect x="70" y="${120-60*k}" width="260" height="14" rx="7" fill="#e8e6e0" opacity="${k}"/><rect x="70" y="${150-60*k}" width="200" height="14" rx="7" fill="#9a97a8" opacity="${k}"/>
    </svg></div>`;},
  contador(b,t){const p=b.p,a0=b.ini+.3,k=prog(t,a0,p.em-a0+.1),v=lerp(p.de,p.ate,k);
   return `<div class="cx cont" style="${ent(t,b.ini+.05)}"><div class="k">${p.rotulo}</div><div class="n">${fmt(v,p.dec)}</div><div class="u">${p.unid}</div>
@@ -260,7 +261,7 @@ function comenta(t){const c=C.comenta,CM=document.getElementById('com');
  const e=c.fala_fim,txt=[...c.texto],t1=e+1.0,cps=8,t2=t1+txt.length/cps,tk=t2+.8,tpub=tk+.3;
  const k=prog(t,e+.2,.5);CM.style.opacity=k;CM.style.transform=`translateY(${(1-k)*40}px)`;
  const nn=Math.max(0,Math.min(txt.length,Math.floor((t-t1)*cps))),dig=t>=tpub?'':txt.slice(0,nn).join(''),pis=Math.floor(t*2.5)%2===0;
- const campo=dig?`<em style="font-style:normal;color:#FACC15">${dig}</em>${t<t2+.5||pis?'<i class="cur"></i>':''}`:`<span class="ph">Sua resposta…</span>${t<t1&&pis?'<i class="cur"></i>':''}`;
+ const campo=dig?`<em style="font-style:normal;color:#6C67BD">${dig}</em>${t<t2+.5||pis?'<i class="cur"></i>':''}`:`<span class="ph">Sua resposta…</span>${t<t1&&pis?'<i class="cur"></i>':''}`;
  const km=prog(t,t2+.1,.5),ap=t>=tk&&t<tpub;
  const mao=t>=t2+.1&&t<tpub+.5?`<div class="mao" style="right:${lerp(-40,80,km)}px;top:${lerp(130,30,km)}px;opacity:${Math.min(km*2,1-prog(t,tpub+.1,.4))}">👆</div>`:'';
  const kp=prog(t,tpub,.4);

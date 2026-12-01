@@ -1,6 +1,6 @@
 # rtex — ARCKHÉ’s “N pieces” reel
 
-[![rtex](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![rtex](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtex/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ rtex is the engine Nei uses to make reels (short vertical videos) for ARCKHÉ fe
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough + what changes compared with r7ex): **https://linnoff88-dev.github.io/arckhe-/guia/en/** · sample video (format v1.0.0, before the opinion hook): https://www.youtube.com/watch?v=vLOgLCVs7gg
+Complete guide (landing page + walkthrough + what changes compared with r7ex): **https://linnoff88-dev.github.io/arckhe-rtex/guia/en/** · sample video (format v1.0.0, before the opinion hook): https://www.youtube.com/watch?v=vLOgLCVs7gg
 
 **rtex = what ARCKHÉ already has (r7ex v1.1.0 engine) + the rtex script and screen standard.**
 One vertical reel (9:16, 60–90 s), one topic per video, with Nei’s real avatar speaking in the first person: the hook in frame 0
@@ -50,11 +50,11 @@ Shortcut: `python3 rtex.py fazer <pasta>` = steps 4, 8, 10, 11, and 12 in sequen
 
 ## Decisions (28/10/2026; opinion hook, opening hook, and one topic per video in v1.1.0)
 
-- **ARCKHÉ palette:** background `#0c0c10`, card `#16161e` with `#272730` border, text `#e9e9ee`/`#9a9aa6`. Titles **Sora**, body **Inter**,
+- **ARCKHÉ palette:** background `#0a0a14`, card `#1a1a2e` with `#26263a` border, text `#e8e6e0`/`#9a97a8`. Titles **Sora**, body **Inter**,
   labels/source/index **JetBrains Mono**, Montserrat Black captions with black outline. **Yellow `#FACC15` is rationed:** used as lettering
   (keyword, active item, title highlight) and for **one solid yellow surface in the entire video: the options pill for the
   hook** (one element, with options separated by dark dividers). QA counts it (`background:` yellow on the stage = 1). Green `#2bff88` only for ✓, red `#ff2a1f` only for ✗/errors, `#F2B45C` for the caveat,
-  blue `#38bdf8` only on the ARCKHÉ AI pill.
+  blue `#697B93` only on the ARCKHÉ AI pill.
 - **Presenter:** Nei’s real HeyGen avatar, through the studio (subscription), as in r7ex — not an illustration. It stays in the **lower third**
   (1080×640 at y 1280) throughout the reel; the top 2/3 are for the content (as in D17 of the kit for 9:16 reels).
 - **One topic per video (v1.1.0):** the list format with 5 different topics in the same video was removed from the model; “N pieces” are the

@@ -8,7 +8,7 @@
  "isca": {
   "palavra": "PASTA",
   "entregavel": "os 5 links (Agent Skills, ponytail, Understand Anything, ECC e a notícia do Roadster) e o curso do ARCKHÉ AI, mandados pelo Nei na resposta ao comentário ou no comentário fixado",
-  "destino": "https://linnoff88-dev.github.io/arckhe-/"
+  "destino": "https://linnoff88-dev.github.io/arckhe-rtex/arckhe-/"
  },
  "fontes": [
   {
@@ -101,7 +101,7 @@
   "demonstraçêo": "#F2B45C",
   "burra": "#ff2a1f",
   "vazia": "#FACC15",
-  "ARCKHÉ AI": "#38bdf8",
+  "ARCKHÉ AI": "#697B93",
   "PASTA": "#FACC15"
  },
  "blocos": [
@@ -374,8 +374,8 @@
  "publicar": {
   "fila": "lives11",
   "titulo": "5 peças de IA deste mês (a mais útil é uma pasta) #shorts",
-  "descricao": "A melhor das 5 peças de IA que eu separei em outubro é uma pasta: uma pasta por tarefa (Agent Skills do Claude). Quando a IA errar, nêo é ela que é burra: é a pasta que está vazia. As 5 peças: 1) Skills do Claude; 2) ponytail (GitHub, ~179 mil estrelas em 28/10/2026); 3) Understand Anything (~88,7 mil); 4) o novo Tesla Roadster com propulsores, apresentado em 15/10/2026 num campo de testes da SpaceX — por enquanto só demonstraçêo; 5) ECC, time pronto de agentes (~291 mil), que venceu um hackathon da Anthropic com a Forum Ventures. Ressalva: o Understand Anything gasta muito token na 1ª leitura e explica em inglês; comece por uma pasta só. Comenta PASTA que eu te mando os 5 links. Curso Claude como gestor de agentes, aberto e gratuito: https://linnoff88-dev.github.io/arckhe-/ (ARCKHÉ AI). Qual das 5 você testa primeiro?",
-  "comentario_fixado": "Os 5 links 📁\n1) Agent Skills do Claude: https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills\n2) ponytail: https://github.com/DietrichGebert/ponytail\n3) Understand Anything: https://github.com/Egonex-AI/Understand-Anything\n4) Tesla Roadster (notícia): https://electrek.co/2026/10/15/tesla-unveils-cyberfied-new-roadster-kickflip/\n5) ECC: https://github.com/affaan-m/ECC\nCurso aberto e gratuito Claude como gestor de agentes: https://linnoff88-dev.github.io/arckhe-/",
+  "descricao": "A melhor das 5 peças de IA que eu separei em outubro é uma pasta: uma pasta por tarefa (Agent Skills do Claude). Quando a IA errar, nêo é ela que é burra: é a pasta que está vazia. As 5 peças: 1) Skills do Claude; 2) ponytail (GitHub, ~179 mil estrelas em 28/10/2026); 3) Understand Anything (~88,7 mil); 4) o novo Tesla Roadster com propulsores, apresentado em 15/10/2026 num campo de testes da SpaceX — por enquanto só demonstraçêo; 5) ECC, time pronto de agentes (~291 mil), que venceu um hackathon da Anthropic com a Forum Ventures. Ressalva: o Understand Anything gasta muito token na 1ª leitura e explica em inglês; comece por uma pasta só. Comenta PASTA que eu te mando os 5 links. Curso Claude como gestor de agentes, aberto e gratuito: https://linnoff88-dev.github.io/arckhe-rtex/arckhe-/ (ARCKHÉ AI). Qual das 5 você testa primeiro?",
+  "comentario_fixado": "Os 5 links 📁\n1) Agent Skills do Claude: https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills\n2) ponytail: https://github.com/DietrichGebert/ponytail\n3) Understand Anything: https://github.com/Egonex-AI/Understand-Anything\n4) Tesla Roadster (notícia): https://electrek.co/2026/10/15/tesla-unveils-cyberfied-new-roadster-kickflip/\n5) ECC: https://github.com/affaan-m/ECC\nCurso aberto e gratuito Claude como gestor de agentes: https://linnoff88-dev.github.io/arckhe-rtex/arckhe-/",
   "contexto": "Short vertical do ARCKHÉ AI (Nei Maldaner), canal lives11: 5 peças de IA de outubro de 2026; a mais útil é uma pasta por tarefa (Agent Skills). Números só os conferidos (estrelas do GitHub em 28/10/2026). Nêo citar nenhum criador nem perfil de onde as ideias vieram. CTA: comente PASTA para receber os 5 links."
  },
  "critico_decisao": "Nei, 28/10/2026: as 5 pautas viram as 5 peças (o Roadster fica, assumido como 'a quarta nem é de IA' / 'curiosidade'). Crítico em 3 rodadas: bloqueios zerados na 2ª; média oscila 7,1–7,3 com o Roadster como único ponto recorrente — decisêo da sessêo: segue (FALHAS 28/10)."

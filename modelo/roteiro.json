@@ -321,7 +321,7 @@
   "fila": "lives11",
   "titulo": "Para de criar um agente para cada tarefa #shorts",
   "descricao": "Um agente para o e-mail, outro para o Instagram, outro para as propostas: o fio que liga todos eles arrebenta. A própria Anthropic organiza de outro jeito, com Agent Skills: um agente só e uma pasta por tarefa. Dentro da pasta, três peças: o processo (a IA te entrevista, uma pergunta por vez), a caixa (o que deu certo fica guardado) e a prova (a checklist do que é pronto, e cada item pode falhar). Ressalva: a pasta nêo pensa por você e a primeira dá trabalho; comece por uma tarefa só. Curso aberto e gratuito no ARCKHÉ AI. Um agente só ou um para cada tarefa?",
-  "comentario_fixado": "Fontes: Agent Skills (Anthropic): https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills · ECC: https://github.com/affaan-m/ECC · Curso aberto e gratuito Claude como gestor de agentes: https://linnoff88-dev.github.io/arckhe-/",
+  "comentario_fixado": "Fontes: Agent Skills (Anthropic): https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills · ECC: https://github.com/affaan-m/ECC · Curso aberto e gratuito Claude como gestor de agentes: https://linnoff88-dev.github.io/arckhe-rtex/arckhe-/",
   "contexto": "Short vertical do ARCKHÉ AI (Nei Maldaner), canal lives11: um tema só, 'um agente só + uma pasta por tarefa' (Agent Skills). Gancho contrário: para de criar um agente para cada tarefa. Nêo citar nenhum criador nem perfil de onde as ideias vieram. Isca de opiniêo: a descriçêo termina com a pergunta 'Um agente só ou um para cada tarefa?'; ninguém recebe nada por comentar."
  }
 }

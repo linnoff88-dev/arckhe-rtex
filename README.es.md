@@ -1,6 +1,6 @@
 # rtex — el reel de «N piezas» de ARCKHÉ
 
-[![rtex](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![rtex](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtex/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ rtex es el motor que Nei usa para hacer reels (videos cortos verticales) de ARCK
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso + qué cambia con respecto a r7ex): **https://linnoff88-dev.github.io/arckhe-/guia/es/** · video de ejemplo (formato v1.0.0, antes del anzuelo de opinión): https://www.youtube.com/watch?v=vLOgLCVs7gg
+Guía completa (landing + paso a paso + qué cambia con respecto a r7ex): **https://linnoff88-dev.github.io/arckhe-rtex/guia/es/** · video de ejemplo (formato v1.0.0, antes del anzuelo de opinión): https://www.youtube.com/watch?v=vLOgLCVs7gg
 
 **rtex = lo que ARCKHÉ ya tiene (motor r7ex v1.1.0) + el estándar rtex de guion y pantalla.**
 Un reel vertical (9:16, 60–90 s), un tema por video, con el avatar real de Nei hablando en primera persona: el gancho en el cuadro 0
@@ -50,11 +50,11 @@ Atajo: `python3 rtex.py fazer <pasta>` = pasos 4, 8, 10, 11 y 12 en secuencia.
 
 ## Decisiones (28/10/2026; anzuelo de opinión, gancho y un tema por video en la v1.1.0)
 
-- **Paleta ARCKHÉ:** fondo `#0c0c10`, tarjeta `#16161e` con borde `#272730`, texto `#e9e9ee`/`#9a9aa6`. Títulos **Sora**, cuerpo **Inter**,
+- **Paleta ARCKHÉ:** fondo `#0a0a14`, tarjeta `#1a1a2e` con borde `#26263a`, texto `#e8e6e0`/`#9a97a8`. Títulos **Sora**, cuerpo **Inter**,
   etiquetas/fuente/índice **JetBrains Mono**, subtítulos Montserrat Black con contorno negro. **Amarillo `#FACC15` racionado:** como letra
   (palabra clave, elemento activo, destaque del título) y **una única superficie amarilla sólida en todo el video: la píldora de opciones del
   anzuelo** (un solo elemento, con las opciones separadas por divisores oscuros). El QA lo cuenta (`background:` amarillo en el escenario = 1). Verde `#2bff88` solo para ✓, rojo `#ff2a1f` solo para ✗/error, `#F2B45C` en la salvedad,
-  azul `#38bdf8` solo en la píldora ARCKHÉ AI.
+  azul `#697B93` solo en la píldora ARCKHÉ AI.
 - **Presentador:** el avatar real de Nei en HeyGen, desde el estudio (suscripción), como en r7ex — no una ilustración. Queda en el **tercio inferior**
   (1080×640 en y 1280) durante todo el reel; los 2/3 superiores son para el contenido (como la D17 del kit para reels 9:16).
 - **Un tema por video (v1.1.0):** el formato de lista con 5 temas diferentes en el mismo video salió del modelo; las «N piezas» son los

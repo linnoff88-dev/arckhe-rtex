@@ -5,37 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>rtex — el reel de «N piezas» de ARCKHÉ, con el avatar real de Nei</title>
 <meta name="description" content="rtex: motor de reels 9:16 de ARCKHÉ. Un tema por video: gancho fuerte en el cuadro 0, prueba con fuente, N pasos con índice, salvedad honesta, máxima y una pregunta de opinión al final, con el avatar real de Nei en HeyGen y subtítulos karaoke.">
-<meta name="theme-color" content="#0c0c10">
+<meta name="theme-color" content="#0a0a14">
 <meta property="og:title" content="rtex — el reel de «N piezas» de ARCKHÉ">
 <meta property="og:description" content="Del roteiro.json al reel vertical con el avatar real de Nei, revisado por un validador, un crítico y QA.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/capa/capa.png">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-rtex/arckhe-/capa/capa.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎬%3C/text%3E%3C/svg%3E">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-rtex/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-rtex/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-rtex/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  /* Paleta ARCKHÉ (ARCKHÉ-design DESIGN.md, seçêo 2): preto #0c0c10 + amarelo #FACC15 como acento único. */
+  /* Paleta ARCKHÉ (ARCKHÉ-design DESIGN.md, seçêo 2): preto #0a0a14 + amarelo #6C67BD como acento único. */
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --amb-ink:#1a1206; --amb-rgb:250,204,21;
-    --sky:#38bdf8; --pro:#cbd5e1; --navbg:rgba(12,12,16,.82);
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --amb-ink:#0a0a14; --amb-rgb:250,204,21;
+    --sky:#697B93; --pro:#cbd5e1; --navbg:rgba(12,12,16,.82);
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --amb-ink:#ffffff; --amb-rgb:161,98,7;
-    --sky:#0369a1; --pro:#b45309; --navbg:rgba(246,247,249,.86);
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --amb-ink:#ffffff; --amb-rgb:161,98,7;
+    --sky:#697B93; --pro:#b45309; --navbg:rgba(246,247,249,.86);
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.45}
   body.light pre{background:#101016;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#FACC15}
-  body.light .step .b{background:#FACC15;color:#1a1206}
-  body.light .btn{background:#FACC15;color:#1a1206}
+  body.light pre .k{color:#6C67BD}
+  body.light .step .b{background:#6C67BD;color:#0a0a14}
+  body.light .btn{background:#6C67BD;color:#0a0a14}
   body.light .btn.ghost{background:transparent;color:var(--txt)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -92,7 +92,7 @@
   .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
   .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
   pre{background:#101016;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
-  pre .c{color:#77778a} pre .k{color:#FACC15} pre .s{color:#9ece6a}
+  pre .c{color:#77778a} pre .k{color:#6C67BD} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
@@ -150,7 +150,7 @@
     <a class="sec" href="#exemplo-v11">Ejemplo</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/rtex" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-rtex" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -288,7 +288,7 @@
     <div class="card"><h3>Whisper (ARCKHÉvox)</h3><p><a href="https://github.com/linnoff88-dev/ARCKHÉvox" target="_blank" rel="noopener">linnoff88-dev/ARCKHÉvox</a> en <code>~/projetos/ARCKHÉvox</code> (u otra ruta en <code>CS_ARCKHÉVOX</code>). rtex intenta usar Whisper residente en el puerto 7871 y, si no está disponible, ejecuta <code>transcrever_v1.py</code> de ARCKHÉvox con large-v3 (unos 10 GB en la tarjeta gráfica NVIDIA). Python para el Whisper residente se indica mediante <code>CS_WHISPER_PY</code>; el valor predeterminado apunta a un entorno conda <code>chatterbox</code> de la máquina de Nei, así que configúralo para el tuyo.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/ARCKHÉvox</span> ~/projetos/ARCKHÉvox
 <span class="c"># dependências: consultar el README de ARCKHÉvox</span>
 <span class="k">export</span> CS_WHISPER_PY=<span class="s">/caminho/do/seu/python3</span></pre></div>
-    <div class="card"><h3>Node, ffmpeg y Python</h3><p>Node 18+, ffmpeg con ffprobe, Python 3 con Pillow, numpy y cairosvg, la fuente DejaVu (paquete <code>fonts-dejavu-core</code>, usada en la etiqueta del nombre) y la CLI <code>claude</code> con sesión iniciada para el crítico. Los logotipos de los productos (por ejemplo, el de Claude en el guion modelo) provienen de un paquete abierto que <code>ferramentas/logos.sh</code> descarga una vez en <code>~/.cache/r7ex/lobe-icons</code>; sin él, el paso <code>prints</code> se detiene.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/rtex</span>
+    <div class="card"><h3>Node, ffmpeg y Python</h3><p>Node 18+, ffmpeg con ffprobe, Python 3 con Pillow, numpy y cairosvg, la fuente DejaVu (paquete <code>fonts-dejavu-core</code>, usada en la etiqueta del nombre) y la CLI <code>claude</code> con sesión iniciada para el crítico. Los logotipos de los productos (por ejemplo, el de Claude en el guion modelo) provienen de un paquete abierto que <code>ferramentas/logos.sh</code> descarga una vez en <code>~/.cache/r7ex/lobe-icons</code>; sin él, el paso <code>prints</code> se detiene.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-rtex</span>
 <span class="k">cd</span> rtex
 <span class="k">npm i</span>
 <span class="k">npx playwright install</span> chromium
@@ -417,7 +417,7 @@
     <div>
       <h3 style="margin-bottom:.6em">Lo que midió el QA</h3>
       <table class="qa"><tr><td>Duración</td><td>76,1 s</td></tr><tr><td>Ritmo del habla</td><td>188 palabras/min</td></tr><tr><td>Volumen</td><td>−14,3 LUFS</td></tr><tr><td>Cambios de pantalla</td><td>38 por minuto</td></tr><tr><td>Tramo quieto más largo</td><td>3,5 s</td></tr><tr><td>Silencio antes de la máxima</td><td>0,52 s</td></tr><tr><td>Tarjeta final</td><td>9,0 s</td></tr><tr><td>Revisor independiente</td><td>aprobado, 8/10</td></tr></table>
-      <p class="mut" style="margin-top:1em">Sale en el canal ARCKHÉ (lives3) por la cola de publicación. Kit de auditoría del tema: <a href="https://linnoff88-dev.github.io/arckhe-/guia/es/" target="_blank" rel="noopener">audit-ablacaocc</a>.</p>
+      <p class="mut" style="margin-top:1em">Sale en el canal ARCKHÉ (lives3) por la cola de publicación. Kit de auditoría del tema: <a href="https://linnoff88-dev.github.io/arckhe-rtex/guia/es/" target="_blank" rel="noopener">audit-ablacaocc</a>.</p>
     </div>
   </div>
 </div></section>
@@ -481,7 +481,7 @@
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">Playwright</div><div class="pill">ffmpeg</div><div class="pill">HeyGen (estudio)</div><div class="pill">Whisper large-v3</div><div class="pill">claude -p</div>
     <p style="margin-top:18px">rtex · el reel de «N piezas» de ARCKHÉ ·
-      <a href="https://github.com/linnoff88-dev/rtex">linnoff88-dev/rtex</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-rtex">linnoff88-dev/rtex</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

@@ -586,7 +586,7 @@ CHOQUE = ("PADRêO CAPA CHOCANTE: tem de parar o dedo num relance, como pôster 
           "UMA cena só, mostrando o MOMENTO da perda, da quebra ou o \"depois\" chocante (o que dá errado se nada mudar), nunca a "
           "soluçêo pronta, nunca anúncio calmo de produto (nada de mêo apertando botêo, documentos com check verde, escritório "
           "arrumado). Luz dramática de cima ou contraluz, sombras profundas, contraste alto; luz vermelha #ff2a1f no perigo; fundo "
-          "escuro #0c0c10. Sem mascote, sem robô fofo (robô = humanoide industrial estilo Tesla Optimus de visor preto), sem "
+          "escuro #0a0a14. Sem mascote, sem robô fofo (robô = humanoide industrial estilo Tesla Optimus de visor preto), sem "
           "hologramas, sem logotipos, sem marca d'água, sem pessoa reconhecível (rosto de lado, na sombra ou fora do quadro). "
           "Telas e papéis sem texto legível. "
           # D25 (Nei 17/11/2026): metáfora que pede para pensar nêo para o gestor; a cena tem de ser entendida num relance.
