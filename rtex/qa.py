@@ -4,7 +4,7 @@ import json, re, subprocess
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
-# padrêo do grep "fonte = 0" (codificado para o próprio arquivo nêo casar no grep)
+# padrão do grep "fonte = 0" (codificado para o próprio arquivo não casar no grep)
 PADRAO_FONTE = __import__("base64").b64decode("anAgP2xhYnN8dGhlanBsYWJzfGxvYm8gZnJhbmNvfGluc3RhZ3JhbVwuY29tLyhyZWVsfHApL3xydGV4LWFuYWxpc2U=").decode()
 
 
@@ -56,7 +56,7 @@ def medir(p, r):
         it[k] = {"valor": valor, "alvo": alvo, "ok": bool(ok)}
 
     d = _dur(v)
-    item("duraçêo", f"{d:.1f} s", "60–90 s", 60 <= d <= 90)
+    item("duração", f"{d:.1f} s", "60–90 s", 60 <= d <= 90)
     item("ritmo da fala", f"{rt['wpm']:.0f} palavras/min", "160–190", 160 <= rt["wpm"] <= 190)
     j = _ff("-i", v, "-af", "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-")
     j = json.loads(j[j.rindex("{"): j.rindex("}") + 1])
@@ -77,14 +77,14 @@ def medir(p, r):
     gaps = [b - a for a, b in zip(ev, ev[1:] + [fala_fim])]
     lum, nq = trocas_luminancia(v)
     item("trocas visuais", f"{len(ev) / d * 60:.0f}/min por evento · {lum / nq * 60:.0f}/min por luminância · maior trecho parado {max(gaps):.1f} s",
-         "≥ 17/min · nada > 4 s parado (exceto o cartêo)", len(ev) / d * 60 >= 17 and max(gaps) <= 4.0)
+         "≥ 17/min · nada > 4 s parado (exceto o cartão)", len(ev) / d * 60 >= 17 and max(gaps) <= 4.0)
     cart = d - fala_fim
-    item("cartêo do comentário", f"{cart:.1f} s depois da última palavra", "8–10 s", 8 <= cart <= 10.5)
+    item("cartão do comentário", f"{cart:.1f} s depois da última palavra", "8–10 s", 8 <= cart <= 10.5)
     ult_leg = max(x["fim"] for x in C["legenda"])
     item("último quadro sem legenda", f"legenda some em {ult_leg:.1f} s (fim {d:.1f})", "sem legenda no fim", ult_leg < d - 2)
     css = (R / "motor/palco.html").read_text()
     amarelo = len(re.findall(r"background:(?:var\(--am\)|#FACC15)", css))
-    item("amarelo sólido só na isca", f"{amarelo} superfície(s)", "1 (a pílula única das opções da isca de opiniêo)", amarelo == 1)
+    item("amarelo sólido só na isca", f"{amarelo} superfície(s)", "1 (a pílula única das opções da isca de opinião)", amarelo == 1)
     px = {k: int(re.search(sel + r"\{[^}]*?font:[^;}]*?(\d+)px", css).group(1)) for k, sel in
           (("ressalva", r"\.res \.it"), ("linha-fonte", r"#fonte"), ("legenda", r"#leg"))}
     item("legibilidade", f"ressalva {px['ressalva']} px · fonte {px['linha-fonte']} px · legenda {px['legenda']} px", "≥ 40 · ≥ 32 · ≥ 64",

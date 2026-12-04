@@ -10,15 +10,15 @@ E no **modo simples** (`CLAUDE_CODE_SIMPLE=1`), que tira os prompts, o modelo fi
 
 **1. Apague.** A cada 6 meses, tire o `CLAUDE.md`, as skills e os hooks, e veja o que ele faz sozinho.
 
-**2. Observe.** Use no trabalho de verdade e anote onde ele tropeça. Esqueceu de rodar o teste? Anota, mas nêo conserta ainda.
+**2. Observe.** Use no trabalho de verdade e anote onde ele tropeça. Esqueceu de rodar o teste? Anota, mas não conserta ainda.
 
 **3. Devolva.** Uma regra por vez, e só depois de ver o mesmo erro de novo.
 ---
-**Atençêo:** segurança e permissões nunca saem. Teste numa cópia, nunca no original. Comece por uma skill só, aquela que você nem lembra para que serve.
+**Atenção:** segurança e permissões nunca saem. Teste numa cópia, nunca no original. Comece por uma skill só, aquela que você nem lembra para que serve.
 
-> Regra velha nêo te protege. Ela te prende.
+> Regra velha não te protege. Ela te prende.
 ---
-**Kit aberto e gratuito** — auditoria de ablaçêo (só leitura, nêo apaga nada, só propõe):
+**Kit aberto e gratuito** — auditoria de ablação (só leitura, não apaga nada, só propõe):
 https://linnoff88-dev.github.io/arckhe-rtex/guia/
 
 **O motor que fez este vídeo (rtex):**

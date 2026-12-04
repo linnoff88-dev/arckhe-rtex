@@ -2,14 +2,14 @@
  "id": "modelo-um-agente-uma-pasta",
  "versao": "arckhe-rtex/1",
  "tema": "Para de criar agente: um agente só e uma pasta por tarefa",
- "pedido": "Modelo do rtex v1.1.0 (28/10/2026): um tema por vídeo (pauta 1, 'um agente só + uma pasta por tarefa'), gancho contrário, isca de opiniêo. As N peças sêo os passos do método desse tema. Troque tudo pelo seu tema; as fontes têm de ser conferidas de novo (máx. 7 dias).",
+ "pedido": "Modelo do rtex v1.1.0 (28/10/2026): um tema por vídeo (pauta 1, 'um agente só + uma pasta por tarefa'), gancho contrário, isca de opinião. As N peças são os passos do método desse tema. Troque tudo pelo seu tema; as fontes têm de ser conferidas de novo (máx. 7 dias).",
  "canal": "lives11",
  "marca": "ARCKHÉ · UM AGENTE SÓ",
  "gancho": {
   "tipo": "contrario",
   "nota": "a manchete manda parar (mais agressiva); a fala suaviza e explica o porquê",
-  "loop": "a autoridade promete 'no fim eu te conto por que a IA erra'; a máxima fecha ('ela nêo é burra, só nêo sabe o teu trabalho')",
-  "capa": "três agentes de IA ligados por um único cabo esticado que arrebenta numa faísca vermelha, com papéis de e-mail, Instagram e propostas caindo no escuro (cena do quadro 0 que o Codex desenha com a manchete: o momento da quebra, nunca a soluçêo)",
+  "loop": "a autoridade promete 'no fim eu te conto por que a IA erra'; a máxima fecha ('ela não é burra, só não sabe o teu trabalho')",
+  "capa": "três agentes de IA ligados por um único cabo esticado que arrebenta numa faísca vermelha, com papéis de e-mail, Instagram e propostas caindo no escuro (cena do quadro 0 que o Codex desenha com a manchete: o momento da quebra, nunca a solução)",
   "referencias": [
    {
     "canal": "<canal 1 (views)>",
@@ -30,7 +30,7 @@
     "gatilho": "nenhum"
    }
   ],
-  "referencias_nota": "1.4.0 (Retençêo): 3–5 vídeos de quem fala do tema no YouTube (yt-dlp --flat-playlist \"ytsearch15:<termo>\" + legenda automática). Régua do crítico; número de terceiro nêo entra no roteiro."
+  "referencias_nota": "1.4.0 (Retenção): 3–5 vídeos de quem fala do tema no YouTube (yt-dlp --flat-playlist \"ytsearch15:<termo>\" + legenda automática). Régua do crítico; número de terceiro não entra no roteiro."
  },
  "isca": {
   "tipo": "opiniao",
@@ -46,7 +46,7 @@
   {
    "id": "skills",
    "url": "https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills",
-   "titulo": "Agent Skills (documentaçêo da Anthropic)",
+   "titulo": "Agent Skills (documentação da Anthropic)",
    "valor": "uma pasta por tarefa: SKILL.md + modelos + checklist",
    "verificado_em": "2026-10-28"
   },
@@ -84,7 +84,7 @@
   "prova": "#FACC15",
   "falhar": "#ff2a1f",
   "hackathon": "#FACC15",
-  "atençêo": "#F2B45C",
+  "atenção": "#F2B45C",
   "pensa": "#F2B45C",
   "trabalho": "#FACC15",
   "burra": "#ff2a1f",
@@ -135,14 +135,14 @@
   },
   {
    "tipo": "problema",
-   "fala": "E se a IA erra toda hora e você vive corrigindo no chat, nêo é culpa sua: ninguém te deu a pasta.",
+   "fala": "E se a IA erra toda hora e você vive corrigindo no chat, não é culpa sua: ninguém te deu a pasta.",
    "objeto": {
     "comp": "chat_riscado",
     "params": {
      "msgs": [
       [
        "corrigindo",
-       "nêo, assim nêo…"
+       "não, assim não…"
       ],
       [
        "chat",
@@ -158,7 +158,7 @@
   },
   {
    "tipo": "virada",
-   "fala": "Entêo anota, porque a pasta tem três peças, e a primeira é a que todo mundo pula.",
+   "fala": "Então anota, porque a pasta tem três peças, e a primeira é a que todo mundo pula.",
    "objeto": {
     "comp": "indice",
     "params": {
@@ -254,7 +254,7 @@
   },
   {
    "tipo": "prova",
-   "fala": "E nêo é teoria: o é cê cê, um setup montado com essas pastas, venceu um hackathon da Anthropic com a Forum Ventures.",
+   "fala": "E não é teoria: o é cê cê, um setup montado com essas pastas, venceu um hackathon da Anthropic com a Forum Ventures.",
    "objeto": {
     "comp": "selo_prova",
     "params": {
@@ -269,14 +269,14 @@
   },
   {
    "tipo": "ressalva",
-   "fala": "Mas atençêo: a pasta nêo pensa por você, e montar a primeira dá trabalho. Comece por uma tarefa só, a que mais te irrita.",
+   "fala": "Mas atenção: a pasta não pensa por você, e montar a primeira dá trabalho. Comece por uma tarefa só, a que mais te irrita.",
    "objeto": {
     "comp": "ressalva",
     "params": {
      "itens": [
       [
        "pensa",
-       "a pasta nêo pensa por você"
+       "a pasta não pensa por você"
       ],
       [
        "trabalho",
@@ -292,7 +292,7 @@
   },
   {
    "tipo": "maxima",
-   "fala": "Ela nêo é burra. Ela só nêo sabe o teu trabalho.",
+   "fala": "Ela não é burra. Ela só não sabe o teu trabalho.",
    "objeto": {
     "comp": "maxima",
     "params": {
@@ -320,8 +320,8 @@
  "publicar": {
   "fila": "lives11",
   "titulo": "Para de criar um agente para cada tarefa #shorts",
-  "descricao": "Um agente para o e-mail, outro para o Instagram, outro para as propostas: o fio que liga todos eles arrebenta. A própria Anthropic organiza de outro jeito, com Agent Skills: um agente só e uma pasta por tarefa. Dentro da pasta, três peças: o processo (a IA te entrevista, uma pergunta por vez), a caixa (o que deu certo fica guardado) e a prova (a checklist do que é pronto, e cada item pode falhar). Ressalva: a pasta nêo pensa por você e a primeira dá trabalho; comece por uma tarefa só. Curso aberto e gratuito no ARCKHÉ AI. Um agente só ou um para cada tarefa?",
+  "descricao": "Um agente para o e-mail, outro para o Instagram, outro para as propostas: o fio que liga todos eles arrebenta. A própria Anthropic organiza de outro jeito, com Agent Skills: um agente só e uma pasta por tarefa. Dentro da pasta, três peças: o processo (a IA te entrevista, uma pergunta por vez), a caixa (o que deu certo fica guardado) e a prova (a checklist do que é pronto, e cada item pode falhar). Ressalva: a pasta não pensa por você e a primeira dá trabalho; comece por uma tarefa só. Curso aberto e gratuito no ARCKHÉ AI. Um agente só ou um para cada tarefa?",
   "comentario_fixado": "Fontes: Agent Skills (Anthropic): https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills · ECC: https://github.com/affaan-m/ECC · Curso aberto e gratuito Claude como gestor de agentes: https://linnoff88-dev.github.io/arckhe-rtex/arckhe-/",
-  "contexto": "Short vertical do ARCKHÉ AI (Nei Maldaner), canal lives11: um tema só, 'um agente só + uma pasta por tarefa' (Agent Skills). Gancho contrário: para de criar um agente para cada tarefa. Nêo citar nenhum criador nem perfil de onde as ideias vieram. Isca de opiniêo: a descriçêo termina com a pergunta 'Um agente só ou um para cada tarefa?'; ninguém recebe nada por comentar."
+  "contexto": "Short vertical do ARCKHÉ AI (Nei Maldaner), canal lives11: um tema só, 'um agente só + uma pasta por tarefa' (Agent Skills). Gancho contrário: para de criar um agente para cada tarefa. Não citar nenhum criador nem perfil de onde as ideias vieram. Isca de opinião: a descrição termina com a pergunta 'Um agente só ou um para cada tarefa?'; ninguém recebe nada por comentar."
  }
 }

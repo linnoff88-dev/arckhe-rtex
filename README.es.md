@@ -15,7 +15,7 @@ Guía completa (landing + paso a paso + qué cambia con respecto a r7ex): **http
 **rtex = lo que ARCKHÉ ya tiene (motor r7ex v1.1.0) + el estándar rtex de guion y pantalla.**
 Un reel vertical (9:16, 60–90 s), un tema por video, con el avatar real de Nei hablando en primera persona: el gancho en el cuadro 0
 (titular corto y agresivo + un objeto que se rompe), una prueba con fuente o autoridad antes de los 20 s, el problema de quien mira
-(con «nêo é culpa sua» («no es culpa tuya»)), «N piezas» (los pasos del método) con índice, una prueba con fuente, la salvedad honesta, la máxima en
+(con «não é culpa sua» («no es culpa tuya»)), «N piezas» (los pasos del método) con índice, una prueba con fuente, la salvedad honesta, la máxima en
 antítesis después de un silencio y el cierre con una **pregunta de opinión** y la tarjeta sostenida. Objetivo: llevar gente a ARCKHÉ AI.
 
 Versión **1.3.0** (12/11/2026: ganchos `promessa` y `acusacao`, el dolor o deseo de quien ve, dirigido a «tú», y crítico con la prueba de los 15 s; regla `ARCKHÉ-design/regras/chamada.md`). Versión 1.2.0 el 05/11/2026 (`/rtex` en ARCKHÉccbot + producción sin sesión). Versión 1.1.0 el 28/10/2026. Repo: `linnoff88-dev/rtex`.
@@ -67,7 +67,7 @@ Atajo: `python3 rtex.py fazer <pasta>` = pasos 4, 8, 10, 11 y 12 en secuencia.
      está listo en el cuadro 0, que sirve de portada. Un objeto-metáfora con daño (`objeto.params.metafora`, hoy `"fio"`: agentes conectados
      por un hilo que se estira, se rompe y cae) cambia cada ~1 s en los 3 primeros segundos;
   2. `autoridade` — prueba (número con fuente o autoridad) en pantalla **antes de los 20 s** (contador que **se detiene** en el valor de la fuente o sello);
-  3. `problema` — el dolor de quien mira, **justo después** de la prueba, con absolución en el texto («nêo é culpa sua» («no es culpa tuya»)), con un objeto (ej.: chat tachado);
+  3. `problema` — el dolor de quien mira, **justo después** de la prueba, con absolución en el texto («não é culpa sua» («no es culpa tuya»)), con un objeto (ej.: chat tachado);
   4. `virada` — se anuncian «N piezas»; el índice 01–N aparece antes del primer elemento y se convierte en píldoras en la parte superior hasta la máxima;
   5. `metodo` — los pasos numerados (30–60% del tiempo), un objeto por paso, etiqueta «0N / NOMBRE»;
   6. `prova` — un hecho con fuente que confirma;

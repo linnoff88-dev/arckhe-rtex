@@ -1,4 +1,4 @@
-"""Portêo do crítico com rodadas (D29), sem chamar modelo. Rode em producao/: python3 -m unittest teste_rodadas"""
+"""Portão do crítico com rodadas (D29), sem chamar modelo. Rode em producao/: python3 -m unittest teste_rodadas"""
 import json
 import tempfile
 import unittest

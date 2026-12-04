@@ -3,8 +3,8 @@
   {
    "n": 1,
    "nota": 8,
-   "porque": "A manchete 'PARE DE USAR SKILLS.' segue a regra: 4 palavras, caixa alta, SKILLS em amarelo, tipo contrário. Ela manda parar algo que quem usa Claude Code faz todo dia, e a metáfora do fio com dano ('arrebentar') reforça o perigo. A tensêo 'skills' fica plantada para o fim.",
-   "melhorar": "A fala nêo suaviza a tela, como a própria nota do gancho pede ('a pilha de instruçêo velha pode estar segurando o modelo'). 'Vai arrebentar' é têo agressivo quanto a manchete e nêo explica nada. Sugestêo: 'Cada skill nova é mais um peso no fio. Regra velha pode estar segurando o seu Claude.' Para o público geral que usa IA no trabalho, 'skills' pode nêo dizer nada a quem rola sem som. Vale testar o sub 'CADA REGRA NOVA É MAIS PESO.' com mais destaque, ou trocar por 'SUAS REGRAS DE IA'."
+   "porque": "A manchete 'PARE DE USAR SKILLS.' segue a regra: 4 palavras, caixa alta, SKILLS em amarelo, tipo contrário. Ela manda parar algo que quem usa Claude Code faz todo dia, e a metáfora do fio com dano ('arrebentar') reforça o perigo. A tensão 'skills' fica plantada para o fim.",
+   "melhorar": "A fala não suaviza a tela, como a própria nota do gancho pede ('a pilha de instrução velha pode estar segurando o modelo'). 'Vai arrebentar' é tão agressivo quanto a manchete e não explica nada. Sugestão: 'Cada skill nova é mais um peso no fio. Regra velha pode estar segurando o seu Claude.' Para o público geral que usa IA no trabalho, 'skills' pode não dizer nada a quem rola sem som. Vale testar o sub 'CADA REGRA NOVA É MAIS PESO.' com mais destaque, ou trocar por 'SUAS REGRAS DE IA'."
   },
   {
    "n": 2,
@@ -15,48 +15,48 @@
   {
    "n": 3,
    "nota": 8,
-   "porque": "A dor é reconhecível: escrever a mesma regra pela terceira vez e o modelo errar igual. A absolviçêo vem logo em seguida e é explícita ('nêo é culpa sua: ninguém te contou que regra envelhece'). O chat riscado com 'SEMPRE!!' mostra bem a frustraçêo.",
+   "porque": "A dor é reconhecível: escrever a mesma regra pela terceira vez e o modelo errar igual. A absolvição vem logo em seguida e é explícita ('não é culpa sua: ninguém te contou que regra envelhece'). O chat riscado com 'SEMPRE!!' mostra bem a frustração.",
    "melhorar": ""
   },
   {
    "n": 4,
    "nota": 8,
-   "porque": "'Três peças' sêo os passos de um único método (apagar, observar, devolver), e o índice APAGUE/OBSERVE/DEVOLVA bate com os 3 passos. A frase 'a primeira dá medo de fazer' cria curiosidade antes do item 1.",
+   "porque": "'Três peças' são os passos de um único método (apagar, observar, devolver), e o índice APAGUE/OBSERVE/DEVOLVA bate com os 3 passos. A frase 'a primeira dá medo de fazer' cria curiosidade antes do item 1.",
    "melhorar": ""
   },
   {
    "n": 5,
    "nota": 7,
-   "porque": "Os 3 passos estêo numerados, cada um com seu objeto, e sêo acionáveis. O passo 1 tem fonte ('seis_meses'), e o 'anota, mas nêo conserta ainda' do passo 2 é um detalhe que gera confiança.",
+   "porque": "Os 3 passos estão numerados, cada um com seu objeto, e são acionáveis. O passo 1 tem fonte ('seis_meses'), e o 'anota, mas não conserta ainda' do passo 2 é um detalhe que gera confiança.",
    "melhorar": "O método ocupa cerca de 60 de ~198 palavras, uns 30%, no limite de baixo. Dá para tirar palavras da ressalva ou da prova e dar ao passo 3 um exemplo concreto ('a regra do teste só volta se ele esquecer de novo'), fechando o laço com o passo 2."
   },
   {
    "n": 6,
    "nota": 7,
    "porque": "O fato tem fonte, é honesto ('um pouco mais inteligente', sem inflar) e a tela acompanha ('UM POUCO MAIS ESPERTO').",
-   "melhorar": "'Um pouco mais' é fraco como prova e convence pouco o desconhecido. O fato de apoio pode vir mais concreto, ou mais curto, para nêo perder ritmo antes da ressalva. A variável CLAUDE_CODE_SIMPLE=1 nêo diz nada ao público geral."
+   "melhorar": "'Um pouco mais' é fraco como prova e convence pouco o desconhecido. O fato de apoio pode vir mais concreto, ou mais curto, para não perder ritmo antes da ressalva. A variável CLAUDE_CODE_SIMPLE=1 não diz nada ao público geral."
   },
   {
    "n": 7,
    "nota": 7,
-   "porque": "A ressalva é honesta e vira instruçêo: segurança e permissêo ficam, e se começa por uma skill só, 'aquela que você nem lembra para que serve', que é ótimo e cria identificaçêo.",
-   "melhorar": "A tela mostra 'teste numa cópia, nunca no original' (ancorada em 'permissêo'), mas a voz nunca fala em cópia, e 'cópia' está até na tabela de cores. Ou ponha 'numa cópia' na fala, ou tire da tela, para a tela nêo dizer o que a voz nêo diz."
+   "porque": "A ressalva é honesta e vira instrução: segurança e permissão ficam, e se começa por uma skill só, 'aquela que você nem lembra para que serve', que é ótimo e cria identificação.",
+   "melhorar": "A tela mostra 'teste numa cópia, nunca no original' (ancorada em 'permissão'), mas a voz nunca fala em cópia, e 'cópia' está até na tabela de cores. Ou ponha 'numa cópia' na fala, ou tire da tela, para a tela não dizer o que a voz não diz."
   },
   {
    "n": 8,
    "nota": 9,
-   "porque": "A antítese é curta e memorável ('Regra velha nêo te protege. Ela te prende.'), fecha a tese e é boa para print.",
-   "melhorar": "Confira o índice de 'ritmo.pausa_antes.parte: 10'. Se a contagem começa em 0, a parte 10 é o CTA, que nêo contém 'Regra', e o silêncio cairia no lugar errado. A máxima é a parte 9 em base 0."
+   "porque": "A antítese é curta e memorável ('Regra velha não te protege. Ela te prende.'), fecha a tese e é boa para print.",
+   "melhorar": "Confira o índice de 'ritmo.pausa_antes.parte: 10'. Se a contagem começa em 0, a parte 10 é o CTA, que não contém 'Regra', e o silêncio cairia no lugar errado. A máxima é a parte 9 em base 0."
   },
   {
    "n": 9,
    "nota": 7,
-   "porque": "É uma isca de opiniêo limpa: o Nei diz o lado antes ('já escolhi o meu lado: apagar'), 'teria coragem?' põe emoçêo, a resposta é uma palavra (APAGAR/MANTER), a tensêo 'skills' volta do quadro 0, e nada é prometido nem entregue.",
-   "melhorar": "A pergunta divide pouco quem nêo usa skills, entêo o público geral fica de fora. Uma versêo mais emocional e com lado ligaria melhor: 'Você confia mais nas suas regras ou na IA?', ou 'Teria coragem de apagar tudo?'. 'Comenta apagar ou manter' repete a pergunta. Pode sair, para fechar na pergunta com a pílula na tela."
+   "porque": "É uma isca de opinião limpa: o Nei diz o lado antes ('já escolhi o meu lado: apagar'), 'teria coragem?' põe emoção, a resposta é uma palavra (APAGAR/MANTER), a tensão 'skills' volta do quadro 0, e nada é prometido nem entregue.",
+   "melhorar": "A pergunta divide pouco quem não usa skills, então o público geral fica de fora. Uma versão mais emocional e com lado ligaria melhor: 'Você confia mais nas suas regras ou na IA?', ou 'Teria coragem de apagar tudo?'. 'Comenta apagar ou manter' repete a pergunta. Pode sair, para fechar na pergunta com a pílula na tela."
   }
  ],
  "bloqueios": [],
- "resumo": "O roteiro está sólido e na ordem, com um tema só, gancho contrário forte, números com fonte, índice batendo com o método e isca sem promessa. Os ajustes sêo de estilo: a fala do gancho suavizar e explicar, alinhar 'cópia' entre tela e voz, conferir o índice da pausa da máxima e abrir a pergunta final para além de quem usa skills.",
+ "resumo": "O roteiro está sólido e na ordem, com um tema só, gancho contrário forte, números com fonte, índice batendo com o método e isca sem promessa. Os ajustes são de estilo: a fala do gancho suavizar e explicar, alinhar 'cópia' entre tela e voz, conferir o índice da pausa da máxima e abrir a pergunta final para além de quem usa skills.",
  "notas": [
   8,
   9,

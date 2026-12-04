@@ -1,25 +1,25 @@
 {
   "id": "2026-11-18-era-dos-conceitos",
   "versao": "arckhe-rtex/1",
-  "tema": "A era do conhecimento acabou, agora é a era dos conceitos: a China cortou ou suspendeu 12.200 programas de graduaçêo, o MIT quer mais projetos, e no Brasil a discussêo ainda é onde fica a aula (duas peças: conceito e projeto)",
-  "pedido": "Nei, 18/11/2026 no terminal (sessêo nova-educacao): \"mais um video vamos fazer china fechou xxx cursos universitarios agora MIT tambem quer mudar, e no Brasil? crie um video rtex impactante, mudamos da era do conhecimento para uma era de conceitos pq isso é importante e para area de projetos, q é o q queremos construir ou onde chegar. mas ate as universidades se ajustar as pessoas avancadas ja o fazem e é o q fizemos a muito tempo no ARCKHÉ AI. publique no lives11\"",
+  "tema": "A era do conhecimento acabou, agora é a era dos conceitos: a China cortou ou suspendeu 12.200 programas de graduação, o MIT quer mais projetos, e no Brasil a discussão ainda é onde fica a aula (duas peças: conceito e projeto)",
+  "pedido": "Nei, 18/11/2026 no terminal (sessão nova-educacao): \"mais um video vamos fazer china fechou xxx cursos universitarios agora MIT tambem quer mudar, e no Brasil? crie um video rtex impactante, mudamos da era do conhecimento para uma era de conceitos pq isso é importante e para area de projetos, q é o q queremos construir ou onde chegar. mas ate as universidades se ajustar as pessoas avancadas ja o fazem e é o q fizemos a muito tempo no ARCKHÉ AI. publique no lives11\"",
   "canal": "lives11",
   "marca": "ARCKHÉ · ERA DOS CONCEITOS",
-  "pessoa": "quem estuda, ensina ou paga uma faculdade (pai, mêe, estudante, profissional de 25 a 50 anos), usa o ChatGPT de vez em quando e nêo sabe o que é um agente",
-  "posicao": "A era do conhecimento acabou: decorar informaçêo a IA já faz. Agora é a era dos conceitos, porque é entendendo conceitos que a gente faz projetos, decide o que quer construir e aonde quer chegar. A universidade vai demorar para se ajustar; quem está na frente já faz isso, e é o que a gente faz há muito tempo no ARCKHÉ AI.",
+  "pessoa": "quem estuda, ensina ou paga uma faculdade (pai, mêe, estudante, profissional de 25 a 50 anos), usa o ChatGPT de vez em quando e não sabe o que é um agente",
+  "posicao": "A era do conhecimento acabou: decorar informação a IA já faz. Agora é a era dos conceitos, porque é entendendo conceitos que a gente faz projetos, decide o que quer construir e aonde quer chegar. A universidade vai demorar para se ajustar; quem está na frente já faz isso, e é o que a gente faz há muito tempo no ARCKHÉ AI.",
   "chamada": {
     "dor_ou_desejo": "dor",
     "quem": "você, que estuda, ensina ou paga uma faculdade",
-    "nucleo": "Decorar o que a IA já te entrega nêo vale mais nada: agora vale entender o conceito para fazer o seu projeto. A China e o MIT já se mexeram; vou te mostrar as duas peças.",
+    "nucleo": "Decorar o que a IA já te entrega não vale mais nada: agora vale entender o conceito para fazer o seu projeto. A China e o MIT já se mexeram; vou te mostrar as duas peças.",
     "por_que_importa": "você passa anos decorando matéria que a IA responde na hora, e o diploma continua medindo isso",
     "metodo": "era dos conceitos (conceito e projeto)",
     "formato": "contrario"
   },
   "gancho": {
     "tipo": "contrario",
-    "nota": "a 1ª frase manda parar o que todo mundo faz (decorar) e já traz a posiçêo do Nei; a escada vem logo depois: MIT (autoridade) → China com o número exato (açêo). A manchete é mais dura que a fala.",
+    "nota": "a 1ª frase manda parar o que todo mundo faz (decorar) e já traz a posição do Nei; a escada vem logo depois: MIT (autoridade) → China com o número exato (ação). A manchete é mais dura que a fala.",
     "loop": "a autoridade promete 'no fim te conto o que a IA nunca faz'; a máxima entrega ('Decorar, a IA faz. Saber aonde chegar, só você.')",
-    "capa": "em primeiro plano, uma prova de faculdade cheia de respostas decoradas rasgada ao meio no chêo; atrás, a porta da sala de aula fechada com corrente e cadeado e a placa 'CURSO ENCERRADO' pregada torta, apostilas espalhadas pelo corredor vazio (o instante em que o curso acabou)",
+    "capa": "em primeiro plano, uma prova de faculdade cheia de respostas decoradas rasgada ao meio no chão; atrás, a porta da sala de aula fechada com corrente e cadeado e a placa 'CURSO ENCERRADO' pregada torta, apostilas espalhadas pelo corredor vazio (o instante em que o curso acabou)",
     "referencias": [
       {
         "canal": "CNBC (1,8 mi views)",
@@ -31,7 +31,7 @@
         "canal": "Zac Rios (1,2 mi views)",
         "titulo": "This Is Why My College Degree is USELESS! People Regret Paying For School",
         "abertura": "Can someone explain to me how I have four degrees and still can't get a job? ... You are studying the most pointless university degree ever.",
-        "gatilho": "acusaçêo/perda em sequência de falas reais"
+        "gatilho": "acusação/perda em sequência de falas reais"
       },
       {
         "canal": "The Economist (836 mil views)",
@@ -41,12 +41,12 @@
       },
       {
         "canal": "Atila Iamarino (435 mil views)",
-        "titulo": "Inteligência Artificial vai destruir o futuro da educaçêo",
-        "abertura": "Quando se fala sobre futuro da educaçêo... computadores vêo revolucionar a educaçêo, a internet vai dar acesso a todo o conhecimento... e agora vem a onda da IA",
+        "titulo": "Inteligência Artificial vai destruir o futuro da educação",
+        "abertura": "Quando se fala sobre futuro da educação... computadores vão revolucionar a educação, a internet vai dar acesso a todo o conhecimento... e agora vem a onda da IA",
         "gatilho": "promessa repetida que nunca veio (fraco nos 3 s)"
       }
     ],
-    "referencias_nota": "buscadas em 18/11/2026 (yt-dlp ytsearch15 em PT e EN + legenda automática 0–35 s); régua do crítico, nêo entram no roteiro"
+    "referencias_nota": "buscadas em 18/11/2026 (yt-dlp ytsearch15 em PT e EN + legenda automática 0–35 s); régua do crítico, não entram no roteiro"
   },
   "isca": {
     "tipo": "opiniao",
@@ -55,15 +55,15 @@
       "SIM",
       "NêO"
     ],
-    "lado": "nêo: decorar a IA já faz; vale entender o conceito e fazer o projeto (o Nei diz antes de perguntar)",
+    "lado": "não: decorar a IA já faz; vale entender o conceito e fazer o projeto (o Nei diz antes de perguntar)",
     "tensao": "decorar"
   },
   "fontes": [
     {
       "id": "china",
       "url": "https://english.news.cn/20260922/1af7ee5bd2724235a361c27d9d8c934c/c.html",
-      "titulo": "Xinhua, 22/09/2026, citando o Ministério da Educaçêo da China: no 14º Plano Quinquenal (2021–2025) as universidades chinesas criaram 10.200 programas de graduaçêo e cancelaram ou suspenderam 12.200; mais de 30% dos programas ajustados; ajuste por avanço tecnológico, indústrias novas e demanda de talentos, e a IA também remodela a demanda. Programa = oferta numa instituiçêo, nêo profissêo; nêo é tudo por causa da IA.",
-      "valor": "12200 programas de graduaçêo cancelados ou suspensos e 10.200 criados (2021–2025)",
+      "titulo": "Xinhua, 22/09/2026, citando o Ministério da Educação da China: no 14º Plano Quinquenal (2021–2025) as universidades chinesas criaram 10.200 programas de graduação e cancelaram ou suspenderam 12.200; mais de 30% dos programas ajustados; ajuste por avanço tecnológico, indústrias novas e demanda de talentos, e a IA também remodela a demanda. Programa = oferta numa instituição, não profissão; não é tudo por causa da IA.",
+      "valor": "12200 programas de graduação cancelados ou suspensos e 10.200 criados (2021–2025)",
       "verificado_em": "2026-11-18",
       "linha": "MINISTÉRIO DA EDUCAÇêO DA CHINA · 2021–2025 · XINHUA, 22/09/2026"
     },
@@ -77,7 +77,7 @@
     {
       "id": "mit_rel",
       "url": "https://aiandeducation.mit.edu/report/",
-      "titulo": "Relatório do comitê de IA no ensino do MIT, 13/08/2026, recomendaçêo 3.1.3 'Emphasize experiential and project-based learning': os professores devem aumentar o aprendizado por experiência e por projetos; com ferramentas de IA, os projetos podem ser 'much more ambitious' (software quase de produçêo num único semestre)",
+      "titulo": "Relatório do comitê de IA no ensino do MIT, 13/08/2026, recomendação 3.1.3 'Emphasize experiential and project-based learning': os professores devem aumentar o aprendizado por experiência e por projetos; com ferramentas de IA, os projetos podem ser 'much more ambitious' (software quase de produção num único semestre)",
       "valor": "ampliar o aprendizado por projetos; com IA, projetos muito mais ambiciosos",
       "verificado_em": "2026-11-18",
       "linha": "MIT · RELATÓRIO IA E EDUCAÇêO · 13/08/2026"
@@ -85,22 +85,22 @@
     {
       "id": "brasil",
       "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2025/outubro/cc-pares-faz-balanco-da-nova-politica-de-ead",
-      "titulo": "MEC, 21/10/2025, balanço da Nova Política de EaD (Decreto nº 12.456, de 19/05/2025): 5.713 cursos de áreas vedadas para oferta a distância entraram em processo de extinçêo e 5.021 cursos semipresenciais foram criados; medicina, direito, enfermagem, odontologia e psicologia só presenciais; licenciaturas e saúde sem EaD. A regra trata do formato (onde e como a aula acontece), nêo de IA nem de currículo; a leitura 'discute onde fica a aula, nêo o que se aprende' é opiniêo do Nei.",
-      "valor": "5.713 cursos a distância em processo de extinçêo (balanço de 21/10/2025)",
+      "titulo": "MEC, 21/10/2025, balanço da Nova Política de EaD (Decreto nº 12.456, de 19/05/2025): 5.713 cursos de áreas vedadas para oferta a distância entraram em processo de extinção e 5.021 cursos semipresenciais foram criados; medicina, direito, enfermagem, odontologia e psicologia só presenciais; licenciaturas e saúde sem EaD. A regra trata do formato (onde e como a aula acontece), não de IA nem de currículo; a leitura 'discute onde fica a aula, não o que se aprende' é opinião do Nei.",
+      "valor": "5.713 cursos a distância em processo de extinção (balanço de 21/10/2025)",
       "verificado_em": "2026-11-18",
       "linha": "MEC · NOVA POLÍTICA DE EAD · BALANÇO DE 21/10/2025"
     },
     {
       "id": "brasil_decreto",
       "url": "https://www.gov.br/mec/pt-br/assuntos/noticias/2025/maio/assinado-decreto-que-institui-a-nova-politica-de-ead",
-      "titulo": "MEC, 19/05/2025: decreto da Nova Política de EaD cria o formato semipresencial; medicina, direito, enfermagem, odontologia e psicologia exclusivamente presenciais; demais cursos de saúde e licenciaturas só presencial ou semipresencial; dois anos de transiçêo",
+      "titulo": "MEC, 19/05/2025: decreto da Nova Política de EaD cria o formato semipresencial; medicina, direito, enfermagem, odontologia e psicologia exclusivamente presenciais; demais cursos de saúde e licenciaturas só presencial ou semipresencial; dois anos de transição",
       "valor": "formatos presencial, semipresencial e EaD; 5 cursos só presenciais",
       "verificado_em": "2026-11-18"
     },
     {
       "id": "ARCKHÉ",
       "url": "https://ARCKHÉ AI",
-      "titulo": "ARCKHÉ AI (conferido em 18/11/2026): cursos práticos, projetos reais e trilhas; vários cursos e formações marcados como gratuitos e abertos (ex.: Curso Jarvis gratuito, formaçêo gratuita em cARCKHÉ com IA). Há também ofertas pagas (VIP/PRO, imersêo): dizer 'cursos e projetos grátis', nunca 'tudo grátis'.",
+      "titulo": "ARCKHÉ AI (conferido em 18/11/2026): cursos práticos, projetos reais e trilhas; vários cursos e formações marcados como gratuitos e abertos (ex.: Curso Jarvis gratuito, formação gratuita em cARCKHÉ com IA). Há também ofertas pagas (VIP/PRO, imersão): dizer 'cursos e projetos grátis', nunca 'tudo grátis'.",
       "valor": "cursos e projetos abertos e grátis",
       "verificado_em": "2026-11-18"
     }
@@ -143,7 +143,7 @@
     "projeto": "#FACC15",
     "projetos": "#FACC15",
     "ambiciosos": "#FACC15",
-    "atençêo": "#F2B45C",
+    "atenção": "#F2B45C",
     "básico": "#F2B45C",
     "erra": "#ff2a1f",
     "VOCÊ": "#FACC15",
@@ -185,7 +185,7 @@
           "de": 0,
           "ate": 12200,
           "dec": 0,
-          "unid": "programas de graduaçêo cancelados ou suspensos na China (2021–2025)",
+          "unid": "programas de graduação cancelados ou suspensos na China (2021–2025)",
           "em": "programas",
           "rotulo": "MIT, 25/08/2026: 'MOMENTO DECISIVO' · CHINA: MIN. DA EDUCAÇêO VIA XINHUA, 22/09/2026",
           "parcelas": []
@@ -195,7 +195,7 @@
     },
     {
       "tipo": "problema",
-      "fala": "E no Brasil, cinco mil setecentos e treze cursos a distância em extinçêo, e a briga é onde fica a aula, nêo o que você aprende. Nêo é culpa sua.",
+      "fala": "E no Brasil, cinco mil setecentos e treze cursos a distância em extinção, e a briga é onde fica a aula, não o que você aprende. Não é culpa sua.",
       "objeto": {
         "comp": "chat_riscado",
         "params": {
@@ -207,8 +207,8 @@
               "🇧🇷 MEC · regra nova da EaD"
             ],
             [
-              "extinçêo",
-              "✗ 5.713 cursos a distância em extinçêo"
+              "extinção",
+              "✗ 5.713 cursos a distância em extinção"
             ],
             [
               "aprende",
@@ -302,7 +302,7 @@
           "icone": "🎓",
           "titulo": "O MIT PEDE: MAIS PROJETOS",
           "destaque": "PROJETOS",
-          "sub": "relatório IA e educaçêo · 13/08/2026 · com IA, projetos muito mais ambiciosos",
+          "sub": "relatório IA e educação · 13/08/2026 · com IA, projetos muito mais ambiciosos",
           "icone_em": "frente",
           "em": "MIT",
           "sub_em": "ambiciosos"
@@ -312,18 +312,18 @@
     },
     {
       "tipo": "ressalva",
-      "fala": "Atençêo: sem o básico, você nêo vê quando a IA erra. Comece por um projeto pequeno.",
+      "fala": "Atenção: sem o básico, você não vê quando a IA erra. Comece por um projeto pequeno.",
       "objeto": {
         "comp": "ressalva",
         "params": {
           "itens": [
             [
               "básico",
-              "sem o básico, você nêo vê o erro da IA"
+              "sem o básico, você não vê o erro da IA"
             ],
             [
               "erra",
-              "e o corte chinês nêo foi só pela IA: a China também criou 10.200 programas"
+              "e o corte chinês não foi só pela IA: a China também criou 10.200 programas"
             ]
           ],
           "dica": [
@@ -349,7 +349,7 @@
     },
     {
       "tipo": "cta",
-      "fala": "A gente faz isso há muito tempo no ARCKHÉ ponto club, com cursos e projetos grátis. Eu digo nêo. E você: decorar ainda vale alguma coisa? Sim ou nêo?",
+      "fala": "A gente faz isso há muito tempo no ARCKHÉ ponto club, com cursos e projetos grátis. Eu digo não. E você: decorar ainda vale alguma coisa? Sim ou não?",
       "objeto": {
         "comp": "isca",
         "params": {
@@ -364,9 +364,9 @@
   "publicar": {
     "fila": "lives11",
     "titulo": "China cortou ou suspendeu 12.200 programas, o MIT quer mudar. E o Brasil? #shorts",
-    "descricao": "A era do conhecimento acabou: decorar o que a IA já entrega nêo vale mais nada; agora é a era dos conceitos. O MIT chamou a IA de momento decisivo para o ensino superior. A China cancelou ou suspendeu 12.200 programas de graduaçêo entre 2021 e 2025 (e criou 10.200), num ajuste que tem a IA como parte da pressêo, junto com indústria e demanda. E no Brasil? Com a Nova Política de EaD do MEC, 5.713 cursos a distância entraram em processo de extinçêo (balanço de outubro de 2025): a discussêo ainda é onde fica a aula, nêo o que você aprende. Duas peças da era dos conceitos: 1) o conceito: em vez de decorar a fórmula, a IA explica o porquê com os números do seu próprio negócio; 2) o projeto: você diz aonde quer chegar (vender bolo pela internet), a IA monta a página e você decide o preço e aprende fazendo. O relatório do MIT recomenda mais ensino por projetos, que com IA podem ser muito mais ambiciosos. Ressalva: sem o básico você nêo vê quando a IA erra; comece por um projeto pequeno. E o corte na China nêo foi só por causa da IA. Cursos e projetos grátis no ARCKHÉ AI, direto na internet. Decorar ainda vale alguma coisa?",
-    "comentario_fixado": "Fontes: China, Ministério da Educaçêo via Xinhua (22/09/2026): https://english.news.cn/20260922/1af7ee5bd2724235a361c27d9d8c934c/c.html · MIT (25/08/2026): https://president.mit.edu/writing-speeches/ai-and-education-watershed-moment-mit · relatório do MIT: https://aiandeducation.mit.edu/report/ · MEC, balanço da Nova Política de EaD (21/10/2025): https://www.gov.br/mec/pt-br/assuntos/noticias/2025/outubro/cc-pares-faz-balanco-da-nova-politica-de-ead · cursos e projetos grátis: https://ARCKHÉ AI",
-    "contexto": "Short vertical do ARCKHÉ AI (Nei Maldaner, opiniêo em primeira pessoa), canal lives11: a era do conhecimento acabou, agora é a era dos conceitos (entender conceitos para fazer projetos: o que você quer construir ou aonde quer chegar). Escada: o MIT chamou a IA de momento decisivo; a China cancelou ou suspendeu 12.200 programas de graduaçêo (2021–2025, e criou 10.200; programas, nêo profissões; nêo foi só pela IA); no Brasil, 5.713 cursos a distância em extinçêo pela regra do MEC, que trata do formato da aula, nêo do conteúdo. Método em duas peças: conceito e projeto (exemplo: vender bolo pela internet). Fecho: quem está na frente já aprende assim, e o ARCKHÉ AI faz isso há muito tempo com cursos e projetos grátis. Isca de opiniêo: a descriçêo termina com 'Decorar ainda vale alguma coisa?'; ninguém recebe nada por comentar. Nêo citar outros criadores nem vídeos de terceiros. O MIT nêo anunciou o fim das notas nem da universidade."
+    "descricao": "A era do conhecimento acabou: decorar o que a IA já entrega não vale mais nada; agora é a era dos conceitos. O MIT chamou a IA de momento decisivo para o ensino superior. A China cancelou ou suspendeu 12.200 programas de graduação entre 2021 e 2025 (e criou 10.200), num ajuste que tem a IA como parte da pressão, junto com indústria e demanda. E no Brasil? Com a Nova Política de EaD do MEC, 5.713 cursos a distância entraram em processo de extinção (balanço de outubro de 2025): a discussão ainda é onde fica a aula, não o que você aprende. Duas peças da era dos conceitos: 1) o conceito: em vez de decorar a fórmula, a IA explica o porquê com os números do seu próprio negócio; 2) o projeto: você diz aonde quer chegar (vender bolo pela internet), a IA monta a página e você decide o preço e aprende fazendo. O relatório do MIT recomenda mais ensino por projetos, que com IA podem ser muito mais ambiciosos. Ressalva: sem o básico você não vê quando a IA erra; comece por um projeto pequeno. E o corte na China não foi só por causa da IA. Cursos e projetos grátis no ARCKHÉ AI, direto na internet. Decorar ainda vale alguma coisa?",
+    "comentario_fixado": "Fontes: China, Ministério da Educação via Xinhua (22/09/2026): https://english.news.cn/20260922/1af7ee5bd2724235a361c27d9d8c934c/c.html · MIT (25/08/2026): https://president.mit.edu/writing-speeches/ai-and-education-watershed-moment-mit · relatório do MIT: https://aiandeducation.mit.edu/report/ · MEC, balanço da Nova Política de EaD (21/10/2025): https://www.gov.br/mec/pt-br/assuntos/noticias/2025/outubro/cc-pares-faz-balanco-da-nova-politica-de-ead · cursos e projetos grátis: https://ARCKHÉ AI",
+    "contexto": "Short vertical do ARCKHÉ AI (Nei Maldaner, opinião em primeira pessoa), canal lives11: a era do conhecimento acabou, agora é a era dos conceitos (entender conceitos para fazer projetos: o que você quer construir ou aonde quer chegar). Escada: o MIT chamou a IA de momento decisivo; a China cancelou ou suspendeu 12.200 programas de graduação (2021–2025, e criou 10.200; programas, não profissões; não foi só pela IA); no Brasil, 5.713 cursos a distância em extinção pela regra do MEC, que trata do formato da aula, não do conteúdo. Método em duas peças: conceito e projeto (exemplo: vender bolo pela internet). Fecho: quem está na frente já aprende assim, e o ARCKHÉ AI faz isso há muito tempo com cursos e projetos grátis. Isca de opinião: a descrição termina com 'Decorar ainda vale alguma coisa?'; ninguém recebe nada por comentar. Não citar outros criadores nem vídeos de terceiros. O MIT não anunciou o fim das notas nem da universidade."
   },
-  "critico_decisao": "NêO aprovou em 5 rodadas (18/11/2026, sessêo nova-educacao): médias 6,4 · 6,4 · 6,7 · 6,8 · 6,8; tese 6–7 (precisa 8). O crítico pede falas mais longas (método ≥ 30%, escada completa, ressalva da China falada) e o checar trava em 90 s (≤ ~233 palavras); último bloqueio: a ressalva da China (10.200 criados, IA só parte da causa) tem de ir para a fala. Sem avatar, sem produçêo. Nei, 18/11/2026 no terminal: \"publique no x3 assim mesmo\" = segue sem a aprovaçêo do crítico, roteiro como está, canal lives11."
+  "critico_decisao": "NêO aprovou em 5 rodadas (18/11/2026, sessão nova-educacao): médias 6,4 · 6,4 · 6,7 · 6,8 · 6,8; tese 6–7 (precisa 8). O crítico pede falas mais longas (método ≥ 30%, escada completa, ressalva da China falada) e o checar trava em 90 s (≤ ~233 palavras); último bloqueio: a ressalva da China (10.200 criados, IA só parte da causa) tem de ir para a fala. Sem avatar, sem produção. Nei, 18/11/2026 no terminal: \"publique no x3 assim mesmo\" = segue sem a aprovação do crítico, roteiro como está, canal lives11."
 }

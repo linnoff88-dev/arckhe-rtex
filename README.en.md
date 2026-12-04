@@ -1,4 +1,4 @@
-# rtex — ARCKHÉ’s “N pieces” reel
+# rtex — ARCKHɒs “N pieces” reel
 
 [![rtex](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtex/guia/en/)
 
@@ -15,7 +15,7 @@ Complete guide (landing page + walkthrough + what changes compared with r7ex): *
 **rtex = what ARCKHÉ already has (r7ex v1.1.0 engine) + the rtex script and screen standard.**
 One vertical reel (9:16, 60–90 s), one topic per video, with Nei’s real avatar speaking in the first person: the hook in frame 0
 (short, aggressive headline + an object that breaks), proof with a source or authority within 20 s, the viewer’s problem
-(with “nêo é culpa sua” (“it’s not your fault”)), “N pieces” (the method’s steps) with an index, proof with a source, an honest caveat, the maxim in
+(with “não é culpa sua” (“it’s not your fault”)), “N pieces” (the method’s steps) with an index, proof with a source, an honest caveat, the maxim in
 antithesis after a silence, and a close with an **opinion question** and the card held on screen. Goal: bring people to ARCKHÉ AI.
 
 Version **1.3.0** (12/11/2026: `promessa` and `acusacao` hooks, the viewer’s pain or desire addressed as “you,” and a critic that runs the 15 s test; rule `ARCKHÉ-design/regras/chamada.md`). Version 1.2.0 on 05/11/2026 (`/rtex` in ARCKHÉccbot + production without a session). Version 1.1.0 on 28/10/2026. Repo: `linnoff88-dev/rtex`.
@@ -67,7 +67,7 @@ Shortcut: `python3 rtex.py fazer <pasta>` = steps 4, 8, 10, 11, and 12 in sequen
      already ready in frame 0, which serves as the cover. A metaphor object with damage (`objeto.params.metafora`, today `"fio"`: agents connected
      by a thread that stretches, snaps, and falls) changes every ~1 s during the first 3 seconds;
   2. `autoridade` — proof (a number with a source or an authority) on screen **within 20 s** (a counter that **lands** on the source’s value, or a seal);
-  3. `problema` — the viewer’s pain, **immediately after** the proof, with absolution in the spoken line (“nêo é culpa sua” (“it’s not your fault”)), with an object (e.g., crossed-out chat);
+  3. `problema` — the viewer’s pain, **immediately after** the proof, with absolution in the spoken line (“não é culpa sua” (“it’s not your fault”)), with an object (e.g., crossed-out chat);
   4. `virada` — announces “N pieces”; the 01–N index appears before the first item and becomes pills at the top through the maxim;
   5. `metodo` — numbered steps (30–60% of the runtime), one object per step, label “0N / NAME”;
   6. `prova` — a fact with a source that confirms it;

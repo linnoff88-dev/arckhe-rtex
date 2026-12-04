@@ -1,5 +1,5 @@
 """roteiro.json + avatar/tempos.json → cena.js do palco (motor/palco.html).
-Os helpers de alinhamento (n, _roteiro, acha) sêo cópia do r7ex v1.1.0; o resto é do rtex: cada bloco vira um objeto no
+Os helpers de alinhamento (n, _roteiro, acha) são cópia do r7ex v1.1.0; o resto é do rtex: cada bloco vira um objeto no
 tempo da fala, cada gatilho de palavra vira um instante (`t`) e a lista `eventos` conta as trocas visuais (QA)."""
 import difflib, json, re, unicodedata
 from pathlib import Path
@@ -74,7 +74,7 @@ def montar(pasta, r, falas):
         if v is None:
             v = acha(F[fid]["brutas"], palavra, k)
         if v is None:
-            raise SystemExit(f"{fid}: '{palavra}' nêo está na fala: " + " ".join(p["w"] for p in F[fid]["palavras"]))
+            raise SystemExit(f"{fid}: '{palavra}' não está na fala: " + " ".join(p["w"] for p in F[fid]["palavras"]))
         return round(v, 3)
 
     blocos, eventos = [], []
@@ -98,7 +98,7 @@ def montar(pasta, r, falas):
             pr["dominio"] = f"github.com/{pr['repo']}"
         if o["comp"] == "pasta" and pr.get("logo"):
             pr["logo"] = f"prints/logo-{pr['logo']}.png"
-        if o["comp"] == "isca":            # o cartêo mostra a pergunta e as opções da isca de opiniêo (fonte única: r["isca"])
+        if o["comp"] == "isca":            # o cartão mostra a pergunta e as opções da isca de opinião (fonte única: r["isca"])
             pr["pergunta"] = r["isca"]["pergunta"]; pr["opcoes"] = r["isca"].get("opcoes") or []
         d = {"tipo": b["tipo"], "comp": o["comp"], "ini": ini, "fim": fim, "p": pr, "fonte": _fonte_linha(r, b)}
         if b["tipo"] == "tese":
@@ -121,7 +121,7 @@ def montar(pasta, r, falas):
             if isinstance(v, dict) and "t" in v:
                 eventos.append(v["t"])
 
-    # a máxima fica inteira ~1,3 s depois da última palavra dela antes de o cartêo do CTA entrar (revisor, 28/10/2026)
+    # a máxima fica inteira ~1,3 s depois da última palavra dela antes de o cartão do CTA entrar (revisor, 28/10/2026)
     if "maxima" in tipos and tipos[-1] == "cta":
         km = tipos.index("maxima")
         seg = round(min(1.3, (blocos[-1]["fim"] - blocos[-1]["ini"]) / 4), 3)
@@ -134,8 +134,8 @@ def montar(pasta, r, falas):
     met = [(b["n"], blocos[i]["ini"]) for i, b in enumerate(r["blocos"]) if b["tipo"] == "metodo"]
     pilulas = {"ini": blocos[vi + 1]["ini"], "fim": blocos[tipos.index("maxima")]["ini"], "nomes": nomes, "ativa": met}
 
-    # cartêo segurado: comentário digitado depois da última palavra
-    # isca de opiniêo (v1.1.0): a mêo digita uma das opções (a 1ª) ou, na pergunta aberta, o isca.exemplo
+    # cartão segurado: comentário digitado depois da última palavra
+    # isca de opinião (v1.1.0): a mão digita uma das opções (a 1ª) ou, na pergunta aberta, o isca.exemplo
     isca = r["isca"]["pergunta"]
     resp = ((r["isca"].get("opcoes") or [None])[0] or r["isca"].get("exemplo") or "").strip()
     comenta = {"fala_fim": round(fala_fim, 3), "texto": resp} if DUR - fala_fim >= 4 else None
