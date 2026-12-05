@@ -582,7 +582,7 @@ def cmd_fila(pasta):
 # Capa chocante (1.7.1, Nei 17/11/2026: "se não tem este padrão vamos criar este padrão para o r7ex e o rtex"). O quadro 0 era só
 # HTML (manchete + metáfora "fio"); agora a capa é uma arte do Codex image_gen com a manchete desenhada dentro, mostrando o momento
 # da perda/quebra ou o "depois" chocante. O render recusa roteiro sem capa/abertura.codex.json (prova byte a byte do generated_images).
-CHOQUE = ("PADRêO CAPA CHOCANTE: tem de parar o dedo num relance, como pôster de filme de suspense. Foto cARCKHÉtográfica realista, "
+CHOQUE = ("PADRêO CAPA CHOCANTE: tem de parar o dedo num relance, como pôster de filme de suspense. Foto cinematográfica realista, "
           "UMA cena só, mostrando o MOMENTO da perda, da quebra ou o \"depois\" chocante (o que dá errado se nada mudar), nunca a "
           "solução pronta, nunca anúncio calmo de produto (nada de mão apertando botão, documentos com check verde, escritório "
           "arrumado). Luz dramática de cima ou contraluz, sombras profundas, contraste alto; luz vermelha #ff2a1f no perigo; fundo "
