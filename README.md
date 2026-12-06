@@ -16,7 +16,7 @@ Guia completo (landing + passo a passo + o que muda em relação ao r7ex): **htt
 Um reel vertical (9:16, 60–90 s), um tema por vídeo, com o avatar real do Nei falando em 1ª pessoa: o gancho no quadro 0
 (manchete curta e agressiva + um objeto que se quebra), uma prova com fonte ou autoridade até 20 s, o problema de quem assiste
 (com "não é culpa sua"), "N peças" (os passos do método) com índice, uma prova com fonte, a ressalva honesta, a máxima em
-antítese depois de um silêncio e o fecho com uma **pergunta de opinião** com o cartão segurado. Objetivo: levar gente ao https://linnoff88-dev.github.io/arckhe-rtex.
+antítese depois de um silêncio e o fecho com uma **pergunta de opinião** com o cartão segurado. Objetivo: levar gente ao https://linnoff88-dev.github.io/arckhe-rtex/
 
 Versão **1.4.0** (13/11/2026: retenção — pesquisa de ganchos no YouTube em `gancho.referencias`, CTA de pertencimento antes da isca e loop do fim avaliado pelo crítico). Versão 1.3.0 (12/11/2026: ganchos `promessa` e `acusacao`, a dor ou o desejo de quem assiste em "você", e crítico com o teste dos 15 s; regra `arckhe-design/regras/chamada.md`). Versão 1.2.0 em 05/11/2026 (`/rtex` no arckheccbot + produção sem sessão). Versão 1.1.0 em 28/10/2026. Repo: `linnoff88-dev/rtex`.
 
@@ -28,7 +28,7 @@ Versão **1.4.0** (13/11/2026: retenção — pesquisa de ganchos no YouTube em 
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Pedido | o Nei diz o tema (ou as pautas), a página do https://linnoff88-dev.github.io/arckhe-rtex e o canal | Nei |
+| 1 | Pedido | o Nei diz o tema (ou as pautas), a página do https://linnoff88-dev.github.io/arckhe-rtex/ e o canal | Nei |
 | 2 | Pesquisa e fontes | conferir cada número na fonte (estrelas do GitHub no dia, matéria com data) e anotar em `fontes[]` com `valor` e `verificado_em`; **ganchos de quem fala do tema** (1.4.0): títulos com `yt-dlp --flat-playlist "ytsearch15:<termo>"` e a 1ª fala (0–35 s) pela legenda automática → `gancho.referencias` (3–5 `{canal, titulo, abertura, gatilho}`; número de terceiro não entra no roteiro, só serve de régua) | 🧠 |
 | 3 | Roteiro | `python3 rtex.py novo <slug>` e escrever `roteiro.json`: um tema, o `gancho`, os blocos do padrão (abaixo), a fala por extenso, o objeto de cada bloco, a `isca` de opinião | 🧠 |
 | 4 | Validador | `python3 rtex.py checar <pasta>`: gancho (tipo, manchete ≤ 6 palavras em caixa alta com 1 palavra amarela, sem lista/"você sabia"/"eu fiz", objeto-metáfora), prova ≤ 20 s, problema com absolvição logo depois, um tema (método sem 3+ fontes diferentes), ordem dos blocos, índice = método, fala sem algarismo nem "!", ≥ 8 palavras por bloco, gatilhos na fala, fonte em todo número, isca de opinião (abaixo), duração estimada 60–90 s; **avisos** 1.4.0: sem `gancho.referencias` (3–5) e CTA sem "arckhe ponto club" ou sem frase de comunidade antes da pergunta | ⚙️ |
@@ -67,7 +67,7 @@ Teste da produção sem HeyGen nem Telegram: `python3 producao/teste_producao.py
   rótulos/fonte/índice **JetBrains Mono**, legenda Montserrat Black com contorno preto. **Amarelo `#FACC15` racionado:** como letra
   (palavra-chave, item ativo, destaque do título) e **uma única superfície amarela sólida no vídeo inteiro: a pílula das opções da
   isca** (um elemento só, com as opções separadas por divisórias escuras). O QA conta (`background:` amarelo no palco = 1). Verde `#2bff88` só para ✓, vermelho `#ff2a1f` só para ✗/erro, `#F2B45C` na ressalva,
-  azul `#697B93` só na pílula https://linnoff88-dev.github.io/arckhe-rtex.
+  azul `#697B93` só na pílula https://linnoff88-dev.github.io/arckhe-rtex/
 - **Apresentador:** o avatar real do Nei no HeyGen, pelo estúdio (assinatura), como no r7ex — não ilustração. Fica no **terço de baixo**
   (1080×640 em y 1280) o reel inteiro; os 2/3 de cima são do conteúdo (como a D17 do kit para reels 9:16).
 - **Um tema por vídeo (v1.1.0):** o formato de lista com 5 temas diferentes no mesmo vídeo saiu do modelo; as "N peças" são os
